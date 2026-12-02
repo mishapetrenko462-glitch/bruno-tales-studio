@@ -10,8 +10,15 @@ from pathlib import Path
 
 MODEL_DEFAULT = "Qwen/Qwen3-1.7B-GGUF:Q8_0"
 BRUNO_ANCHOR = (
-    "Bruno is the same cute little warm-brown bear with blue eyes, "
-    "a blue T-shirt, a green scarf, and a yellow backpack."
+    "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub "
+    "with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, "
+    "large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, "
+    "and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt "
+    "under a khaki-beige safari utility vest with front pockets and visible stitching, "
+    "brown padded backpack shoulder straps with small buckles, and a small brass-colored "
+    "compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, "
+    "polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, "
+    "yellow backpack, blue eyes, hat, or shoes."
 )
 
 
