@@ -89,11 +89,11 @@ def main():
     ep=json.loads(Path(a.episode).read_text(encoding="utf-8"))
     with Image.open(a.character_cutout) as im: bear=im.convert("RGBA")
     out=Path(a.output); out.mkdir(parents=True,exist_ok=True)
-    bh=1120; bear=bear.resize((int(bear.width*bh/bear.height),bh),Image.Resampling.LANCZOS)
+    bh=1370; bear=bear.resize((int(bear.width*bh/bear.height),bh),Image.Resampling.LANCZOS)
     for i,scene in enumerate(ep["scenes"],1):
         img=forest(scene,i,a.seed)
         dxdy=[(-18,0),(16,7),(-5,-6),(22,3),(-13,10)][(i-1)%5]
-        img.alpha_composite(bear,((W-bear.width)//2+dxdy[0],420+dxdy[1]))
+        img.alpha_composite(bear,((W-bear.width)//2+dxdy[0],260+dxdy[1]))
         d=ImageDraw.Draw(img)
         d.rounded_rectangle((50,55,W-50,205),radius=34,fill=(12,42,30,182),outline=(241,222,174,130),width=2)
         d.multiline_text((W//2,130),textwrap.fill(scene.get("title",f"Scene {i}"),width=27),font=font(43),fill=(255,250,232),anchor="mm",align="center",spacing=4)
