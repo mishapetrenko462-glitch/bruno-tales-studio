@@ -699,11 +699,14 @@ def make_fallback(episode_id, plan, character):
         })
     spoken = " ".join(scene["narration"] for scene in scenes)
     count = len(spoken.split())
-    if count < 60:
+    if count > 85:
+        scenes[0]["narration"] = f"Bruno met {friend} one morning."
+        count = len(" ".join(scene["narration"] for scene in scenes).split())
+    if count < 65:
         scenes[-1]["narration"] += " It was a lovely day."
         count = len(" ".join(scene["narration"] for scene in scenes).split())
-    if count > 90:
-        raise RuntimeError(f"Fallback voiceover is too long: {count} words")
+    if not 65 <= count <= 85:
+        raise RuntimeError(f"Fallback voiceover must be 65–85 words; got {count}")
     return {
         "episode_id": episode_id,
         "series": "Bruno Tales",
