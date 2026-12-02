@@ -3,19 +3,27 @@
   "name": "Bruno",
   "species": "bear",
   "visual_identity": {
-    "description": "A cute little brown bear with blue eyes, wearing a blue T-shirt, a green scarf, and a yellow backpack.",
-    "fur": "warm medium brown",
-    "eyes": "blue",
+    "reference": "The user-approved uploaded Bruno reference image. Match this design consistently across all future episodes.",
+    "description": "A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation.",
+    "fur": "warm light caramel / honey-brown plush fur",
+    "eyes": "large glossy dark brown eyes",
+    "muzzle": "light cream muzzle and cheeks; small dark-brown nose; gentle smile",
+    "ears": "rounded teddy-bear ears with soft pink inner ears",
     "outfit": [
-      "blue T-shirt",
-      "green scarf",
-      "yellow backpack"
+      "teal / forest-green short-sleeved collared shirt",
+      "khaki-beige safari utility vest with front pockets and visible stitching",
+      "brown padded backpack shoulder straps with small buckles",
+      "small brass-colored compass pendant at the center of the chest"
     ],
+    "silhouette": "small friendly teddy-bear cub with a large round head, soft plush body, short rounded limbs, and childlike proportions",
+    "style": "soft plush fur, polished cinematic 3D storybook animation, warm natural lighting, expressive friendly face",
     "continuity_rules": [
-      "Keep the same brown fur tone, blue eyes, blue T-shirt, green scarf, and yellow backpack in every scene.",
-      "Do not add hats, shoes, extra clothing, or accessories unless a story explicitly requires a temporary prop.",
-      "Keep Bruno child-friendly, gentle, curious, and emotionally expressive.",
-      "Use a polished, soft 3D storybook animation look."
+      "Match the user-approved reference design in every scene: warm caramel-brown fluffy fur, round head and ears with pink inner ears, large dark-brown glossy eyes, cream muzzle, and small dark-brown nose.",
+      "Bruno always wears the teal/forest-green short-sleeved collared shirt, khaki-beige multi-pocket safari vest, brown backpack shoulder straps, and small brass-colored compass pendant.",
+      "Never give Bruno a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, shoes, or a different outfit.",
+      "Keep Bruno's fur color, face, eye color, clothing colors, vest pockets, straps, and pendant consistent in every scene and camera angle.",
+      "Keep Bruno child-friendly, gentle, curious, helpful, and emotionally expressive.",
+      "Use polished cinematic 3D storybook animation with soft plush fur and warm natural light."
     ]
   },
   "personality": [
@@ -27,6 +35,7 @@
   ],
   "voice": {
     "language": "en-US",
+    "model": "en_US-bryce-medium",
     "style": "warm, gentle, friendly male storybook narrator",
     "pace": "calm and clear",
     "pitch": "mid-low, soft",
