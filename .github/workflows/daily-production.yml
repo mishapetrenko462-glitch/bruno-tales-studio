@@ -1,6 +1,10 @@
 name: Bruno Tales Daily Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-production.yml"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
@@ -49,6 +53,12 @@ jobs:
           echo "EPISODE_ID=$EPISODE_ID" >> "$GITHUB_ENV"
           mkdir -p "output/$EPISODE_ID"
           cp "$EPISODE_FILE" "output/$EPISODE_ID/episode.json"
+      - name: Restore original approved Bruno reference image
+        run: |
+          cat assets/characters/reference_parts/part*.b64 > /tmp/bruno_reference.b64
+          base64 --decode /tmp/bruno_reference.b64 > assets/characters/bruno_reference.webp
+          file assets/characters/bruno_reference.webp
+          sha256sum assets/characters/bruno_reference.webp
       - name: Download approved male English voice model
         run: |
           mkdir -p assets/voices
