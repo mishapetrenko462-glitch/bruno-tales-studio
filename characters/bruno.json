@@ -1,0 +1,35 @@
+{
+  "character_id": "bruno",
+  "name": "Bruno",
+  "species": "bear",
+  "visual_identity": {
+    "description": "A cute little brown bear with blue eyes, wearing a blue T-shirt, a green scarf, and a yellow backpack.",
+    "fur": "warm medium brown",
+    "eyes": "blue",
+    "outfit": [
+      "blue T-shirt",
+      "green scarf",
+      "yellow backpack"
+    ],
+    "continuity_rules": [
+      "Keep the same brown fur tone, blue eyes, blue T-shirt, green scarf, and yellow backpack in every scene.",
+      "Do not add hats, shoes, extra clothing, or accessories unless a story explicitly requires a temporary prop.",
+      "Keep Bruno child-friendly, gentle, curious, and emotionally expressive.",
+      "Use a polished, soft 3D storybook animation look."
+    ]
+  },
+  "personality": [
+    "kind",
+    "curious",
+    "brave in small steps",
+    "helpful",
+    "gentle"
+  ],
+  "voice": {
+    "language": "en-US",
+    "style": "warm, gentle, friendly male storybook narrator",
+    "pace": "calm and clear",
+    "pitch": "mid-low, soft",
+    "delivery": "expressive but not theatrical"
+  }
+}
