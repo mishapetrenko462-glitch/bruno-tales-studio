@@ -1,0 +1,99 @@
+{
+  "episode_id": "episode_001",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Little Lost Duckling",
+  "language": "en-US",
+  "target_age": "preschool and early elementary",
+  "themes": [
+    "kindness",
+    "helping others",
+    "friendship",
+    "courage"
+  ],
+  "moral": "A small act of kindness can make a big difference.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 45,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": true,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "A Bright Morning",
+      "duration_seconds": 12,
+      "visual_prompt": "Bruno, a cute little brown bear with blue eyes, blue T-shirt, green scarf and yellow backpack, steps out of his cozy treehouse into a magical green forest on a sunny morning. Gentle 3D storybook animation, warm light, consistent character design.",
+      "narration": "Good morning, friends! Bruno the little bear stepped out of his cozy treehouse. The forest was sparkling in the morning sunshine.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "A Strange Sound",
+      "duration_seconds": 12,
+      "visual_prompt": "Bruno pauses on a soft forest path and listens carefully. Tall friendly trees, flowers, dappled sunbeams, curious expression. Same exact Bruno character design.",
+      "narration": "Suddenly, Bruno heard a tiny sound. Peep! Peep! He tilted his head and listened again.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hmm... Who could that be?"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "The Lost Duckling",
+      "duration_seconds": 18,
+      "visual_prompt": "A small fluffy yellow duckling stands beside a shallow forest stream, looking worried. Bruno kneels nearby kindly. Same Bruno design, gentle safe forest setting, 3D storybook style.",
+      "narration": "Near the stream, Bruno found a little yellow duckling. The duckling looked lost and lonely.",
+      "dialogue": [
+        {
+          "speaker": "Duckling",
+          "text": "Peep, peep! I can't find my family."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Don't worry. I'll help you."
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "A Kind Friend",
+      "duration_seconds": 18,
+      "visual_prompt": "Bruno smiles reassuringly at the yellow duckling and offers a comforting paw. Warm close-up, soft lighting, expressive friendly faces, consistent character design.",
+      "narration": "Bruno spoke softly and stayed close. The little duckling began to feel safer.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "We will look together. You are not alone."
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "The Adventure Begins",
+      "duration_seconds": 18,
+      "visual_prompt": "Bruno and the small yellow duckling walk together along a magical forest path toward a sunny meadow, hopeful adventurous mood, colorful flowers, same Bruno design, 3D storybook animation.",
+      "narration": "And so, a new adventure began. Bruno and his tiny new friend followed the cheerful sounds of the forest.",
+      "dialogue": [
+        {
+          "speaker": "Narrator",
+          "text": "Where might the duckling's family be? Join Bruno next time!"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
