@@ -639,9 +639,9 @@ def build_prompt(character, history, episode_number, plan, retry_note=""):
 You are the lead writer of Bruno Tales, an original English-language storybook cartoon for children aged 3–7.
 
 Create episode {episode_number:03d}. Use this exact, distinctive story plan. Do not replace it with a generic forest mystery.
-EXACT TITLE: {plan["title"]}
-STORY PREMISE: {plan["outline"]}
-REQUIRED ELEMENTS: {", ".join(plan["tags"])}
+EXACT TITLE: {plan['title']}
+STORY PREMISE: {plan['outline']}
+REQUIRED ELEMENTS: {', '.join(plan['tags'])}
 
 BRUNO'S CANONICAL DESIGN:
 {identity}
@@ -652,7 +652,7 @@ Write natural, simple American English for a warm male storybook narrator. Use s
 
 Return ONLY valid JSON, with no Markdown or commentary.
 Required top-level keys: "title", "themes", "moral", "scenes".
-The title must be exactly "{plan["title"]}".
+The title must be exactly "{plan['title']}".
 There must be exactly five scenes. Every scene requires: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Use ids scene_01 through scene_05; duration_seconds is 10.
 Narration: one short sentence per scene. Dialogue: an array of objects with "speaker" and "text"; maximum one short dialogue line per scene.
