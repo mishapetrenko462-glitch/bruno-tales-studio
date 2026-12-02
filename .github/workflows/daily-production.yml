@@ -1,6 +1,13 @@
 name: Bruno Tales Daily Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "stories/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/daily-production.yml"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
