@@ -1,6 +1,13 @@
 name: Bruno Tales Daily Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "stories/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/daily-production.yml"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
@@ -19,9 +26,9 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install FFmpeg
@@ -47,7 +54,7 @@ jobs:
             --audio output/episode_001/voice/narration.wav \
             --timings output/episode_001/voice/scene_timings.json
       - name: Upload video and voice artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: bruno-tales-episode-001-narrated
           path: |
