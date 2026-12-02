@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/weekly-long-production.yml"
+      - "scripts/generate_long_story.py"
   workflow_dispatch:
   schedule:
     # 08:00 UTC every Sunday
