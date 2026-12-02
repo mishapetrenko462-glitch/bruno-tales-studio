@@ -1,6 +1,10 @@
 name: Bruno Tales Weekly Long Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/weekly-long-production.yml"
   workflow_dispatch:
   schedule:
     # 08:00 UTC every Sunday
