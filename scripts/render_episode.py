@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Render storyboard cards into landscape and vertical MP4 animatics."""
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+import textwrap
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+
+def get_font(size: int):
+    for candidate in (
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+    ):
+        if Path(candidate).exists():
+            return ImageFont.truetype(candidate, size)
+    return ImageFont.load_default()
+
+def make_card(scene, index, total, out: Path, size):
+    w, h = size
+    img = Image.new("RGB", size, (31, 83, 67))
+    draw = ImageDraw.Draw(img)
+    draw.rectangle((0, 0, w, int(h*.48)), fill=(126, 181, 133))
+    draw.rectangle((0, int(h*.48), w, h), fill=(73, 132, 91))
+    draw.ellipse((int(w*.72), int(h*.08), int(w*.88), int(h*.22)), fill=(255, 224, 132))
+    cx, cy = w//2, int(h*.40)
+    r = min(w,h)//7
+    fur, outline = (132,82,53), (80,48,34)
+    draw.ellipse((cx-r,cy-r,cx+r,cy+r),fill=fur,outline=outline,width=max(2,r//18))
+    draw.ellipse((cx-r*.85,cy-r*1.05,cx-r*.35,cy-r*.55),fill=fur)
+    draw.ellipse((cx+r*.35,cy-r*1.05,cx+r*.85,cy-r*.55),fill=fur)
+    draw.ellipse((cx-r*.58,cy-r*.25,cx-r*.18,cy+r*.12),fill="white")
+    draw.ellipse((cx+r*.18,cy-r*.25,cx+r*.58,cy+r*.12),fill="white")
+    draw.ellipse((cx-r*.42,cy-r*.16,cx-r*.25,cy+r*.02),fill=(43,111,190))
+    draw.ellipse((cx+r*.25,cy-r*.16,cx+r*.42,cy+r*.02),fill=(43,111,190))
+    draw.ellipse((cx-r*.14,cy+r*.18,cx+r*.14,cy+r*.38),fill=(50,35,28))
+    draw.rounded_rectangle((cx-r,cy+r*.85,cx+r,cy+r*2.15),radius=max(5,r//3),fill=(54,119,190))
+    draw.rounded_rectangle((cx-r*1.05,cy+r*.85,cx+r*1.05,cy+r*1.2),radius=max(4,r//4),fill=(54,145,91))
+    draw.rounded_rectangle((cx+r*.55,cy+r*1.25,cx+r*1.15,cy+r*2.0),radius=max(4,r//5),fill=(242,195,58))
+    title_font, body_font = get_font(max(24,w//24)), get_font(max(16,w//48))
+    draw.text((w//2,int(h*.07)),f"BRUNO TALES  •  SCENE {index}/{total}",font=body_font,fill="white",anchor="mm")
+    draw.multiline_text((w//2,int(h*.69)),textwrap.fill(scene["title"],width=24),font=title_font,fill="white",anchor="mm",align="center",spacing=8)
+    caption = textwrap.fill(scene["narration"],width=44 if w>h else 22)
+    draw.rounded_rectangle((int(w*.05),int(h*.82),int(w*.95),int(h*.97)),radius=18,fill=(12,35,29))
+    draw.multiline_text((w//2,int(h*.895)),caption,font=body_font,fill="white",anchor="mm",align="center",spacing=5)
+    img.save(out)
+
+def run_render(episode_path: Path, output: Path, aspect: str, ffmpeg: str):
+    episode = json.loads(episode_path.read_text(encoding="utf-8"))
+    width, height = (1080,1920) if aspect == "vertical" else (1920,1080)
+    work = output / aspect
+    work.mkdir(parents=True, exist_ok=True)
+    concat = work / "concat.txt"
+    lines = []
+    scenes = episode["scenes"]
+    total_duration = episode["formats"]["short"]["target_seconds"] if aspect == "vertical" else episode["formats"]["long"]["target_seconds"]
+    base = sum(float(s["duration_seconds"]) for s in scenes)
+    for i, scene in enumerate(scenes, start=1):
+        frame = work / f"scene_{i:02d}.png"
+        asset_name = episode.get("assets", {}).get(scene["id"])
+        asset = episode_path.parent.parent / "assets" / "scenes" / episode["episode_id"] / asset_name if asset_name else None
+        if asset and asset.is_file():
+            with Image.open(asset) as source:
+                source.convert("RGB").resize((width,height)).save(frame)
+        else:
+            make_card(scene,i,len(scenes),frame,(width,height))
+        duration = total_duration * float(scene["duration_seconds"]) / base
+        lines.append(f"file '{frame.resolve()}'\nduration {duration:.3f}\n")
+    final_frame = work / f"scene_{len(scenes):02d}.png"
+    lines.append(f"file '{final_frame.resolve()}'\n")
+    concat.write_text("".join(lines),encoding="utf-8")
+    target = output / f"{episode['episode_id']}_{aspect}.mp4"
+    cmd = [
+        ffmpeg,"-y","-f","concat","-safe","0","-i",str(concat),
+        "-vf",f"scale={width}:{height},format=yuv420p","-r","24",
+        "-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p",
+        "-movflags","+faststart",str(target)
+    ]
+    subprocess.run(cmd,check=True)
+    print(f"Created {target}")
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("episode")
+    parser.add_argument("--output",default="output/episode_001")
+    parser.add_argument("--ffmpeg",default="ffmpeg")
+    args = parser.parse_args()
+    if not shutil.which(args.ffmpeg):
+        print("ERROR: FFmpeg not found")
+        return 1
+    episode_path, output = Path(args.episode), Path(args.output)
+    for aspect in ("vertical","horizontal"):
+        run_render(episode_path,output,aspect,args.ffmpeg)
+    return 0
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except (OSError, json.JSONDecodeError, subprocess.CalledProcessError) as exc:
+        print(f"ERROR: {exc}",file=sys.stderr)
+        raise SystemExit(1)
