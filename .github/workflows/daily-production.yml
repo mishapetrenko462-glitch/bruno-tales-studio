@@ -30,17 +30,29 @@ jobs:
           sudo apt-get install -y ffmpeg
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
+      - name: Download English male voice
+        run: python -m piper.download_voices en_US-bryce-medium --download-dir assets/voices
       - name: Validate episode
         run: python scripts/validate_episode.py stories/episode_001.json
-      - name: Render animatic
-        run: python scripts/render_episode.py stories/episode_001.json --output output/episode_001
-      - name: Upload video artifacts
+      - name: Generate narration
+        run: python scripts/generate_voice.py stories/episode_001.json --voice-dir assets/voices --output output/episode_001/voice
+      - name: Render narrated Short
+        run: |
+          python scripts/render_episode.py stories/episode_001.json \
+            --output output/episode_001 \
+            --aspect vertical \
+            --audio output/episode_001/voice/narration.wav \
+            --timings output/episode_001/voice/scene_timings.json
+      - name: Upload video and voice artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: bruno-tales-episode-001
-          path: output/episode_001/*.mp4
+          name: bruno-tales-episode-001-narrated
+          path: |
+            output/episode_001/*_narrated.mp4
+            output/episode_001/voice/narration.wav
+            output/episode_001/voice/narration.srt
           if-no-files-found: error
           retention-days: 7
 
-# YouTube publishing is deliberately not enabled yet.
-# Add OAuth only after a private/unlisted test upload and user review.
+# This workflow currently creates one narrated vertical test Short.
+# Long-form episodes and YouTube publishing will be enabled after review.
