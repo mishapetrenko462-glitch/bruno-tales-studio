@@ -108,6 +108,7 @@ def main():
     cmd = [
         ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
         "-i", str(audio_path),
+        "-t", f"{float(timing_data['duration_seconds']):.3f}",
         "-vf", f"scale={width}:{height},format=yuv420p",
         "-r", "24", "-c:v", "libx264", "-preset", "veryfast",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
