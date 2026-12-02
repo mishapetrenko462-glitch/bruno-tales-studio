@@ -1,0 +1,119 @@
+{
+  "episode_id": "episode_003",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Whispering Maple",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "Kindness",
+    "Discovery",
+    "Nature's Magic"
+  ],
+  "moral": "A kind heart can uncover hidden wonders in the world around us.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "A Quiet Forest Morning",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft, warm morning in a forest. Bruno the bear sits on a mossy rock, surrounded by tall trees with golden sunlight filtering through the leaves. The air is crisp and fresh, with a gentle breeze. Bruno's fur is soft and fluffy, his eyes are large and warm, and he wears his classic teal/forest-green shirt and khaki-beige vest. A small maple tree stands nearby, its leaves glowing faintly.",
+      "narration": "Good morning, friends! Bruno the bear sat on a mossy rock, watching the world go by. The trees whispered in the wind, and the sun smiled down on the land.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, forest friends!"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Bruno was curious about the whispering trees."
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "The Whispering Maple",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno approaches a maple tree with glowing leaves. The tree's leaves are moving slowly, as if whispering secrets. Bruno's face is full of wonder as he watches the leaves dance in the wind. The tree's trunk is tall and straight, with a soft, warm glow.",
+      "narration": "Bruno noticed something strange. The maple tree was whispering, and the leaves were glowing softly.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "What are you doing here?"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Bruno asked, 'What are you doing here?'"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "A Kind Friend Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A small, friendly rabbit appears near the maple tree. The rabbit has soft white fur and big round eyes. Bruno watches as the rabbit sits beside him, smiling. The rabbit's face is peaceful and curious.",
+      "narration": "A kind friend appeared. The rabbit smiled and said, 'I'm just exploring.'",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, friend!"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Bruno greeted the rabbit with a friendly smile."
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "The Maple's Secret",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit sit under the maple tree, watching as the leaves sway gently. The rabbit explains that the tree is a keeper of secrets, sharing stories with those who listen carefully. The leaves glow softly as they move.",
+      "narration": "Lila told Bruno that the willow tree was a keeper of secrets. It shared stories with those who listened carefully.",
+      "dialogue": [
+        {
+          "speaker": "Rabbit",
+          "text": "The maple tree shares stories with those who listen."
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Bruno listened and smiled."
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "A New Adventure Begins",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit explore the forest together, discovering new wonders. The leaves of the maple tree glow softly as they walk through the woods. Bruno's fur is soft and fluffy, his eyes are warm and curious, and he wears his classic outfit.",
+      "narration": "And so, a new adventure began. Bruno and his kind friend explored the forest together, learning about the magic of nature and the power of kindness.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Let's explore more!"
+        },
+        {
+          "speaker": "Narrator",
+          "text": "Bruno smiled and said, 'Let's explore more!'"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
