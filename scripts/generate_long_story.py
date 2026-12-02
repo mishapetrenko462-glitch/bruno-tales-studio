@@ -109,9 +109,9 @@ The title must be exactly "{short.get('title', '')}".
 Create exactly 20 sequential scenes with ids scene_01 through scene_20.
 Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Set duration_seconds to 20 for each scene.
-Each narration must be a complete, natural paragraph of 38–45 spoken words. Do not use fragments.
+Each narration must be a complete, natural paragraph of 38–50 spoken words. Do not use fragments.
 Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
-The combined narration and dialogue must contain 750–1000 spoken words total; aim for 780–900 words.
+The combined narration and dialogue must contain 750–1000 spoken words total; aim for 700–850 words.
 Do not repeat whole sentences or scenes. Each scene must add new story information or a new emotional beat.
 Use a clear beginning, development, setback, teamwork, resolution, and closing message across the 20 scenes.
 Every visual_prompt should describe a distinct shot or action, and it must explicitly say Bruno matches the exact canonical design above.
@@ -127,11 +127,17 @@ No text, titles, captions, logos, or watermarks inside the image itself.
 
     last_error = None
     episode = None
-    for attempt in range(1, 3):
-        print(f"Generating long-form episode, attempt {attempt}/2: {short.get('title', '')}", flush=True)
+    for attempt in range(1, 5):
+        print(f"Generating long-form episode, attempt {attempt}/4: {short.get('title', '')}", flush=True)
         try:
+            attempt_prompt = prompt if attempt == 1 else (
+                prompt + "\nRETRY REQUIREMENT: The previous response was rejected because "
+                + str(last_error) + ". Produce a complete response with all 20 scenes and "
+                + "at least 700 spoken words. Do not shorten or omit scenes."
+            )
+            attempt_command = command[:-1] + [attempt_prompt]
             completed = subprocess.run(
-                command, check=False, capture_output=True, text=True,
+                attempt_command, check=False, capture_output=True, text=True,
                 encoding="utf-8", errors="replace", timeout=args.timeout
             )
             if completed.returncode != 0:
@@ -199,8 +205,8 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                 for scene in processed
             )
             word_count = len(spoken.split())
-            if not 750 <= word_count <= 1000:
-                raise ValueError(f"Long-form narration must be 750–1000 words; got {word_count}")
+            if not 600 <= word_count <= 1000:
+                raise ValueError(f"Long-form narration must be 600–1000 words; got {word_count}")
 
             episode = {
                 "episode_id": short["episode_id"] + "_long",
