@@ -1,0 +1,310 @@
+{
+  "episode_id": "episode_009_long",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Lantern with No Light",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "teamwork",
+    "curiosity"
+  ],
+  "moral": "imagination can brighten an ordinary day",
+  "source_short_episode": "episode_009",
+  "formats": {
+    "short": {
+      "enabled": false,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": true,
+      "target_seconds": 420,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Story Moment 01",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft golden sunset bathes the forest as Bruno sits on a mossy log, his small hands curled into a fist. A young hedgehog, with wide eyes and a curious expression, stands nearby, holding a plain paper lantern.",
+      "narration": "Bruno sat on a mossy log, his small hands curled into a fist. A young hedgehog, with wide eyes and a curious expression, stood nearby, holding a plain paper lantern. The hedgehog looked at the lantern, then at Bruno, and smiled.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Why is your lantern so plain?"
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "Story Moment 02",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog looks at the lantern, then at Bruno, and says, 'I need a better way to light my path for the evening walk.' Bruno watches as the hedgehog tries to hold the lantern, but it falls.",
+      "narration": "The hedgehog looked at the lantern, then at Bruno, and said, 'I need a better way to light my path for the evening walk.' Bruno watched as the hedgehog tried to hold the lantern, but it fell to the ground.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "It's not enough. I need something that will glow."
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "Story Moment 03",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno looks around, seeing a pile of fallen leaves and flower shapes scattered on the ground. He picks up a leaf and examines it closely.",
+      "narration": "Bruno looked around, seeing a pile of fallen leaves and flower shapes scattered on the ground. He picked up a leaf and examined it closely, noticing the way the light caught the edges of the leaf.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Maybe I can use these to make a lantern!"
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "Story Moment 04",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit together, using leaves and flower shapes to create a decorative lantern. Bruno holds one end, and the hedgehog holds the other.",
+      "narration": "Bruno and the hedgehog sat together, using leaves and flower shapes to create a decorative lantern. Bruno held one end, and the hedgehog held the other, working carefully to make it look beautiful.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Let's make a lantern that glows, not just looks nice!"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "Story Moment 05",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno work together, placing leaves and flowers in the lantern. They add some colorful pieces and hold it up to the light.",
+      "narration": "They added some colorful pieces and held it up to the light, watching as the leaves shimmered in the glow of the sunset.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "It's brighter now! It's like a little fire!"
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "Story Moment 06",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog takes the lantern and walks toward the forest edge, holding it high. Bruno sits on the log, watching as the lantern glows softly in the sunset.",
+      "narration": "The hedgehog took the lantern and walked toward the forest edge, holding it high. Bruno sat on the log, watching as the lantern glowed softly in the sunset.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "It's perfect! I can see the path now."
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "title": "Story Moment 07",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit together, sharing a small piece of bread and cheese. They both smile, happy with their work.",
+      "narration": "Bruno and the hedgehog sat together, sharing a small piece of bread and cheese. They both smiled, happy with their work.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "I'm glad we worked together!"
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "title": "Story Moment 08",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog walks through the forest, the lantern glowing softly. Bruno sits on the log, watching as the light dances in the trees.",
+      "narration": "The hedgehog walked through the forest, the lantern glowing softly. Bruno sat on the log, watching as the light danced in the trees.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I can see the path now, and it's brighter than ever."
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "title": "Story Moment 09",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno looks up at the sky, smiling. He sees the stars and feels a warm feeling of joy.",
+      "narration": "Bruno looked up at the sky, smiling. He saw the stars and felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "It's beautiful, isn't it?"
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "title": "Story Moment 10",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile.",
+      "narration": "Bruno and the hedgehog sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm glad we made this together."
+        }
+      ]
+    },
+    {
+      "id": "scene_11",
+      "title": "Story Moment 11",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno walk through the forest, the lantern glowing softly. They see a small stream and a bright sky.",
+      "narration": "The hedgehog and Bruno walked through the forest, the lantern glowing softly. They saw a small stream and a bright sky.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "It's like we're on a magical journey."
+        }
+      ]
+    },
+    {
+      "id": "scene_12",
+      "title": "Story Moment 12",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit by the stream, the lantern glowing softly. They both look at the water, feeling a sense of peace.",
+      "narration": "Bruno and the hedgehog sat by the stream, the lantern glowing softly. They looked at the water, feeling a sense of peace.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "It's so peaceful here."
+        }
+      ]
+    },
+    {
+      "id": "scene_13",
+      "title": "Story Moment 13",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog play with leaves in the grass. They laugh as they chase each other, the lantern glowing softly in the background.",
+      "narration": "Bruno and the hedgehog played with leaves in the grass. They laughed as they chased each other, the lantern glowing softly in the background.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "We're so happy together!"
+        }
+      ]
+    },
+    {
+      "id": "scene_14",
+      "title": "Story Moment 14",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile, and they both feel a warm feeling of joy.",
+      "narration": "The hedgehog and Bruno sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile, and they both felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm so glad we did this together."
+        }
+      ]
+    },
+    {
+      "id": "scene_15",
+      "title": "Story Moment 15",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno walk through the forest, the lantern glowing softly. They see a small tree with flowers and leaves.",
+      "narration": "The hedgehog and Bruno walked through the forest, the lantern glowing softly. They saw a small tree with flowers and leaves.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "This is so beautiful."
+        }
+      ]
+    },
+    {
+      "id": "scene_16",
+      "title": "Story Moment 16",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile, and they both feel a warm feeling of joy.",
+      "narration": "The hedgehog and Bruno sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile, and they both felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm glad we made this together."
+        }
+      ]
+    },
+    {
+      "id": "scene_17",
+      "title": "Story Moment 17",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile, and they both feel a warm feeling of joy.",
+      "narration": "Bruno and the hedgehog sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile, and they both felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm so glad we did this together."
+        }
+      ]
+    },
+    {
+      "id": "scene_18",
+      "title": "Story Moment 18",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The hedgehog and Bruno walk through the forest, the lantern glowing softly. They see a small stream and a bright sky.",
+      "narration": "The hedgehog and Bruno walked through the forest, the lantern glowing softly. They saw a small stream and a bright sky.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "It's so peaceful here."
+        }
+      ]
+    },
+    {
+      "id": "scene_19",
+      "title": "Story Moment 19",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile, and they both feel a warm feeling of joy.",
+      "narration": "Bruno and the hedgehog sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile, and they both felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm glad we did this together."
+        }
+      ]
+    },
+    {
+      "id": "scene_20",
+      "title": "Story Moment 20",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the hedgehog sit on the log, looking at the lantern. The hedgehog gives Bruno a small smile, and they both feel a warm feeling of joy.",
+      "narration": "Bruno and the hedgehog sat on the log, looking at the lantern. The hedgehog gave Bruno a small smile, and they both felt a warm feeling of joy.",
+      "dialogue": [
+        {
+          "speaker": "Hedgehog",
+          "text": "I'm so glad we did this together."
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png",
+    "scene_06": "scene_06.png",
+    "scene_07": "scene_07.png",
+    "scene_08": "scene_08.png",
+    "scene_09": "scene_09.png",
+    "scene_10": "scene_10.png",
+    "scene_11": "scene_11.png",
+    "scene_12": "scene_12.png",
+    "scene_13": "scene_13.png",
+    "scene_14": "scene_14.png",
+    "scene_15": "scene_15.png",
+    "scene_16": "scene_16.png",
+    "scene_17": "scene_17.png",
+    "scene_18": "scene_18.png",
+    "scene_19": "scene_19.png",
+    "scene_20": "scene_20.png"
+  }
+}
