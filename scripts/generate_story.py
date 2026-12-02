@@ -656,7 +656,7 @@ Required top-level keys: "title", "themes", "moral", "scenes".
 The title must be exactly "{plan['title']}".
 There must be exactly five scenes. Every scene requires: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Use ids scene_01 through scene_05; duration_seconds is 10.
-Narration: one short sentence per scene. Dialogue: an array of objects with "speaker" and "text"; maximum one short dialogue line per scene.
+Narration: exactly one clear, complete sentence of 12–17 spoken words per scene. Avoid long compound sentences. Dialogue: an array of objects with "speaker" and "text"; at most one very short dialogue line in the entire episode.
 Total spoken words across narration and dialogue: 65–85.
 Each scene must advance the specified premise. Do not reuse the events, problem, solution, characters, or discovery in previous episodes.
 
@@ -725,6 +725,16 @@ def make_fallback(episode_id, plan, character):
     }
 
 
+def compact_words(text, max_words):
+    """Keep a readable short narration beat within a spoken-word budget."""
+    text = " ".join(str(text).split())
+    words = text.split()
+    if len(words) <= max_words:
+        return text
+    shortened = " ".join(words[:max_words]).rstrip(",;:-")
+    return shortened + "."
+
+
 def validate_model_story(raw, episode_id, plan, history, character):
     if not isinstance(raw, dict):
         raise ValueError("Model output is not a JSON object")
@@ -755,9 +765,24 @@ def validate_model_story(raw, episode_id, plan, history, character):
             "title": str(scene["title"]).strip(),
             "duration_seconds": 10,
             "visual_prompt": f"{BRUNO_ANCHOR} {identity} {str(scene['visual_prompt']).strip()}",
-            "narration": str(scene["narration"]).strip(),
+            "narration": compact_words(scene["narration"], 17),
             "dialogue": dialogue
         })
+
+    # Five concise narration beats make a clean 30–45 second Short. Keep at most
+    # one tiny spoken dialogue line so the total never exceeds the word budget.
+    narration_words = sum(len(scene["narration"].split()) for scene in scenes)
+    dialogue_budget = max(0, 85 - narration_words)
+    dialogue_kept = False
+    for scene in scenes:
+        if not dialogue_kept and scene["dialogue"] and dialogue_budget >= 2:
+            line = scene["dialogue"][0]
+            line["text"] = compact_words(line["text"], min(4, dialogue_budget))
+            if line["text"]:
+                dialogue_budget -= len(line["text"].split())
+                dialogue_kept = True
+        else:
+            scene["dialogue"] = []
 
     spoken = " ".join(
         scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"])
