@@ -147,27 +147,50 @@ No text, titles, captions, logos, or watermarks inside the image itself.
 
             processed = []
             for index, scene in enumerate(scenes, start=1):
-                for field in ("title", "visual_prompt", "narration", "dialogue"):
-                    if field not in scene:
-                        raise ValueError(f"Scene {index} is missing {field}")
-                if not str(scene["narration"]).strip():
+                if not isinstance(scene, dict):
+                    raise ValueError(f"Scene {index} must be a JSON object")
+
+                narration = str(scene.get("narration", scene.get("voiceover", ""))).strip()
+                if not narration:
                     raise ValueError(f"Scene {index} narration is empty")
-                if not isinstance(scene["dialogue"], list):
+
+                # Small local models occasionally omit optional creative metadata.
+                # Recover it from the actual narration rather than rejecting a usable story.
+                title = str(
+                    scene.get("title")
+                    or scene.get("scene_title")
+                    or scene.get("heading")
+                    or f"Story Moment {index:02d}"
+                ).strip()
+                visual_prompt = str(
+                    scene.get("visual_prompt")
+                    or scene.get("image_prompt")
+                    or (
+                        "Show this distinct story moment: " + narration
+                        + ". Match Bruno to the exact approved reference image and canonical clothing. "
+                        + "Use a child-friendly cinematic 3D storybook composition, warm natural light, "
+                        + "clear character expressions, and a distinct camera angle. No text or watermark."
+                    )
+                ).strip()
+                raw_dialogue = scene.get("dialogue", [])
+                if raw_dialogue is None:
+                    raw_dialogue = []
+                if not isinstance(raw_dialogue, list):
                     raise ValueError(f"Scene {index} dialogue must be a list")
                 dialogue = [
                     {
                         "speaker": str(line.get("speaker", "Bruno")),
                         "text": str(line.get("text", "")).strip()
                     }
-                    for line in scene["dialogue"][:1]
+                    for line in raw_dialogue[:1]
                     if isinstance(line, dict) and str(line.get("text", "")).strip()
                 ]
                 processed.append({
                     "id": f"scene_{index:02d}",
-                    "title": str(scene["title"]).strip(),
+                    "title": title,
                     "duration_seconds": 20,
-                    "visual_prompt": BRUNO_ANCHOR + " " + str(scene["visual_prompt"]).strip(),
-                    "narration": str(scene["narration"]).strip(),
+                    "visual_prompt": BRUNO_ANCHOR + " " + visual_prompt,
+                    "narration": narration,
                     "dialogue": dialogue
                 })
 
