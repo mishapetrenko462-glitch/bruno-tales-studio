@@ -1,0 +1,65 @@
+name: Bruno Tales Landscape Export
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/landscape-export.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-landscape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Restore approved Bruno reference image
+        run: |
+          cat assets/characters/reference_parts/part*.b64 > /tmp/bruno_reference.b64
+          base64 --decode /tmp/bruno_reference.b64 > assets/characters/bruno_reference.webp
+          file assets/characters/bruno_reference.webp
+      - name: Download male English voice model
+        run: |
+          mkdir -p assets/voices
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx -o assets/voices/en_US-bryce-medium.onnx
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx.json -o assets/voices/en_US-bryce-medium.onnx.json
+      - name: Create widescreen scene cards without distorting Bruno
+        run: |
+          python scripts/create_scene_art.py stories/episode_008.json \
+            --reference-image assets/characters/bruno_reference.webp \
+            --aspect horizontal \
+            --output output/episode_008_horizontal
+      - name: Validate source story
+        run: python scripts/validate_episode.py stories/episode_008.json
+      - name: Generate Bryce narration and subtitles
+        run: |
+          python scripts/generate_voice.py stories/episode_008.json \
+            --voice-dir assets/voices \
+            --output output/episode_008_horizontal/voice
+      - name: Render horizontal 16:9 MP4
+        run: |
+          python scripts/render_episode.py stories/episode_008.json \
+            --output output/episode_008_horizontal \
+            --aspect horizontal \
+            --audio output/episode_008_horizontal/voice/narration.wav \
+            --timings output/episode_008_horizontal/voice/scene_timings.json
+      - name: Upload landscape preview
+        uses: actions/upload-artifact@v6
+        with:
+          name: bruno-tales-episode-008-landscape-preview
+          path: output/episode_008_horizontal/
+          if-no-files-found: error
+          retention-days: 7
+
+# This workflow exports a widescreen preview from an existing approved episode.
+# It is not yet a full 5–10 minute long-form story generator.
