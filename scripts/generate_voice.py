@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesize a narrated episode with Piper and write scene-level timing + subtitles."""
+"""Synthesize episode narration with Piper and write scene timings + SRT."""
 import argparse
 import json
 import sys
@@ -68,17 +68,18 @@ def main():
         with wave.open(str(scene_wav), "wb") as wav_file:
             voice.synthesize_wav(text, wav_file)
         duration = wav_duration(scene_wav)
+        video_duration = duration + (args.pause if index < len(episode["scenes"]) else 0.0)
         scene_files.append(scene_wav)
         scene_timings.append({
             "scene_id": scene["id"],
             "start": round(cursor, 3),
             "end": round(cursor + duration, 3),
             "duration": round(duration, 3),
+            "video_duration": round(video_duration, 3),
             "subtitle": text
         })
-        cursor += duration + args.pause
+        cursor += video_duration
 
-    # Join mono PCM WAV segments without transcoding.
     narration_path = output_dir / "narration.wav"
     with wave.open(str(scene_files[0]), "rb") as first:
         params = first.getparams()
@@ -94,7 +95,6 @@ def main():
             if index < len(scene_files) - 1 and silence:
                 combined.writeframes(silence)
 
-    # Subtitle blocks use each scene's spoken duration; gaps are retained between scenes.
     srt_lines = []
     for index, item in enumerate(scene_timings, start=1):
         srt_lines.extend([
