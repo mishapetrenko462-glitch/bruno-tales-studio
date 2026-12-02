@@ -16,15 +16,14 @@ def main():
     if not src.is_file():
         raise FileNotFoundError(f"Missing approved Bruno reference: {src}")
     with Image.open(src) as im:
-        im=im.convert("RGB")
-        w,h=im.size
-        # Focus on the central bear and crop away most unrelated birds and flowers.
-        crop=im.crop((int(w*.22),int(h*.22),int(w*.80),h))
+        # Use the entire approved portrait. Cropping here can remove Bruno's ears and head.
+        source=im.convert("RGB")
         session=new_session(args.model)
-        cutout=remove(crop,session=session).convert("RGBA")
-    alpha=cutout.getchannel("A").point(lambda v: 0 if v<16 else v)
+        cutout=remove(source,session=session).convert("RGBA")
+    alpha=cutout.getchannel("A").point(lambda v: 0 if v<20 else v)
     cutout.putalpha(alpha)
-    bbox=cutout.getbbox()
+    # Trim using the alpha channel specifically, not hidden RGB values in transparent pixels.
+    bbox=alpha.getbbox()
     if not bbox:
         raise RuntimeError("U2-Net did not detect Bruno in the reference image")
     cutout=cutout.crop(bbox)
