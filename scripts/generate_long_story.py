@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Expand an approved Bruno Tales Short into an original 5–7 minute long-form story."""
+import argparse
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+MODEL_DEFAULT = "Qwen/Qwen3-1.7B-GGUF:Q8_0"
+BRUNO_ANCHOR = (
+    "Bruno must match the user-approved reference image exactly: a small fluffy "
+    "caramel-brown teddy bear cub, large round head, rounded ears with soft pink "
+    "inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark "
+    "brown nose and a gentle smile. He wears a teal-green collared short-sleeved "
+    "shirt, a khaki-beige safari vest with front pockets and visible stitching, "
+    "brown backpack shoulder straps with small buckles, and a small brass compass "
+    "pendant at the center of his chest. Keep this design unchanged in every scene. "
+    "No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes."
+)
+
+
+def extract_json(output):
+    start = output.find("{")
+    if start < 0:
+        raise ValueError("No JSON object in model response")
+    depth, in_string, escaped = 0, False, False
+    for index, char in enumerate(output[start:], start=start):
+        if in_string:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == '"':
+                in_string = False
+            continue
+        if char == '"':
+            in_string = True
+        elif char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                return json.loads(output[start:index + 1])
+    raise ValueError("Incomplete JSON object returned by Qwen3")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("short_episode")
+    parser.add_argument("--output", required=True)
+    parser.add_argument("--llama", default="llama")
+    parser.add_argument("--model", default=MODEL_DEFAULT)
+    parser.add_argument("--timeout", type=int, default=1800)
+    args = parser.parse_args()
+
+    source_path = Path(args.short_episode)
+    target = Path(args.output)
+    if not source_path.is_file():
+        print(f"ERROR: Source Short not found: {source_path}", file=sys.stderr)
+        return 2
+    if target.exists():
+        print(f"ERROR: Long-form episode already exists: {target}", file=sys.stderr)
+        return 2
+
+    short = json.loads(source_path.read_text(encoding="utf-8"))
+    short_scenes = short.get("scenes", [])
+    if len(short_scenes) != 5:
+        print("ERROR: Source Short must have exactly five scenes", file=sys.stderr)
+        return 1
+
+    source_summary = {
+        "title": short.get("title", ""),
+        "moral": short.get("moral", ""),
+        "themes": short.get("themes", []),
+        "scenes": [
+            {
+                "title": scene.get("title", ""),
+                "narration": scene.get("narration", ""),
+                "dialogue": scene.get("dialogue", [])
+            }
+            for scene in short_scenes
+        ]
+    }
+
+    prompt = f"""/no_think
+You are the head writer of Bruno Tales, an original, gentle English-language 3D storybook cartoon for children aged 3–7.
+
+Expand the approved short story below into a complete long-form episode for a 5–7 minute YouTube cartoon.
+Keep the same central premise, main characters, setting, and happy ending. Add meaningful intermediate moments, kind interactions, a small age-appropriate setback, a thoughtful solution, and a warm emotional payoff. Do not simply repeat the short narration with extra filler.
+
+APPROVED STORY:
+{json.dumps(source_summary, ensure_ascii=False, indent=2)}
+
+BRUNO'S CANONICAL DESIGN:
+{BRUNO_ANCHOR}
+
+VOICE AND TONE:
+- Natural, simple American English for a warm male storybook narrator.
+- Suitable for children aged 3–7.
+- Gentle humor, clear emotions, short sentences, and a hopeful ending.
+- No violence, frightening danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
+- Keep the same story world and character relationships as the approved Short.
+
+OUTPUT:
+Return ONLY one valid JSON object, no Markdown fences or commentary.
+Top-level keys: "title", "themes", "moral", "scenes".
+The title must be exactly "{short.get('title', '')}".
+Create exactly 20 sequential scenes with ids scene_01 through scene_20.
+Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
+Set duration_seconds to 20 for each scene.
+Each narration must be a complete, natural paragraph of 35–50 spoken words. Do not use fragments.
+Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
+The combined narration and dialogue must contain 850–1000 spoken words total.
+Do not repeat whole sentences or scenes. Each scene must add new story information or a new emotional beat.
+Use a clear beginning, development, setback, teamwork, resolution, and closing message across the 20 scenes.
+Every visual_prompt should describe a distinct shot or action, and it must explicitly say Bruno matches the exact canonical design above.
+No text, titles, captions, logos, or watermarks inside the image itself.
+"""
+    command = [
+        args.llama, "cli", "-hf", args.model,
+        "--single-turn", "--no-display-prompt", "--jinja",
+        "--temp", "0.68", "--top-p", "0.86", "--top-k", "32",
+        "--presence-penalty", "1.4",
+        "-c", "12288", "-n", "3600", "-t", "4", "-p", prompt
+    ]
+
+    last_error = None
+    episode = None
+    for attempt in range(1, 3):
+        print(f"Generating long-form episode, attempt {attempt}/2: {short.get('title', '')}", flush=True)
+        try:
+            completed = subprocess.run(
+                command, check=False, capture_output=True, text=True,
+                encoding="utf-8", errors="replace", timeout=args.timeout
+            )
+            if completed.returncode != 0:
+                raise RuntimeError((completed.stderr or "llama.cpp failed")[-3000:])
+            raw = extract_json(completed.stdout)
+            if str(raw.get("title", "")).strip() != str(short.get("title", "")).strip():
+                raise ValueError("Long-form title must match the approved Short")
+            if not isinstance(raw.get("themes"), list) or not raw.get("moral"):
+                raise ValueError("Long-form story must include themes and a moral")
+            scenes = raw.get("scenes")
+            if not isinstance(scenes, list) or len(scenes) != 20:
+                raise ValueError("Long-form story must contain exactly 20 scenes")
+
+            processed = []
+            for index, scene in enumerate(scenes, start=1):
+                for field in ("title", "visual_prompt", "narration", "dialogue"):
+                    if field not in scene:
+                        raise ValueError(f"Scene {index} is missing {field}")
+                if not str(scene["narration"]).strip():
+                    raise ValueError(f"Scene {index} narration is empty")
+                if not isinstance(scene["dialogue"], list):
+                    raise ValueError(f"Scene {index} dialogue must be a list")
+                dialogue = [
+                    {
+                        "speaker": str(line.get("speaker", "Bruno")),
+                        "text": str(line.get("text", "")).strip()
+                    }
+                    for line in scene["dialogue"][:1]
+                    if isinstance(line, dict) and str(line.get("text", "")).strip()
+                ]
+                processed.append({
+                    "id": f"scene_{index:02d}",
+                    "title": str(scene["title"]).strip(),
+                    "duration_seconds": 20,
+                    "visual_prompt": BRUNO_ANCHOR + " " + str(scene["visual_prompt"]).strip(),
+                    "narration": str(scene["narration"]).strip(),
+                    "dialogue": dialogue
+                })
+
+            spoken = " ".join(
+                scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"])
+                for scene in processed
+            )
+            word_count = len(spoken.split())
+            if not 850 <= word_count <= 1000:
+                raise ValueError(f"Long-form narration must be 850–1000 words; got {word_count}")
+
+            episode = {
+                "episode_id": short["episode_id"] + "_long",
+                "series": "Bruno Tales",
+                "title": short["title"],
+                "language": "en-US",
+                "target_age": "3–7",
+                "themes": raw["themes"],
+                "moral": str(raw["moral"]),
+                "source_short_episode": short["episode_id"],
+                "formats": {
+                    "short": {"enabled": False, "target_seconds": 55, "aspect_ratio": "9:16"},
+                    "long": {"enabled": True, "target_seconds": 420, "aspect_ratio": "16:9"}
+                },
+                "scenes": processed,
+                "assets": {scene["id"]: scene["id"] + ".png" for scene in processed}
+            }
+            break
+        except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError, RuntimeError, json.JSONDecodeError) as exc:
+            last_error = str(exc)
+            print(f"WARNING: long-form attempt {attempt} rejected: {last_error}", file=sys.stderr)
+
+    if episode is None:
+        print(f"ERROR: Could not create a valid long-form story: {last_error}", file=sys.stderr)
+        return 1
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(episode, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Created long-form story: {target} ({word_count} spoken words)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
