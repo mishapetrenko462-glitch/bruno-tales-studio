@@ -88,9 +88,13 @@ def main():
     width, height = (1080, 1920) if args.aspect == "vertical" else (1920, 1080)
     work = output / args.aspect
     work.mkdir(parents=True, exist_ok=True)
-    concat = work / "concat.txt"
-    lines = []
-    for index, (scene, timing) in enumerate(zip(episode["scenes"], timings), start=1):
+    clips_list = work / "clips.txt"
+    clip_lines = []
+    audio_duration = float(timing_data["duration_seconds"])
+    elapsed = 0.0
+    scenes = episode["scenes"]
+
+    for index, (scene, timing) in enumerate(zip(scenes, timings), start=1):
         frame = work / f"scene_{index:02d}.png"
         asset_name = episode.get("assets", {}).get(scene["id"])
         asset = episode_path.parent.parent / "assets" / "scenes" / episode["episode_id"] / asset_name if asset_name else None
@@ -98,20 +102,35 @@ def main():
             with Image.open(asset) as source:
                 source.convert("RGB").resize((width, height)).save(frame)
         else:
-            make_card(scene, index, len(episode["scenes"]), frame, (width, height))
-        lines.append(f"file '{frame.resolve()}'\nduration {float(timing['video_duration']):.3f}\n")
+            make_card(scene, index, len(scenes), frame, (width, height))
 
-    final_frame = work / f"scene_{len(episode['scenes']):02d}.png"
-    lines.append(f"file '{final_frame.resolve()}'\n")
-    concat.write_text("".join(lines), encoding="utf-8")
+        if index < len(scenes):
+            clip_duration = float(timing["video_duration"])
+        else:
+            # Make the final scene fill the remaining audio duration exactly.
+            clip_duration = max(0.1, audio_duration - elapsed)
+        frame_count = max(1, round(clip_duration * 24))
+        clip_path = work / f"clip_{index:02d}.mp4"
+        clip_cmd = [
+            ffmpeg, "-y", "-loop", "1", "-framerate", "24", "-i", str(frame),
+            "-frames:v", str(frame_count),
+            "-vf", f"scale={width}:{height},format=yuv420p",
+            "-r", "24", "-c:v", "libx264", "-preset", "veryfast",
+            "-pix_fmt", "yuv420p", "-an", str(clip_path)
+        ]
+        subprocess.run(clip_cmd, check=True)
+        clip_lines.append(f"file '{clip_path.resolve()}'\\n")
+        elapsed += frame_count / 24.0
+
+    clips_list.write_text("".join(clip_lines), encoding="utf-8")
     target = output / f"{episode['episode_id']}_{args.aspect}_narrated.mp4"
     cmd = [
-        ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
+        ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(clips_list),
         "-i", str(audio_path),
-        "-t", f"{float(timing_data['duration_seconds']):.3f}",
-        "-vf", f"scale={width}:{height},format=yuv420p",
+        "-t", f"{audio_duration:.3f}",
+        "-vf", "format=yuv420p",
         "-r", "24", "-c:v", "libx264", "-preset", "veryfast",
-        "-c:a", "aac", "-b:a", "128k", "-shortest",
+        "-c:a", "aac", "-b:a", "128k",
         "-movflags", "+faststart", str(target)
     ]
     subprocess.run(cmd, check=True)
