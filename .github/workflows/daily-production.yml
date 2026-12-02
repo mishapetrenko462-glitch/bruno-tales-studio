@@ -1,6 +1,10 @@
 name: Bruno Tales Daily Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_story.py"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
