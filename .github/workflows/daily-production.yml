@@ -1,13 +1,6 @@
 name: Bruno Tales Daily Production
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "stories/**"
-      - "scripts/**"
-      - "requirements.txt"
-      - ".github/workflows/daily-production.yml"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
@@ -61,16 +54,10 @@ jobs:
           mkdir -p assets/voices
           curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx -o assets/voices/en_US-bryce-medium.onnx
           curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx.json -o assets/voices/en_US-bryce-medium.onnx.json
-      - name: Extract Bruno from approved reference image
-        run: |
-          python scripts/prepare_character.py \
-            --input assets/characters/bruno_reference.webp \
-            --output "output/$EPISODE_ID/character/bruno_cutout.png" \
-            --model isnet-general-use
-      - name: Create forest scenes with the approved Bruno
+      - name: Create scenes with the intact approved Bruno reference
         run: |
           python scripts/create_scene_art.py "$EPISODE_FILE" \
-            --character-cutout "output/$EPISODE_ID/character/bruno_cutout.png" \
+            --reference-image assets/characters/bruno_reference.webp \
             --output "output/$EPISODE_ID/scenes"
       - name: Validate generated episode
         run: python scripts/validate_episode.py "$EPISODE_FILE"
