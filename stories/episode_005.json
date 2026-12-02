@@ -1,0 +1,119 @@
+{
+  "episode_id": "episode_005",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Lost Leaf",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "Kindness",
+    "Discovery",
+    "Nature's Magic"
+  ],
+  "moral": "A kind heart can uncover hidden wonders in the world around us.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "A Quiet Forest Morning",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft, warm morning in a forest. Bruno the bear sits on a mossy rock, surrounded by tall trees with golden sunlight filtering through the leaves. The air is still and peaceful, with gentle rustling of foliage. Bruno's warm caramel-brown fur is soft and fluffy, his large round head and pink inner ears are visible, and he wears his teal/forest-green shirt and khaki-beige vest. A gentle breeze carries the scent of pine and earth.",
+      "narration": "Good morning, friends! Bruno the little bear sat on a mossy rock, watching the world go by. The trees whispered in the wind, and the sun smiled down on the land.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, forest!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I like the quiet morning."
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "A Strange Leaf Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno notices a small, glowing leaf floating gently in the air. It lands softly on a nearby log. Bruno's eyes widen in curiosity as he approaches it. The leaf is slightly curled and has a soft glow that illuminates the forest. Bruno's face shows a mix of wonder and gentle excitement.",
+      "narration": "Bruno noticed a strange leaf floating in the air. It looked different from the others, glowing softly with a gentle light.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "This leaf is glowing!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "It's like it's telling a story."
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "A Kind Friend Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A friendly rabbit appears near the leaf, curious and smiling. Bruno approaches the rabbit, who offers a gentle hand. The rabbit's soft fur is a light cream color, and his eyes are large and expressive. Bruno's face shows a warm, friendly smile as he reaches out to touch the rabbit's hand.",
+      "narration": "A kind friend appeared. The rabbit smiled and said, 'I'm just exploring the forest.'",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, rabbit!"
+        },
+        {
+          "speaker": "Rabbit",
+          "text": "Hi, Bruno! I'm curious about this leaf."
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "The Leaf's Secret",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit sit together under the glowing leaf. The leaf pulses gently, and the rabbit explains that it is a magical leaf that can reveal hidden wonders of the forest. The forest seems to come alive around them, with colors and sounds changing as they listen.",
+      "narration": "The rabbit explained that the leaf was a magical one. It could reveal the secrets of the forest and share stories with those who listened carefully.",
+      "dialogue": [
+        {
+          "speaker": "Rabbit",
+          "text": "This leaf is special. It reveals hidden wonders."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I want to learn more!"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "A New Adventure Begins",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit explore the forest together, following the glowing leaf. They discover a hidden path through the trees, where flowers bloom in colors that change with the light. The forest feels magical and welcoming, and Bruno's face shows a wide smile of happiness and wonder.",
+      "narration": "And so, a new adventure began. Bruno and his kind friend explored the forest together, learning about the magic of nature and the power of kindness.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "This is amazing!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I love the forest!"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
