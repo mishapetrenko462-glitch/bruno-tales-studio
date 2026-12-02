@@ -84,12 +84,15 @@ def main():
     with wave.open(str(scene_files[0]), "rb") as first:
         params = first.getparams()
     with wave.open(str(narration_path), "wb") as combined:
-        combined.setparams(params)
+        combined.setparams((params.nchannels, params.sampwidth, params.framerate, 0, params.comptype, params.compname))
         silence_frames = int(params.framerate * args.pause)
         silence = b"\x00" * silence_frames * params.nchannels * params.sampwidth
         for index, scene_wav in enumerate(scene_files):
             with wave.open(str(scene_wav), "rb") as source:
-                if source.getparams()[:4] != params[:4]:
+                source_params = source.getparams()
+                source_format = (source_params.nchannels, source_params.sampwidth, source_params.framerate, source_params.comptype, source_params.compname)
+                expected_format = (params.nchannels, params.sampwidth, params.framerate, params.comptype, params.compname)
+                if source_format != expected_format:
                     raise RuntimeError("Piper generated inconsistent WAV audio formats")
                 combined.writeframes(source.readframes(source.getnframes()))
             if index < len(scene_files) - 1 and silence:
