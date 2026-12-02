@@ -105,7 +105,9 @@ def main():
     for index, (scene, timing) in enumerate(zip(scenes, timings), start=1):
         frame = work / f"scene_{index:02d}.png"
         asset_name = episode.get("assets", {}).get(scene["id"])
-        asset = episode_path.parent.parent / "assets" / "scenes" / episode["episode_id"] / asset_name if asset_name else None
+        generated_asset = output / "scenes" / f"{scene['id']}.png"
+        repository_asset = episode_path.parent.parent / "assets" / "scenes" / episode["episode_id"] / asset_name if asset_name else None
+        asset = generated_asset if generated_asset.is_file() else repository_asset
         if asset and asset.is_file():
             with Image.open(asset) as source:
                 source.convert("RGB").resize((width, height)).save(frame)
@@ -122,7 +124,7 @@ def main():
         clip_cmd = [
             ffmpeg, "-y", "-loop", "1", "-framerate", "24", "-i", str(frame),
             "-frames:v", str(frame_count),
-            "-vf", f"scale={width}:{height},format=yuv420p",
+            "-vf", f"zoompan=z='min(1.0+on*0.00055,1.035)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={width}x{height}:fps=24,format=yuv420p",
             "-r", "24", "-c:v", "libx264", "-preset", "veryfast",
             "-pix_fmt", "yuv420p", "-an", str(clip_path)
         ]
