@@ -7,6 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+# Story pipeline hardening test — deterministic fallback and no-repeat plan bank.
 MODEL_DEFAULT = "Qwen/Qwen3-1.7B-GGUF:Q8_0"
 BRUNO_ANCHOR = (
     "Bruno must match the user-approved reference image exactly: a small fluffy "
