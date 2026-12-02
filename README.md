@@ -13,11 +13,11 @@ A free-first, cloud-based production pipeline for English-language children's ca
 2. llama.cpp runs the official Qwen3 1.7B GGUF model locally on the public GitHub runner to write a new story.
 3. Story JSON is validated and committed to `stories/` so later episodes can avoid repeating previous plots.
 4. Piper generates narration and subtitles.
-5. FFmpeg renders a vertical MP4 animatic.
+5. rembg/U2-Net removes the background from the approved Bruno reference.\n6. Pillow composites the same Bruno cutout into five forest scene plates, with scene-specific details.\n7. FFmpeg adds gentle camera zoom motion, narration and captions to render a vertical MP4.
 6. GitHub Actions uploads the story, WAV, SRT and MP4 as an artifact for seven days.
 
 ## Current limitations
-- The current video visuals are generated placeholder storyboard cards, not finished AI illustrations or full character animation.
+- The current scene plates reuse the exact approved Bruno cutout over procedurally painted forest backgrounds. This preserves his face and clothes, but does not generate new poses or full character animation.
 - The current automatic output is a narrated vertical Short. Long-form episodes and YouTube publishing are not yet enabled.
 - Public repository code is visible to anyone. Secrets must never be committed. YouTube OAuth has not been configured.
 - Public GitHub-hosted standard runners are free and unlimited under GitHub's published runner policy; model inference is local to the runner, not a paid hosted AI API.
