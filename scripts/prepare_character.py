@@ -10,7 +10,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--input",default="assets/characters/bruno_reference.webp")
     parser.add_argument("--output",default="output/character/bruno_cutout.png")
-    parser.add_argument("--model",default="u2net")
+    parser.add_argument("--model",default="isnet-general-use")
     args=parser.parse_args()
     src=Path(args.input)
     if not src.is_file():
