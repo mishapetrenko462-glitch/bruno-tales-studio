@@ -14,7 +14,7 @@ on:
     - cron: "0 6 * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: bruno-tales-production
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
@@ -33,32 +33,59 @@ jobs:
           python-version: "3.11"
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
-      - name: Download English male voice model
+      - name: Install llama.cpp CLI
+        run: |
+          export SKIP_CUDA=1 SKIP_ROCM=1 SKIP_VULKAN=1
+          curl -LsSf https://llama.app/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/llama" version
+      - name: Generate the next English story with Qwen3
+        run: |
+          python scripts/generate_story.py \
+            --stories-dir stories \
+            --character characters/bruno.json \
+            --llama "$HOME/.local/bin/llama" \
+            --model "Qwen/Qwen3-1.7B-GGUF:Q8_0"
+          EPISODE_FILE=$(find stories -maxdepth 1 -type f -name 'episode_*.json' | sort -V | tail -n 1)
+          if [ -z "$EPISODE_FILE" ]; then
+            echo "No episode JSON was generated"
+            exit 1
+          fi
+          EPISODE_ID=$(basename "$EPISODE_FILE" .json)
+          echo "EPISODE_FILE=$EPISODE_FILE" >> "$GITHUB_ENV"
+          echo "EPISODE_ID=$EPISODE_ID" >> "$GITHUB_ENV"
+          mkdir -p "output/$EPISODE_ID"
+          cp "$EPISODE_FILE" "output/$EPISODE_ID/episode.json"
+      - name: Download approved male English voice model
         run: |
           mkdir -p assets/voices
           curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx -o assets/voices/en_US-bryce-medium.onnx
           curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx.json -o assets/voices/en_US-bryce-medium.onnx.json
-      - name: Validate episode
-        run: python scripts/validate_episode.py stories/episode_001.json
+      - name: Validate generated episode
+        run: python scripts/validate_episode.py "$EPISODE_FILE"
       - name: Generate narration
-        run: python scripts/generate_voice.py stories/episode_001.json --voice-dir assets/voices --output output/episode_001/voice
+        run: python scripts/generate_voice.py "$EPISODE_FILE" --voice-dir assets/voices --output "output/$EPISODE_ID/voice"
       - name: Render narrated Short
         run: |
-          python scripts/render_episode.py stories/episode_001.json \
-            --output output/episode_001 \
+          python scripts/render_episode.py "$EPISODE_FILE" \
+            --output "output/$EPISODE_ID" \
             --aspect vertical \
-            --audio output/episode_001/voice/narration.wav \
-            --timings output/episode_001/voice/scene_timings.json
-      - name: Upload video and voice artifacts
+            --audio "output/$EPISODE_ID/voice/narration.wav" \
+            --timings "output/$EPISODE_ID/voice/scene_timings.json"
+      - name: Save generated story to repository history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$EPISODE_FILE"
+          git commit -m "Add AI-generated $EPISODE_ID story"
+          git push
+      - name: Upload video, audio, subtitles, and story
         uses: actions/upload-artifact@v6
         with:
-          name: bruno-tales-episode-001-narrated
-          path: |
-            output/episode_001/*_narrated.mp4
-            output/episode_001/voice/narration.wav
-            output/episode_001/voice/narration.srt
+          name: bruno-tales-${{ env.EPISODE_ID }}-narrated
+          path: output/${{ env.EPISODE_ID }}/
           if-no-files-found: error
           retention-days: 7
 
-# This workflow currently creates one narrated vertical test Short.
-# Long-form episodes and YouTube publishing will be enabled after review.
+# Daily generation creates one narrated vertical test Short.
+# Long-form episodes, full animated artwork, and YouTube publishing remain separate stages.
