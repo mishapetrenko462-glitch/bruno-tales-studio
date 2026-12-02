@@ -93,7 +93,7 @@ def main():
                 source.convert("RGB").resize((width, height)).save(frame)
         else:
             make_card(scene, index, len(episode["scenes"]), frame, (width, height))
-        lines.append(f"file '{frame.resolve()}'\nduration {float(timing['duration']):.3f}\n")
+        lines.append(f"file '{frame.resolve()}'\nduration {float(timing['video_duration']):.3f}\n")
 
     final_frame = work / f"scene_{len(episode['scenes']):02d}.png"
     lines.append(f"file '{final_frame.resolve()}'\n")
