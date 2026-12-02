@@ -30,8 +30,11 @@ jobs:
           sudo apt-get install -y ffmpeg
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
-      - name: Download English male voice
-        run: python -m piper.download_voices en_US-bryce-medium --download-dir assets/voices
+      - name: Download English male voice model
+        run: |
+          mkdir -p assets/voices
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx -o assets/voices/en_US-bryce-medium.onnx
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx.json -o assets/voices/en_US-bryce-medium.onnx.json
       - name: Validate episode
         run: python scripts/validate_episode.py stories/episode_001.json
       - name: Generate narration
