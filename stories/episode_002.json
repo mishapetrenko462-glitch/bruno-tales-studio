@@ -27,7 +27,7 @@
       "id": "scene_01",
       "title": "A Quiet Forest Morning",
       "duration_seconds": 10,
-      "visual_prompt": "Bruno is the same cute little warm-brown bear with blue eyes, a blue T-shirt, a green scarf, and a yellow backpack. A soft, golden morning light filters through a canopy of trees. Bruno the brown bear sits on a mossy rock, wearing his blue T-shirt, green scarf, and yellow backpack. The forest is calm, with birds chirping and a gentle breeze rustling leaves. Bruno's curious eyes watch the surroundings.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno is the same cute little warm-brown bear with large dark-brown eyes, a teal-green collared shirt, a khaki safari vest, and a brown backpack shoulder straps. A soft, golden morning light filters through a canopy of trees. Bruno the brown bear sits on a mossy rock, wearing his teal-green collared shirt, khaki safari vest, and brown backpack shoulder straps. The forest is calm, with birds chirping and a gentle breeze rustling leaves. Bruno's curious eyes watch the surroundings.",
       "narration": "A quiet morning in the forest. Bruno the bear sat on a rock, watching the world go by. The trees whispered in the wind, and the sun smiled down on the land.",
       "dialogue": [
         {
@@ -44,7 +44,7 @@
       "id": "scene_02",
       "title": "A Whispering Willow",
       "duration_seconds": 10,
-      "visual_prompt": "Bruno is the same cute little warm-brown bear with blue eyes, a blue T-shirt, a green scarf, and a yellow backpack. Bruno walks through a forest path, his eyes wide as he notices a willow tree with soft, glowing leaves. The leaves seem to move on their own, and a small, shimmering light dances in the air. Bruno's face is full of wonder.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno is the same cute little warm-brown bear with large dark-brown eyes, a teal-green collared shirt, a khaki safari vest, and a brown backpack shoulder straps. Bruno walks through a forest path, his eyes wide as he notices a willow tree with soft, glowing leaves. The leaves seem to move on their own, and a small, shimmering light dances in the air. Bruno's face is full of wonder.",
       "narration": "Bruno noticed something strange. The willow tree was whispering, and the leaves were glowing softly.",
       "dialogue": [
         {
@@ -61,7 +61,7 @@
       "id": "scene_03",
       "title": "A Kind Friend Appears",
       "duration_seconds": 10,
-      "visual_prompt": "Bruno is the same cute little warm-brown bear with blue eyes, a blue T-shirt, a green scarf, and a yellow backpack. Bruno stops in front of the willow tree. A small, white rabbit with big eyes appears, wearing a blue scarf and a yellow backpack. The rabbit looks puzzled but curious.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno is the same cute little warm-brown bear with large dark-brown eyes, a teal-green collared shirt, a khaki safari vest, and a brown backpack shoulder straps. Bruno stops in front of the willow tree. A small, white rabbit with big eyes appears, wearing a blue scarf and a brown backpack shoulder straps. The rabbit looks puzzled but curious.",
       "narration": "A friendly rabbit appeared. Bruno asked, 'What are you doing here?' The rabbit smiled and said, 'I'm just exploring.'",
       "dialogue": [
         {
@@ -78,7 +78,7 @@
       "id": "scene_04",
       "title": "The Whispering Tree's Secret",
       "duration_seconds": 10,
-      "visual_prompt": "Bruno is the same cute little warm-brown bear with blue eyes, a blue T-shirt, a green scarf, and a yellow backpack. Bruno and Lila sit by the willow tree. The leaves are still glowing, and they share a gentle conversation. Bruno listens as Lila explains that the tree is a guardian of secrets and wonders.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno is the same cute little warm-brown bear with large dark-brown eyes, a teal-green collared shirt, a khaki safari vest, and a brown backpack shoulder straps. Bruno and Lila sit by the willow tree. The leaves are still glowing, and they share a gentle conversation. Bruno listens as Lila explains that the tree is a guardian of secrets and wonders.",
       "narration": "Lila told Bruno that the willow tree was a keeper of secrets. It shared stories with those who listened carefully.",
       "dialogue": [
         {
@@ -95,7 +95,7 @@
       "id": "scene_05",
       "title": "A New Adventure Begins",
       "duration_seconds": 10,
-      "visual_prompt": "Bruno is the same cute little warm-brown bear with blue eyes, a blue T-shirt, a green scarf, and a yellow backpack. Bruno and Lila walk through the forest, the leaves glowing softly. They explore the woods, discovering new wonders. Bruno smiles, feeling happy and curious.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno is the same cute little warm-brown bear with large dark-brown eyes, a teal-green collared shirt, a khaki safari vest, and a brown backpack shoulder straps. Bruno and Lila walk through the forest, the leaves glowing softly. They explore the woods, discovering new wonders. Bruno smiles, feeling happy and curious.",
       "narration": "And so, a new adventure began. Bruno and Lila explored the forest together, learning about the magic of nature and the power of kindness.",
       "dialogue": [
         {
