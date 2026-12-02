@@ -1,0 +1,1 @@
+Add your own licensed 16:9 scene illustrations here using these names: scene_01.png through scene_05.png. The renderer resizes them for both landscape and vertical formats. If an image is missing, a simple drawn placeholder storyboard card is generated. Do not use artwork or music without the rights to publish it.
