@@ -3,7 +3,7 @@
 A free-first, cloud-based production pipeline for English-language children's cartoons.
 
 ## Canonical creative settings
-- Bruno: cute little warm-brown bear, blue eyes, blue T-shirt, green scarf, yellow backpack.
+- Bruno: match the user-approved reference image — fluffy caramel-brown teddy bear, large dark-brown eyes, cream muzzle, teal collared shirt, khaki safari vest with pockets, brown backpack straps, and brass compass pendant. Never use the former blue-shirt / green-scarf / yellow-backpack design.
 - Narrator: Piper `en_US-bryce-medium`, warm male American English storybook voice.
 - Story language: English (en-US).
 - No n8n. The computer does not need to stay on.
