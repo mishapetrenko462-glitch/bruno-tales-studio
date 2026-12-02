@@ -112,7 +112,7 @@ Use ids scene_01 through scene_05.
 "visual_prompt" must be a detailed image-generation prompt and explicitly preserve Bruno's canonical design wherever Bruno appears.
 "narration" must contain all story narration in English.
 "dialogue" must be an array of objects with "speaker" and "text". Use no more than 2 short dialogue lines in any scene.
-Make the combined narration and dialogue approximately 90–115 spoken words total, suitable for a 45–60 second YouTube Short.
+Make the combined narration and dialogue approximately 65–85 spoken words total, suitable for a 40–55 second YouTube Short. Be concise: one short narration sentence and at most one brief dialogue exchange per scene.
 Give the adventure a clear beginning, a small problem, a kind/helpful response, and a satisfying ending.
 Do not reuse previous episode titles or plots.
 
