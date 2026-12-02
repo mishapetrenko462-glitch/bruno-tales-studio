@@ -9,6 +9,7 @@ import textwrap
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
+import imageio_ffmpeg
 
 
 def get_font(size: int):
@@ -55,14 +56,19 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("episode")
     parser.add_argument("--output", default="output/episode_001")
-    parser.add_argument("--ffmpeg", default="ffmpeg")
+    parser.add_argument("--ffmpeg", default=None)
     parser.add_argument("--aspect", choices=("vertical", "horizontal"), default="vertical")
     parser.add_argument("--audio", default="output/episode_001/voice/narration.wav")
     parser.add_argument("--timings", default="output/episode_001/voice/scene_timings.json")
     args = parser.parse_args()
 
-    if not shutil.which(args.ffmpeg):
-        print("ERROR: FFmpeg not found", file=sys.stderr)
+    try:
+        ffmpeg = args.ffmpeg or imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception as exc:
+        print(f"ERROR: Cannot locate bundled FFmpeg: {exc}", file=sys.stderr)
+        return 1
+    if args.ffmpeg and not shutil.which(args.ffmpeg):
+        print("ERROR: Requested FFmpeg executable not found", file=sys.stderr)
         return 1
     episode_path = Path(args.episode)
     output = Path(args.output)
@@ -100,7 +106,7 @@ def main():
     concat.write_text("".join(lines), encoding="utf-8")
     target = output / f"{episode['episode_id']}_{args.aspect}_narrated.mp4"
     cmd = [
-        args.ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
+        ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
         "-i", str(audio_path),
         "-vf", f"scale={width}:{height},format=yuv420p",
         "-r", "24", "-c:v", "libx264", "-preset", "veryfast",
