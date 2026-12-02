@@ -1,0 +1,105 @@
+{
+  "episode_id": "episode_007",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Whispering Cloud",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "Kindness",
+    "Discovery",
+    "Nature's Magic",
+    "Friendship",
+    "Curiosity"
+  ],
+  "moral": "A kind heart can uncover the magic of nature, even in the quietest moments.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "A Quiet Forest Morning",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft, warm morning in a forest. Bruno the bear sits on a mossy rock, his round head and ears with pink inner ears, large dark-brown eyes, and a gentle smile. The sun shines through the trees, casting golden light. A soft breeze carries the scent of pine and earth. Bruno's teal/forest-green shirt and khaki-beige vest are visible, with a small brass compass pendant at his chest.",
+      "narration": "Good morning, friends! Bruno the little bear sat on a mossy rock, watching the world go by.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "The forest is so quiet today."
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "A Strange Cloud Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft, golden cloud floats above the forest. Bruno notices it and looks up. The cloud is glowing softly, with a gentle light that seems to dance in the air. Bruno's face shows curiosity and wonder as he watches the cloud move.",
+      "narration": "Bruno noticed a strange cloud floating in the sky, glowing softly like a dream.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "What is that cloud?"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "A Kind Friend Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A friendly rabbit appears near the tree, smiling and looking curious. Bruno approaches, his fur soft and gentle. The rabbit has a warm, soft appearance, with a small dark-brown nose and a cream muzzle. Bruno's compass pendant glows gently as he looks at the rabbit.",
+      "narration": "A kind friend appeared, and Bruno felt a warm feeling in his heart.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, friend."
+        },
+        {
+          "speaker": "Rabbit",
+          "text": "Hi, Bruno! I'm curious about the cloud."
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "The Cloud's Secret",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. The rabbit explains that the cloud is a magical one, glowing with the light of the forest. Bruno listens carefully as the rabbit tells stories of the cloud and the secrets it holds. The forest seems to come alive around them.",
+      "narration": "The rabbit explained that the cloud was a magical one, glowing with the light of the forest.",
+      "dialogue": [
+        {
+          "speaker": "Rabbit",
+          "text": "This cloud is special. It shares stories with those who listen."
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "Bruno and the Cloud",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit sit under the glowing cloud, their faces filled with wonder. The forest is peaceful and magical, with the cloud floating gently above them. Bruno's fur is soft and warm, and he smiles happily as he listens to the stories of the cloud.",
+      "narration": "And so, a new adventure began. Bruno learned that even the smallest wonders can hold great magic.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "I feel so lucky to be here."
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
