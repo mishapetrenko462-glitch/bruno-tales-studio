@@ -106,8 +106,8 @@ jobs:
       - name: Upload long-form video, audio, subtitles, and story
         uses: actions/upload-artifact@v6
         with:
-          name: bruno-tales-${ env.LONG_ID }}-landscape
-          path: output/${ env.LONG_ID }}/
+          name: bruno-tales-${{ env.LONG_ID }}-landscape
+          path: output/${{ env.LONG_ID }}/
           if-no-files-found: error
           retention-days: 7
 
