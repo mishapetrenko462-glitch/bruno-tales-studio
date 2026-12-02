@@ -65,7 +65,8 @@ jobs:
         run: |
           python scripts/prepare_character.py \
             --input assets/characters/bruno_reference.webp \
-            --output "output/$EPISODE_ID/character/bruno_cutout.png"
+            --output "output/$EPISODE_ID/character/bruno_cutout.png" \
+            --model isnet-general-use
       - name: Create forest scenes with the approved Bruno
         run: |
           python scripts/create_scene_art.py "$EPISODE_FILE" \
