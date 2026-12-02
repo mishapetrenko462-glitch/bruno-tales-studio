@@ -1,10 +1,6 @@
 name: Bruno Tales Landscape Export
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/landscape-export.yml"
   workflow_dispatch:
 
 permissions:
