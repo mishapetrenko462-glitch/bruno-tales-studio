@@ -260,7 +260,272 @@ PLANS = [
         "result": "the lamb learns to make its own cheerful echo",
         "lesson": "curiosity helps us understand the world",
         "tags": ["echo", "hill", "lamb", "voice"]
+    },
+    {
+        "title": "Bruno and the Wooden Puzzle",
+        "outline": "A young mole has a wooden forest puzzle but cannot find where one piece belongs. Bruno helps compare the shapes and notice a small detail in the picture.",
+        "friend": "a thoughtful young mole", "setting": "a cozy treehouse table",
+        "goal": "finish a wooden picture puzzle",
+        "problem": "one piece seems to fit nowhere",
+        "clue": "a tiny painted leaf that matches the picture corner",
+        "tool": "the picture clues and a careful turn of the piece",
+        "result": "the last piece fits and the forest picture is complete",
+        "lesson": "looking closely can reveal the answer",
+        "tags": ["mole", "wooden puzzle", "piece", "picture"]
+    },
+    {
+        "title": "Bruno and the Floating Feather",
+        "outline": "A young duck wonders why a feather drifts differently from a leaf in a gentle breeze. Bruno helps compare how the two light objects move through the air.",
+        "friend": "a curious young duck", "setting": "a grassy bank beside a pond",
+        "goal": "understand how a feather travels on the breeze",
+        "problem": "the feather keeps turning and drifting away",
+        "clue": "the feather's soft, wide shape",
+        "tool": "two fallen objects and a gentle breeze",
+        "result": "the duck discovers how the feather glides and twirls",
+        "lesson": "careful experiments make learning fun",
+        "tags": ["duck", "feather", "breeze", "experiment"]
+    },
+    {
+        "title": "Bruno's Forest Post Office",
+        "outline": "A field mouse wants to deliver cheerful notes to forest friends but has mixed up the envelopes. Bruno helps sort them by the simple picture marks on each one.",
+        "friend": "a busy field mouse", "setting": "a little wooden post nook",
+        "goal": "deliver friendly notes to the right friends",
+        "problem": "the envelopes have become mixed up",
+        "clue": "a small picture mark on every envelope",
+        "tool": "three labeled piles and a simple delivery list",
+        "result": "each note reaches the friend it was meant for",
+        "lesson": "being organized helps us care for others",
+        "tags": ["post office", "mouse", "letters", "delivery"]
+    },
+    {
+        "title": "Bruno and the Quiet Corner",
+        "outline": "A young fox feels overwhelmed by a busy forest picnic. Bruno helps the friends prepare a calm little corner where anyone can rest before joining the games again.",
+        "friend": "a thoughtful young fox", "setting": "a lively forest picnic",
+        "goal": "find a peaceful place to take a short break",
+        "problem": "the picnic games feel too busy and loud",
+        "clue": "a shady spot beneath a broad fern",
+        "tool": "a soft blanket and a few quiet picture books",
+        "result": "the fox feels rested and happily returns to the group",
+        "lesson": "it is okay to ask for a quiet moment",
+        "tags": ["fox", "quiet corner", "picnic", "rest"]
+    },
+    {
+        "title": "Bruno's Paper Garden",
+        "outline": "A squirrel wants to brighten a rainy treehouse window. Bruno helps fold colorful paper flowers and arrange them into a cheerful paper garden.",
+        "friend": "an artistic young squirrel", "setting": "a treehouse window on a rainy day",
+        "goal": "make a bright garden decoration indoors",
+        "problem": "the rain keeps everyone inside",
+        "clue": "a basket of colorful paper scraps",
+        "tool": "simple paper folds and a tidy window display",
+        "result": "the window becomes a cheerful paper garden",
+        "lesson": "creativity can make any day brighter",
+        "tags": ["paper garden", "squirrel", "folding", "rain"]
+    },
+    {
+        "title": "Bruno and the Wobbly Wheelbarrow",
+        "outline": "A beaver's little wheelbarrow wobbles when carrying pinecones. Bruno helps spread the load evenly and test it slowly on a flat path.",
+        "friend": "a careful young beaver", "setting": "a flat woodland path",
+        "goal": "move a basket of pinecones steadily",
+        "problem": "the small wheelbarrow tips to one side",
+        "clue": "all the heavy pinecones are on the same side",
+        "tool": "a balanced basket and a slow test along the path",
+        "result": "the wheelbarrow rolls smoothly to the storage nook",
+        "lesson": "balance and patience make a job easier",
+        "tags": ["beaver", "wheelbarrow", "balance", "pinecones"]
+    },
+    {
+        "title": "Bruno's Rainy Roof Drip",
+        "outline": "A young owl hears a drip inside the covered reading nook after rain. Bruno helps find the spot where a leaf has slipped from the roof edge and asks the forest helper to fix it.",
+        "friend": "a young owl", "setting": "a covered forest reading nook",
+        "goal": "keep the storybooks dry",
+        "problem": "a raindrop keeps falling near the book shelf",
+        "clue": "a loose leaf caught at the roof edge",
+        "tool": "a dry cloth and a bright marker to show the grown-up helper",
+        "result": "the roof edge is fixed and the books stay dry",
+        "lesson": "asking for help is a smart part of solving problems",
+        "tags": ["owl", "rain", "roof", "books"]
+    },
+    {
+        "title": "Bruno and the Forest Swap Shop",
+        "outline": "Forest friends have toys they no longer use. Bruno helps organize a friendly swap table so everyone can choose something new and make sure each trade is fair.",
+        "friend": "a cheerful young hedgehog", "setting": "a sunny clearing with a wooden table",
+        "goal": "share toys through a friendly swap",
+        "problem": "everyone is unsure how to make fair trades",
+        "clue": "a simple rule that each friend chooses one item at a time",
+        "tool": "a turn-taking list and a swap table",
+        "result": "each friend finds a toy they are happy to use",
+        "lesson": "sharing works best when everyone gets a fair turn",
+        "tags": ["swap shop", "hedgehog", "toys", "fairness"]
+    },
+    {
+        "title": "Bruno's Autumn Color Hunt",
+        "outline": "A young deer wants to make an autumn color chart. Bruno helps notice different colors in fallen leaves without picking anything from the trees.",
+        "friend": "a young deer", "setting": "an autumn woodland path",
+        "goal": "make a chart of autumn colors",
+        "problem": "the leaves look like many similar shades at first",
+        "clue": "one golden leaf, one red leaf, and one deep brown leaf on the path",
+        "tool": "a color chart and fallen leaves",
+        "result": "the deer completes a beautiful autumn color chart",
+        "lesson": "noticing small differences makes exploring exciting",
+        "tags": ["autumn", "deer", "color chart", "fallen leaves"]
+    },
+    {
+        "title": "Bruno and the Little Tent",
+        "outline": "A rabbit wants a cozy pretend camping spot for a story afternoon. Bruno helps make a tiny indoor tent with a blanket and cushions in the treehouse.",
+        "friend": "a playful young rabbit", "setting": "the treehouse on a rainy afternoon",
+        "goal": "make a cozy pretend camping tent",
+        "problem": "the blanket keeps sliding off the chairs",
+        "clue": "two sturdy cushions can hold the blanket edges",
+        "tool": "a blanket, soft cushions, and a low table",
+        "result": "the friends have a cozy little place for their story",
+        "lesson": "simple ideas can create wonderful fun",
+        "tags": ["tent", "rabbit", "blanket", "camping"]
+    },
+    {
+        "title": "Bruno and the Garden Gate",
+        "outline": "A beaver finds the garden gate does not close properly, so the little watering cans keep rolling away. Bruno helps notice a pebble caught beneath the gate and asks the garden keeper for help.",
+        "friend": "a young beaver", "setting": "a small community garden",
+        "goal": "keep the garden gate closed",
+        "problem": "a small gap lets the gate swing open",
+        "clue": "a round pebble caught below the gate",
+        "tool": "a careful look and help from the garden keeper",
+        "result": "the gate closes properly and the watering cans stay in place",
+        "lesson": "small details can explain a big problem",
+        "tags": ["beaver", "garden gate", "pebble", "keeper"]
+    },
+    {
+        "title": "Bruno's Little Lighthouse",
+        "outline": "An otter wants to guide toy boats around a pretend harbor in a shallow garden tray. Bruno helps make a tiny lighthouse from a paper cup and a bright paper top.",
+        "friend": "a playful river otter", "setting": "a pretend harbor beside the treehouse",
+        "goal": "make a lighthouse for toy boats",
+        "problem": "the toy boats cannot tell where the harbor turn begins",
+        "clue": "a tall paper cup can be seen from across the tray",
+        "tool": "a paper cup, colored paper, and a simple marker",
+        "result": "the toy boats follow the little lighthouse around the harbor",
+        "lesson": "clear signs help everyone find their way",
+        "tags": ["otter", "lighthouse", "toy boats", "harbor"]
+    },
+    {
+        "title": "Bruno and the Tiny Windmill",
+        "outline": "A mouse wants to see how a paper windmill turns. Bruno helps find a gentle breeze and compare how the windmill moves in sheltered and open places.",
+        "friend": "a curious young mouse", "setting": "a sunny meadow beside the trees",
+        "goal": "make a paper windmill spin",
+        "problem": "the windmill stays still in a sheltered spot",
+        "clue": "the tall grass sways in the open meadow",
+        "tool": "a paper windmill and a gentle breeze",
+        "result": "the paper blades spin round and round",
+        "lesson": "trying a different place can help us discover how things work",
+        "tags": ["windmill", "mouse", "breeze", "paper"]
+    },
+    {
+        "title": "Bruno's Forgotten Picnic Blanket",
+        "outline": "A squirrel arrives at the picnic clearing but cannot remember where the blanket was left. Bruno helps retrace the route using familiar landmarks and a careful search.",
+        "friend": "a forgetful young squirrel", "setting": "a sunny picnic clearing",
+        "goal": "find the picnic blanket before lunch",
+        "problem": "the blanket is not where the squirrel expected",
+        "clue": "a familiar stump beside the path",
+        "tool": "a calm step-by-step search from one landmark to the next",
+        "result": "the friends find the folded blanket beside the stump",
+        "lesson": "staying calm helps us remember what to do",
+        "tags": ["squirrel", "picnic blanket", "stump", "search"]
+    },
+    {
+        "title": "Bruno and the Seed Sorting Day",
+        "outline": "A mouse has a collection of garden seeds for spring and wants to keep them in order. Bruno helps sort the packets by picture and size.",
+        "friend": "a careful field mouse", "setting": "a sunny potting table",
+        "goal": "sort seed packets for the garden",
+        "problem": "the packets have been mixed together",
+        "clue": "the simple pictures printed on each packet",
+        "tool": "small labeled baskets and a sorting chart",
+        "result": "every seed packet has its own place",
+        "lesson": "organizing things makes future jobs easier",
+        "tags": ["mouse", "seeds", "sorting", "packets"]
+    },
+    {
+        "title": "Bruno and the Missing Button",
+        "outline": "A hedgehog is preparing a special vest for a forest celebration but notices one button is missing. Bruno helps look carefully around the sewing basket and finds it beside a spool.",
+        "friend": "a young hedgehog", "setting": "a cozy craft room",
+        "goal": "finish a vest for the forest celebration",
+        "problem": "one small button has gone missing",
+        "clue": "a tiny thread loop beside the sewing basket",
+        "tool": "a careful search around the craft table",
+        "result": "the button is found and the vest is ready for the celebration",
+        "lesson": "patience helps us find little things",
+        "tags": ["hedgehog", "button", "vest", "craft"]
+    },
+    {
+        "title": "Bruno's Little Observatory",
+        "outline": "An owl wants to watch the moon through a simple cardboard viewing tube. Bruno helps make a safe pretend telescope and draw the shapes they notice in the night sky.",
+        "friend": "a curious young owl", "setting": "a quiet hilltop after sunset",
+        "goal": "make a simple pretend telescope",
+        "problem": "the owl cannot find a comfortable way to look at the moon",
+        "clue": "a cardboard tube from the craft shelf",
+        "tool": "a cardboard tube and a sky drawing sheet",
+        "result": "the owl draws a lovely moon picture",
+        "lesson": "curiosity grows when we explore together",
+        "tags": ["owl", "observatory", "moon", "telescope"]
+    },
+    {
+        "title": "Bruno and the Woven Basket",
+        "outline": "A rabbit wants to carry soft moss for a craft project, but the little basket has a loose weave. Bruno helps ask the basket maker to show a simple repair and then tests it with light leaves.",
+        "friend": "a young rabbit", "setting": "a craft table near the garden",
+        "goal": "carry soft moss in a small basket",
+        "problem": "the basket has a loose gap in its weave",
+        "clue": "one strand has slipped out of place",
+        "tool": "help from the basket maker and a light test with leaves",
+        "result": "the basket holds the moss safely",
+        "lesson": "learning from someone experienced is helpful",
+        "tags": ["rabbit", "basket", "weaving", "craft"]
+    },
+    {
+        "title": "Bruno's Story Postcard",
+        "outline": "A young bird wants to send a postcard about a happy day in the forest. Bruno helps choose three little drawings that tell the story clearly.",
+        "friend": "a young bluebird", "setting": "a sunny treehouse desk",
+        "goal": "make a postcard for a cousin",
+        "problem": "the bird has too many ideas to fit on one card",
+        "clue": "three moments that made the day special",
+        "tool": "three simple drawings and a short friendly message",
+        "result": "the postcard tells a lovely little story",
+        "lesson": "a few thoughtful details can say a lot",
+        "tags": ["bluebird", "postcard", "drawing", "message"]
+    },
+    {
+        "title": "Bruno and the Garden Maze",
+        "outline": "A young tortoise wants to create a simple garden maze using fallen twigs and stones. Bruno helps make a clear path with a wide opening so every friend can find the way out.",
+        "friend": "a patient young tortoise", "setting": "a wide patch of soft garden soil",
+        "goal": "make a tiny garden maze",
+        "problem": "the first path has a confusing dead end",
+        "clue": "a broad opening can make the route easier to follow",
+        "tool": "fallen twigs and smooth stones",
+        "result": "all the friends find their way through the little maze",
+        "lesson": "good plans make activities fun for everyone",
+        "tags": ["tortoise", "maze", "twigs", "garden"]
+    },
+    {
+        "title": "Bruno and the Gentle Snow Fort",
+        "outline": "A fox wants a small snow fort for a pretend winter story. Bruno helps build a low, safe snow wall and leaves a wide doorway for everyone.",
+        "friend": "a playful young fox", "setting": "a flat snowy clearing",
+        "goal": "build a small pretend snow fort",
+        "problem": "the snow wall keeps crumbling at the corners",
+        "clue": "soft packed snow holds together better in small blocks",
+        "tool": "small snow blocks and a wide doorway",
+        "result": "the friends have a little fort for their winter game",
+        "lesson": "working slowly together makes a stronger result",
+        "tags": ["fox", "snow fort", "winter", "blocks"]
+    },
+    {
+        "title": "Bruno and the Busy Ant",
+        "outline": "An ant has a long list of tiny jobs before a picnic. Bruno helps sort them into a simple order and asks the other forest friends to help with one job each.",
+        "friend": "a busy little ant", "setting": "a sunny picnic clearing",
+        "goal": "get ready for a forest picnic",
+        "problem": "too many little tasks feel hard to remember",
+        "clue": "some jobs can happen at the same time",
+        "tool": "a short list and friendly helpers",
+        "result": "the picnic is ready and everyone has time to enjoy it",
+        "lesson": "sharing tasks makes a big job feel smaller",
+        "tags": ["ant", "picnic", "task list", "teamwork"]
     }
+
 ]
 
 STOPWORDS = set("""
@@ -495,8 +760,8 @@ def validate_model_story(raw, episode_id, plan, history, character):
         for scene in scenes
     )
     count = len(spoken.split())
-    if not 60 <= count <= 90:
-        raise ValueError(f"Voiceover length should be 65–85 words; model produced {count}")
+    if not 65 <= count <= 85:
+        raise ValueError(f"Voiceover must be 65–85 words; model produced {count}")
 
     generated_plot = plan["title"] + " " + str(raw["moral"]) + " " + " ".join(
         scene["title"] + " " + scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"])
