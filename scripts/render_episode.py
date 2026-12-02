@@ -119,10 +119,10 @@ def main():
             "-pix_fmt", "yuv420p", "-an", str(clip_path)
         ]
         subprocess.run(clip_cmd, check=True)
-        clip_lines.append(f"file '{clip_path.resolve()}'\\n")
+        clip_lines.append(f"file '{clip_path.resolve()}'")
         elapsed += frame_count / 24.0
 
-    clips_list.write_text("".join(clip_lines), encoding="utf-8")
+    clips_list.write_text("\n".join(clip_lines) + "\n", encoding="utf-8")
     target = output / f"{episode['episode_id']}_{args.aspect}_narrated.mp4"
     cmd = [
         ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(clips_list),
