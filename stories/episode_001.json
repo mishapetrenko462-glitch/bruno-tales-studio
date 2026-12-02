@@ -28,7 +28,7 @@
       "id": "scene_01",
       "title": "A Bright Morning",
       "duration_seconds": 12,
-      "visual_prompt": "Bruno, a cute little brown bear with blue eyes, blue T-shirt, green scarf and yellow backpack, steps out of his cozy treehouse into a magical green forest on a sunny morning. Gentle 3D storybook animation, warm light, consistent character design.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno, a cute little brown bear with large dark-brown eyes, teal-green collared shirt, khaki safari vest and brown backpack shoulder straps, steps out of his cozy treehouse into a magical green forest on a sunny morning. Gentle 3D storybook animation, warm light, consistent character design.",
       "narration": "Good morning, friends! Bruno the little bear stepped out of his cozy treehouse. The forest was sparkling in the morning sunshine.",
       "dialogue": []
     },
@@ -36,7 +36,7 @@
       "id": "scene_02",
       "title": "A Strange Sound",
       "duration_seconds": 12,
-      "visual_prompt": "Bruno pauses on a soft forest path and listens carefully. Tall friendly trees, flowers, dappled sunbeams, curious expression. Same exact Bruno character design.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno pauses on a soft forest path and listens carefully. Tall friendly trees, flowers, dappled sunbeams, curious expression. Same exact Bruno character design.",
       "narration": "Suddenly, Bruno heard a tiny sound. Peep! Peep! He tilted his head and listened again.",
       "dialogue": [
         {
@@ -49,7 +49,7 @@
       "id": "scene_03",
       "title": "The Lost Duckling",
       "duration_seconds": 18,
-      "visual_prompt": "A small fluffy yellow duckling stands beside a shallow forest stream, looking worried. Bruno kneels nearby kindly. Same Bruno design, gentle safe forest setting, 3D storybook style.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A small fluffy yellow duckling stands beside a shallow forest stream, looking worried. Bruno kneels nearby kindly. Same Bruno design, gentle safe forest setting, 3D storybook style.",
       "narration": "Near the stream, Bruno found a little yellow duckling. The duckling looked lost and lonely.",
       "dialogue": [
         {
@@ -66,7 +66,7 @@
       "id": "scene_04",
       "title": "A Kind Friend",
       "duration_seconds": 18,
-      "visual_prompt": "Bruno smiles reassuringly at the yellow duckling and offers a comforting paw. Warm close-up, soft lighting, expressive friendly faces, consistent character design.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno smiles reassuringly at the yellow duckling and offers a comforting paw. Warm close-up, soft lighting, expressive friendly faces, consistent character design.",
       "narration": "Bruno spoke softly and stayed close. The little duckling began to feel safer.",
       "dialogue": [
         {
@@ -79,7 +79,7 @@
       "id": "scene_05",
       "title": "The Adventure Begins",
       "duration_seconds": 18,
-      "visual_prompt": "Bruno and the small yellow duckling walk together along a magical forest path toward a sunny meadow, hopeful adventurous mood, colorful flowers, same Bruno design, 3D storybook animation.",
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the small yellow duckling walk together along a magical forest path toward a sunny meadow, hopeful adventurous mood, colorful flowers, same Bruno design, 3D storybook animation.",
       "narration": "And so, a new adventure began. Bruno and his tiny new friend followed the cheerful sounds of the forest.",
       "dialogue": [
         {
