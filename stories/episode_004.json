@@ -1,0 +1,119 @@
+{
+  "episode_id": "episode_004",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Whispering Moon",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "Kindness",
+    "Discovery",
+    "Nature's Magic"
+  ],
+  "moral": "A kind heart can uncover the wonders of the world, even in the quietest moments.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "A Quiet Forest Morning",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft, warm morning in a serene forest. Bruno the bear sits on a mossy rock, his caramel-brown fur softly glowing under the golden light of dawn. The trees are tall and green, their leaves rustling gently in the breeze. A gentle breeze carries the scent of pine and earth. Bruno's eyes are wide and curious, his smile soft and friendly.",
+      "narration": "Good morning, friends! Bruno the little bear sat on a mossy rock, watching the world go by. The trees whispered in the wind, and the sun smiled down on the land.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Hello, forest!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "What's happening today?"
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "The Whispering Moon",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A soft silver moonlight bathes the forest, casting a gentle glow on the trees. Bruno sits quietly under a large maple tree whose leaves shimmer with a soft light. A small, curious deer watches him from a distance, its eyes wide with wonder.",
+      "narration": "Bruno noticed something strange. The leaves of the maple tree were glowing softly, as if they were whispering secrets to the night.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "What are you doing?"
+        },
+        {
+          "speaker": "Deer",
+          "text": "I'm just watching the moon."
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "A Kind Friend Appears",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A gentle breeze carries Bruno to a small clearing. A tiny, fluffy rabbit with soft white fur appears, its eyes wide and curious. The rabbit holds a small lantern in its paws, casting a warm glow on the forest floor.",
+      "narration": "A kind friend appeared. The rabbit smiled and said, 'I'm just exploring the moonlight.'",
+      "dialogue": [
+        {
+          "speaker": "Rabbit",
+          "text": "Hello, Bruno!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "What are you doing here?"
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "The Moon's Secret",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit sit under the maple tree, their faces lit by the soft glow of the moon. The rabbit holds a small lantern, and the leaves of the tree shimmer with light. Bruno's eyes are wide with wonder as he listens to the gentle whispers of the moon.",
+      "narration": "The rabbit explained that the moon was whispering secrets to the forest. It shared stories of the night sky and the magic of the stars.",
+      "dialogue": [
+        {
+          "speaker": "Rabbit",
+          "text": "The moon is a keeper of secrets, Bruno."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I want to hear more!"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "A New Adventure Begins",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the approved reference exactly: a cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with pink inner ears, large glossy dark-brown eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle smile. He always wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with front pockets and visible stitching, brown padded backpack shoulder straps with small buckles, and a small brass-colored compass pendant at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Never add a blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Bruno and the rabbit walk through the forest, their shadows dancing in the moonlight. The trees glow softly, and the air feels filled with magic. Bruno's smile is wide and joyful as he looks at the stars above.",
+      "narration": "And so, a new adventure began. Bruno and his kind friend explored the forest together, learning about the magic of the moon and the power of kindness.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "We'll explore more together!"
+        },
+        {
+          "speaker": "Rabbit",
+          "text": "Always!"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
