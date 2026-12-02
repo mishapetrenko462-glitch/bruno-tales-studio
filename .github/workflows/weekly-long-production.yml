@@ -1,0 +1,119 @@
+name: Bruno Tales Weekly Long Production
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/weekly-long-production.yml"
+  workflow_dispatch:
+  schedule:
+    # 08:00 UTC every Sunday
+    - cron: "0 8 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bruno-tales-weekly-long
+  cancel-in-progress: false
+
+jobs:
+  render-long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Install llama.cpp CLI
+        run: |
+          export SKIP_CUDA=1 SKIP_ROCM=1 SKIP_VULKAN=1
+          curl -LsSf https://llama.app/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/llama" version
+      - name: Select latest Short without a long-form adaptation
+        id: select
+        run: |
+          mkdir -p stories/long
+          SHORT_EPISODE=""
+          for candidate in $(find stories -maxdepth 1 -type f -name 'episode_*.json' | sort -V); do
+            candidate_id=$(basename "$candidate" .json)
+            long_candidate=$(printf "stories/long/%s_long.json" "$candidate_id")
+            if [ ! -f "$long_candidate" ]; then
+              SHORT_EPISODE="$candidate"
+            fi
+          done
+          if [ -z "$SHORT_EPISODE" ]; then
+            echo "No Short is waiting for a long-form adaptation."
+            exit 1
+          fi
+          EPISODE_ID=$(basename "$SHORT_EPISODE" .json)
+          LONG_ID=$(printf "%s_long" "$EPISODE_ID")
+          LONG_FILE=$(printf "stories/long/%s.json" "$LONG_ID")
+          echo "SHORT_EPISODE=$SHORT_EPISODE" >> "$GITHUB_ENV"
+          echo "EPISODE_ID=$EPISODE_ID" >> "$GITHUB_ENV"
+          echo "LONG_ID=$LONG_ID" >> "$GITHUB_ENV"
+          echo "LONG_FILE=$LONG_FILE" >> "$GITHUB_ENV"
+          mkdir -p "output/$LONG_ID"
+      - name: Expand the approved Short into a long story
+        run: |
+          python scripts/generate_long_story.py "$SHORT_EPISODE" \
+            --output "$LONG_FILE" \
+            --llama "$HOME/.local/bin/llama" \
+            --model "Qwen/Qwen3-1.7B-GGUF:Q8_0"
+          cp "$LONG_FILE" "output/$LONG_ID/episode.json"
+      - name: Restore original approved Bruno reference image
+        run: |
+          cat assets/characters/reference_parts/part*.b64 > /tmp/bruno_reference.b64
+          base64 --decode /tmp/bruno_reference.b64 > assets/characters/bruno_reference.webp
+          file assets/characters/bruno_reference.webp
+          sha256sum assets/characters/bruno_reference.webp
+      - name: Download male English voice model
+        run: |
+          mkdir -p assets/voices
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx -o assets/voices/en_US-bryce-medium.onnx
+          curl -L --fail --retry 3 https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/en_US-bryce-medium.onnx.json -o assets/voices/en_US-bryce-medium.onnx.json
+      - name: Create widescreen scenes with Bruno's intact reference
+        run: |
+          python scripts/create_scene_art.py "$LONG_FILE" \
+            --reference-image assets/characters/bruno_reference.webp \
+            --aspect horizontal \
+            --output "output/$LONG_ID/scenes"
+      - name: Validate long-form story
+        run: python scripts/validate_episode.py "$LONG_FILE"
+      - name: Generate Bryce narration and subtitles
+        run: |
+          python scripts/generate_voice.py "$LONG_FILE" \
+            --voice-dir assets/voices \
+            --output "output/$LONG_ID/voice"
+      - name: Render horizontal 16:9 long episode
+        run: |
+          python scripts/render_episode.py "$LONG_FILE" \
+            --output "output/$LONG_ID" \
+            --aspect horizontal \
+            --audio "output/$LONG_ID/voice/narration.wav" \
+            --timings "output/$LONG_ID/voice/scene_timings.json"
+      - name: Save long-form story to repository history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git restore -- assets/characters/bruno_reference.webp
+          git add "$LONG_FILE"
+          git commit -m "Add long-form adaptation for $EPISODE_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Upload long-form video, audio, subtitles, and story
+        uses: actions/upload-artifact@v6
+        with:
+          name: bruno-tales-${ env.LONG_ID }}-landscape
+          path: output/${ env.LONG_ID }}/
+          if-no-files-found: error
+          retention-days: 7
+
+# Weekly adaptation creates one 5–7 minute landscape episode from the latest Short.
+# It does not publish to YouTube automatically; the MP4 is delivered as an artifact.
