@@ -1,6 +1,10 @@
 name: Bruno Tales Daily Production
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-production.yml"
   workflow_dispatch:
   schedule:
     # 06:00 UTC every day
@@ -80,6 +84,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The approved reference is reconstructed from text parts for this run;
+          # restore the repository copy before rebasing the generated story commit.
+          git restore -- assets/characters/bruno_reference.webp
           git add "$EPISODE_FILE"
           git commit -m "Add AI-generated $EPISODE_ID story"
           git pull --rebase origin main
