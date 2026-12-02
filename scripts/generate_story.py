@@ -404,11 +404,11 @@ def make_fallback(episode_id, plan, character):
     identity = character.get("visual_identity", {}).get("description", BRUNO_ANCHOR)
     friend = plan["friend"]
     narrations = [
-        f"On a bright morning, Bruno met {friend} beside {plan['setting']}.",
-        f"{friend.capitalize()} hoped to {plan['goal']}, but {plan['problem']} made it tricky.",
-        f"Bruno listened carefully and noticed {plan['clue']}, which gave them a helpful idea.",
-        f"Together, they used {plan['tool']}, taking turns and helping each other along the way.",
-        f"At last, {plan['result']}. They smiled proudly, learning that {plan['lesson']}."
+        f"Bruno met {friend} beside {plan['setting']}.",
+        f"{friend.capitalize()} hoped to {plan['goal']}, but {plan['problem']}.",
+        f"Bruno spotted {plan['clue']} and thought of a plan.",
+        f"Together, they used {plan['tool']} and took turns.",
+        f"Soon, {plan['result']}. They learned that {plan['lesson']}."
     ]
     scenes = []
     scene_titles = [
