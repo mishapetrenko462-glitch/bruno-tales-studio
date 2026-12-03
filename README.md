@@ -27,12 +27,12 @@ A free-first, cloud-based production pipeline for English-language children's ca
 **Status: configured; first full end-to-end verification is running.** The workflow is scheduled weekly and can also be started manually.
 1. Selects the newest Short that does not yet have a long-form adaptation.
 2. Uses Qwen3 to expand that Short into a 20-scene, 750–1000-word English story.
-3. Normalizes omitted scene titles and image prompts from the scene narration when a small model leaves optional metadata blank.
-4. Uses the same approved Bruno reference in 16:9 scene cards, generates Bryce narration and subtitles, and renders a horizontal MP4.
+3. Requires 20 distinct story beats, 750–1000 spoken words, descriptive scene titles, unique narration sentences, and rejects highly similar scenes; missing titles are derived from narration.
+4. Uses the approved Bruno reference unchanged with varied framing, story-specific illustrated vignettes (lantern, stream, leaves, treehouse, night sky, and other scene cues), generates Bryce narration and subtitles, and renders a horizontal MP4.
 5. Commits the long story to `stories/long/` and uploads the video package as a seven-day artifact.
 
 ## Visual limitation
-The exact approved Bruno appearance is preserved by reusing the supplied reference image unchanged. This provides visual consistency but does not create new poses, facial expressions, character actions, or full 3D animation. Scene changes currently come from framing, background treatment, titles, captions and camera motion. The output is a narrated story-card cartoon, not a fully animated 3D cartoon.
+The exact approved Bruno artwork is preserved by reusing the supplied reference image unchanged. The horizontal pipeline now varies framing and adds scene-specific illustrated vignettes, but it still does not generate new Bruno poses, facial expressions, or full 3D animation. Camera motion is applied during rendering. The output is an illustrated narrated storyboard, not a fully animated 3D cartoon. True scene-by-scene AI illustrations require an image-generation service/model, which is not currently connected to this free-first workflow.
 
 ## Publishing and cost notes
 - YouTube automatic publishing is not yet configured. The generated MP4s are delivered as GitHub Actions artifacts and must be reviewed and uploaded manually.
