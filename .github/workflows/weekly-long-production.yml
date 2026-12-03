@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/weekly-long-production.yml"
       - "scripts/generate_long_story.py"
+      - "scripts/create_scene_art.py"
   workflow_dispatch:
   schedule:
     # 08:00 UTC every Sunday
