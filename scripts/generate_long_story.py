@@ -45,6 +45,43 @@ def extract_json(output):
     raise ValueError("Incomplete JSON object returned by Qwen3")
 
 
+def words(text):
+    return re.findall(r"[a-z0-9']+", str(text).lower())
+
+
+def title_from_narration(narration, index):
+    first = re.split(r"(?<=[.!?])\s+", narration.strip())[0]
+    tokens = re.findall(r"[A-Za-z0-9']+", first)
+    title = " ".join(tokens[:7]).strip(" ,.!?")
+    if len(title) < 3:
+        return f"Story Scene {index:02d}"
+    return title[0].upper() + title[1:]
+
+
+def validate_scene_progression(scenes):
+    normalized = []
+    seen_sentences = set()
+    for index, scene in enumerate(scenes, start=1):
+        narration = scene["narration"]
+        tokens = set(words(narration))
+        if len(tokens) < 12:
+            raise ValueError(f"Scene {index} has too little distinct story content")
+        for sentence in re.split(r"(?<=[.!?])\s+", narration):
+            sentence_key = " ".join(words(sentence))
+            if len(sentence_key.split()) >= 8:
+                if sentence_key in seen_sentences:
+                    raise ValueError(f"Repeated narration sentence in scene {index}")
+                seen_sentences.add(sentence_key)
+        for previous_index, previous in enumerate(normalized, start=1):
+            overlap = len(tokens & previous) / max(1, len(tokens | previous))
+            if overlap >= 0.68:
+                raise ValueError(
+                    f"Scenes {previous_index} and {index} are too similar "
+                    f"(word overlap {overlap:.2f}); every scene must move the story forward"
+                )
+        normalized.append(tokens)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("short_episode")
@@ -107,12 +144,35 @@ Return ONLY one valid JSON object, no Markdown fences or commentary.
 Top-level keys: "title", "themes", "moral", "scenes".
 The title must be exactly "{short.get('title', '')}".
 Create exactly 20 sequential scenes with ids scene_01 through scene_20.
+Follow this distinct 20-beat story progression in order; do not merge or repeat beats:
+1. Establish the place and Bruno's immediate goal.
+2. Introduce the friend and their specific need.
+3. Discover the problem clearly.
+4. Try a first solution that does not work.
+5. Notice a useful clue in the environment.
+6. Form a simple plan together.
+7. Gather the first needed material.
+8. Build or prepare something together.
+9. Encounter a small complication.
+10. Pause and listen to the friend's feelings.
+11. Offer a new idea based on the clue.
+12. Test the new idea.
+13. Show the result from a new location or angle.
+14. Help another forest friend along the way.
+15. Discover one missing piece.
+16. Work together to find that piece.
+17. Complete the solution through teamwork.
+18. Use the solution to help the friend reach their goal.
+19. Share a distinct celebration and emotional payoff.
+20. Close with a new action and a clear gentle lesson.
 Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Set duration_seconds to 20 for each scene.
 Each narration must be a complete, natural paragraph of 38–50 spoken words. Do not use fragments.
 Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
-The combined narration and dialogue must contain 750–1000 spoken words total; aim for 700–850 words.
-Do not repeat whole sentences or scenes. Each scene must add new story information or a new emotional beat.
+The combined narration and dialogue MUST contain 750–1000 spoken words total; aim for 800–900. Never submit fewer than 750 words.
+Do not repeat sentences, scene openings, actions, settings, or emotional beats. Every scene must introduce new story information.
+Give every scene a specific, descriptive title (never "Story Moment" or "Scene 1").
+Each visual_prompt must describe a different visible action, prop, location, or camera composition. Avoid repeating "sitting on a log" or "looking at the lantern".
 Use a clear beginning, development, setback, teamwork, resolution, and closing message across the 20 scenes.
 Every visual_prompt should describe a distinct shot or action, and it must explicitly say Bruno matches the exact canonical design above.
 No text, titles, captions, logos, or watermarks inside the image itself.
@@ -127,13 +187,13 @@ No text, titles, captions, logos, or watermarks inside the image itself.
 
     last_error = None
     episode = None
-    for attempt in range(1, 5):
-        print(f"Generating long-form episode, attempt {attempt}/4: {short.get('title', '')}", flush=True)
+    for attempt in range(1, 7):
+        print(f"Generating long-form episode, attempt {attempt}/6: {short.get('title', '')}", flush=True)
         try:
             attempt_prompt = prompt if attempt == 1 else (
                 prompt + "\nRETRY REQUIREMENT: The previous response was rejected because "
                 + str(last_error) + ". Produce a complete response with all 20 scenes and "
-                + "at least 700 spoken words. Do not shorten or omit scenes."
+                + "at least 750 spoken words, 20 distinct scenes, no repeated sentences, and a different action in every scene. Do not shorten or omit scenes."
             )
             attempt_command = command[:-1] + [attempt_prompt]
             completed = subprocess.run(
@@ -166,8 +226,10 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                     scene.get("title")
                     or scene.get("scene_title")
                     or scene.get("heading")
-                    or f"Story Moment {index:02d}"
+                    or ""
                 ).strip()
+                if not title or re.fullmatch(r"(story moment|scene|story scene)(\s+\d+)?", title, re.I):
+                    title = title_from_narration(narration, index)
                 visual_prompt = str(
                     scene.get("visual_prompt")
                     or scene.get("image_prompt")
@@ -191,6 +253,9 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                     for line in raw_dialogue[:1]
                     if isinstance(line, dict) and str(line.get("text", "")).strip()
                 ]
+                scene_word_count = len((narration + " " + " ".join(line["text"] for line in dialogue)).split())
+                if not 30 <= scene_word_count <= 60:
+                    raise ValueError(f"Scene {index} must contain 30–60 spoken words; got {scene_word_count}")
                 processed.append({
                     "id": f"scene_{index:02d}",
                     "title": title,
@@ -205,8 +270,12 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                 for scene in processed
             )
             word_count = len(spoken.split())
-            if not 600 <= word_count <= 1000:
-                raise ValueError(f"Long-form narration must be 600–1000 words; got {word_count}")
+            if not 750 <= word_count <= 1000:
+                raise ValueError(f"Long-form narration must be 750–1000 words; got {word_count}")
+            validate_scene_progression(processed)
+            titles = [scene["title"].strip().lower() for scene in processed]
+            if len(set(titles)) != len(titles):
+                raise ValueError("Every scene must have a unique descriptive title")
 
             episode = {
                 "episode_id": short["episode_id"] + "_long",
