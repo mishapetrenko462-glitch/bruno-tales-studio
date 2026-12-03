@@ -89,16 +89,26 @@ def make_vertical(reference, scene, index, total, output):
 
 
 def scene_theme(scene):
-    text = " ".join(str(scene.get(k, "")) for k in ("title", "narration", "visual_prompt")).lower()
-    for theme, words in (
-        ("lantern", ("lantern", "light", "glow")), ("stream", ("stream", "river", "water", "pond")),
-        ("leaves", ("leaf", "leaves", "flower", "petal")), ("treehouse", ("treehouse", "tree house", "branch")),
-        ("night", ("star", "moon", "night", "evening")), ("path", ("path", "walk", "trail", "forest edge")),
-        ("food", ("bread", "cheese", "snack", "picnic")), ("friend", ("hedgehog", "friend", "help", "together")),
-    ):
-        if any(word in text for word in words):
-            return theme
-    return "forest"
+    title = str(scene.get("title", "")).lower()
+    narration = str(scene.get("narration", "")).lower()
+    text = title + " " + narration
+    themes = (
+        ("stream", ("stream", "river", "water", "pond")),
+        ("treehouse", ("treehouse", "tree house", "branch")),
+        ("night", ("stars", "starry", "moon", "night", "evening", "sky")),
+        ("food", ("bread", "cheese", "snack", "picnic")),
+        ("leaves", ("leaf", "leaves", "flower", "petal", "blossom")),
+        ("path", ("path", "walk", "trail", "forest edge", "travel")),
+        ("lantern", ("lantern", "light", "glow")),
+        ("friend", ("hedgehog", "friend", "help", "together")),
+    )
+    scores = []
+    for order, (theme, words) in enumerate(themes):
+        score = sum(text.count(word) for word in words)
+        score += 2 * sum(title.count(word) for word in words)
+        scores.append((score, -order, theme))
+    best = max(scores)
+    return best[2] if best[0] else "forest"
 
 
 def draw_scene_vignette(draw, box, theme):
