@@ -119,5 +119,5 @@ jobs:
 
 # Weekly adaptation creates one 5–7 minute landscape episode from the latest Short.
 # Scene narration length is validated at episode level to allow natural variation.
-# Retries are bounded to avoid spending the entire runner time on impossible per-scene targets.
+# Narration targets are tuned to the lightweight Qwen3 1.7B model's observed output.
 # It does not publish to YouTube automatically; the MP4 is delivered as an artifact.
