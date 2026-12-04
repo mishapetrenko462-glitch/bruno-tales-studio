@@ -1,0 +1,75 @@
+{
+  "episode_id": "episode_011",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Sleepy Bee",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "rest",
+    "garden",
+    "peace"
+  ],
+  "moral": "A kind heart can help someone find peace and rest in the quietest of places.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Bruno Finds the Bee",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits on a soft mossy rock in a quiet garden. A sleepy bee is sitting nearby, its wings fluttering slowly. The garden is filled with blooming flowers and gentle sunlight.",
+      "narration": "Bruno notices a sleepy bee resting in the grass. He wants to help it find a quiet.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "Bruno Helps the Bee Rest",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno gently moves the bee to a calm patch of clover. The bee is now resting in a quiet corner of the garden, surrounded by soft, glowing flowers.",
+      "narration": "Bruno helps the sleepy bee find a quiet place to rest in the garden.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The Bee is Happy",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The sleepy bee is now peacefully resting on the clover. Bruno sits nearby, watching as the bee's wings flutter gently in the breeze. The garden is still and peaceful.",
+      "narration": "The sleepy bee is finally at rest, and Bruno feels a warm feeling in his heart.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "Bruno's Kindness Makes a Difference",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits beside the sleepy bee, watching as it continues to rest. The garden is calm and peaceful, with flowers blooming gently in the sunlight.",
+      "narration": "Bruno knows that his kind action made a difference in the bee's day.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "A Quiet Day Ends with Peace",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The garden is still and peaceful. Bruno and the sleepy bee are both content, with the sun setting behind the trees. The flowers glow softly in the evening light.",
+      "narration": "Bruno and the sleepy bee find peace in the quiet garden, and the day ends happily.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
