@@ -118,4 +118,5 @@ jobs:
           retention-days: 7
 
 # Weekly adaptation creates one 5–7 minute landscape episode from the latest Short.
+# Scene narration length is validated at episode level to allow natural variation.
 # It does not publish to YouTube automatically; the MP4 is delivered as an artifact.
