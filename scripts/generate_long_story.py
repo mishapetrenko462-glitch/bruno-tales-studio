@@ -167,7 +167,7 @@ Follow this distinct 20-beat story progression in order; do not merge or repeat 
 20. Close with a new action and a clear gentle lesson.
 Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Set duration_seconds to 20 for each scene.
-Each narration should be a complete, natural paragraph of about 35–50 spoken words. A few shorter scenes are acceptable when the total story remains within the required word count.
+Each narration should be a complete, natural paragraph of about 35–50 spoken words. Natural variation is acceptable, but the complete episode must contain 750–1000 spoken words.
 Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
 The combined narration and dialogue MUST contain 750–1000 spoken words total; aim for 800–900. Never submit fewer than 750 words.
 Do not repeat sentences, scene openings, actions, settings, or emotional beats. Every scene must introduce new story information.
@@ -187,8 +187,8 @@ No text, titles, captions, logos, or watermarks inside the image itself.
 
     last_error = None
     episode = None
-    for attempt in range(1, 7):
-        print(f"Generating long-form episode, attempt {attempt}/6: {short.get('title', '')}", flush=True)
+    for attempt in range(1, 5):
+        print(f"Generating long-form episode, attempt {attempt}/4: {short.get('title', '')}", flush=True)
         try:
             attempt_prompt = prompt if attempt == 1 else (
                 prompt + "\nRETRY REQUIREMENT: The previous response was rejected because "
@@ -253,9 +253,6 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                     for line in raw_dialogue[:1]
                     if isinstance(line, dict) and str(line.get("text", "")).strip()
                 ]
-                scene_word_count = len((narration + " " + " ".join(line["text"] for line in dialogue)).split())
-                if not 15 <= scene_word_count <= 65:
-                    raise ValueError(f"Scene {index} must contain 15–65 spoken words; got {scene_word_count}")
                 processed.append({
                     "id": f"scene_{index:02d}",
                     "title": title,
