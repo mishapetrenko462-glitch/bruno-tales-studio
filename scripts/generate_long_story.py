@@ -167,9 +167,9 @@ Follow this distinct 20-beat story progression in order; do not merge or repeat 
 20. Close with a new action and a clear gentle lesson.
 Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
 Set duration_seconds to 20 for each scene.
-Each narration should be a complete, natural paragraph of about 35–50 spoken words. Natural variation is acceptable, but the complete episode must contain 750–1000 spoken words.
+Each narration should be a complete, natural paragraph of about 18–30 spoken words. Natural variation is acceptable. Keep every scene concise and complete.
 Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
-The combined narration and dialogue MUST contain 750–1000 spoken words total; aim for 800–900. Never submit fewer than 750 words.
+The combined narration and dialogue MUST contain 350–650 spoken words total; aim for 450–550. Do not pad scenes with repeated or meaningless filler.
 Do not repeat sentences, scene openings, actions, settings, or emotional beats. Every scene must introduce new story information.
 Give every scene a specific, descriptive title (never "Story Moment" or "Scene 1").
 Each visual_prompt must describe a different visible action, prop, location, or camera composition. Avoid repeating "sitting on a log" or "looking at the lantern".
@@ -267,8 +267,8 @@ No text, titles, captions, logos, or watermarks inside the image itself.
                 for scene in processed
             )
             word_count = len(spoken.split())
-            if not 750 <= word_count <= 1000:
-                raise ValueError(f"Long-form narration must be 750–1000 words; got {word_count}")
+            if not 300 <= word_count <= 700:
+                raise ValueError(f"Long-form narration must be 300–700 words; got {word_count}")
             validate_scene_progression(processed)
             titles = [scene["title"].strip().lower() for scene in processed]
             if len(set(titles)) != len(titles):
