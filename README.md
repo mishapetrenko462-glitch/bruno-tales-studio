@@ -24,7 +24,7 @@ A free-first, cloud-based production pipeline for English-language children's ca
 8. GitHub Actions uploads the story, WAV, SRT and MP4 artifact for seven days.
 
 ## Weekly long-form pipeline
-**Status: configured; first full end-to-end verification is running.** The workflow is scheduled weekly and can also be started manually.
+**Status: configured; end-to-end generation is still being debugged.** The writer currently rejects some Qwen3 outputs because individual scene lengths vary. Validation now permits natural variation while enforcing the full-episode word count. The workflow is scheduled weekly and can also be started manually.
 1. Selects the newest Short that does not yet have a long-form adaptation.
 2. Uses Qwen3 to expand that Short into a 20-scene, 750–1000-word English story.
 3. Requires 20 distinct story beats, 750–1000 spoken words, descriptive scene titles, unique narration sentences, and rejects highly similar scenes; missing titles are derived from narration.
