@@ -1,0 +1,212 @@
+{
+  "episode_id": "episode_010_long",
+  "series": "Bruno Tales",
+  "title": "Bruno's Windy-Day Kite",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "friendship",
+    "kindness",
+    "creativity",
+    "nature",
+    "problem-solution"
+  ],
+  "moral": "A kind heart can create something beautiful and safe for others to use.",
+  "source_short_episode": "episode_010",
+  "formats": {
+    "short": {
+      "enabled": false,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": true,
+      "target_seconds": 420,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Bruno finds a small kite flying away",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno finds a small kite flying away in the park, wondering why it keeps disappearing.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno finds a small kite flying away in the park, wondering why it keeps disappearing.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "Bruno notices the kite is stuck in",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno notices the kite is stuck in a tree and decides to help it fly properly.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno notices the kite is stuck in a tree and decides to help it fly properly.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The rabbit explains the kite is tangled",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The rabbit explains the kite is tangled in the branches and needs careful guidance.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The rabbit explains the kite is tangled in the branches and needs careful guidance.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "They explore the park and discover the",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They explore the park and discover the kite is attached to a weak string.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They explore the park and discover the kite is attached to a weak string.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "Bruno tries tying the string tighter but",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno tries tying the string tighter but the kite swings wildly and falls.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno tries tying the string tighter but the kite swings wildly and falls.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_06",
+      "title": "The kite bounces back showing it's still",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The kite bounces back, showing it's still safe but not flying well.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The kite bounces back, showing it's still safe but not flying well.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_07",
+      "title": "A friendly squirrel joins them offering advice",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: A friendly squirrel joins them, offering advice on how to adjust the kite.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "A friendly squirrel joins them, offering advice on how to adjust the kite.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_08",
+      "title": "Bruno gathers a small piece of string",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno gathers a small piece of string and a soft feather to help the kite fly.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno gathers a small piece of string and a soft feather to help the kite fly.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_09",
+      "title": "They work together to reattach the string",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They work together to reattach the string and adjust the kite’s angle.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They work together to reattach the string and adjust the kite’s angle.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_10",
+      "title": "A breeze blows and the kite starts",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: A breeze blows, and the kite starts to rise, but it’s wobbly and unsteady.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "A breeze blows, and the kite starts to rise, but it’s wobbly and unsteady.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_11",
+      "title": "Bruno listens and notices the kite is",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno listens and notices the kite is too heavy for its size.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno listens and notices the kite is too heavy for its size.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_12",
+      "title": "They adjust the weight by adding a",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They adjust the weight by adding a feather and the kite becomes steady.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They adjust the weight by adding a feather and the kite becomes steady.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_13",
+      "title": "Bruno and the rabbit guide the kite",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno and the rabbit guide the kite, watching it soar high in the sky.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno and the rabbit guide the kite, watching it soar high in the sky.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_14",
+      "title": "They share a smile as the kite",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They share a smile as the kite flies safely, showing their friendship.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They share a smile as the kite flies safely, showing their friendship.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_15",
+      "title": "The kite is still wobbly but they",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The kite is still wobbly, but they know they’ve made a difference.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The kite is still wobbly, but they know they’ve made a difference.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_16",
+      "title": "They ask the squirrel for help to",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They ask the squirrel for help to adjust the kite’s balance one last time.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They ask the squirrel for help to adjust the kite’s balance one last time.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_17",
+      "title": "With teamwork the kite flies smoothly and",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: With teamwork, the kite flies smoothly and safely in the sky.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "With teamwork, the kite flies smoothly and safely in the sky.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_18",
+      "title": "Bruno feels proud and happy that he",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno feels proud and happy that he helped the kite.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno feels proud and happy that he helped the kite.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_19",
+      "title": "They celebrate with a warm hug and",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They celebrate with a warm hug and a smile, knowing kindness makes a difference.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They celebrate with a warm hug and a smile, knowing kindness makes a difference.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_20",
+      "title": "Bruno s Windy Day Kite flies high",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno’s Windy-Day Kite flies high in the sky, a symbol of friendship and creativity.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno’s Windy-Day Kite flies high in the sky, a symbol of friendship and creativity.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png",
+    "scene_06": "scene_06.png",
+    "scene_07": "scene_07.png",
+    "scene_08": "scene_08.png",
+    "scene_09": "scene_09.png",
+    "scene_10": "scene_10.png",
+    "scene_11": "scene_11.png",
+    "scene_12": "scene_12.png",
+    "scene_13": "scene_13.png",
+    "scene_14": "scene_14.png",
+    "scene_15": "scene_15.png",
+    "scene_16": "scene_16.png",
+    "scene_17": "scene_17.png",
+    "scene_18": "scene_18.png",
+    "scene_19": "scene_19.png",
+    "scene_20": "scene_20.png"
+  }
+}
