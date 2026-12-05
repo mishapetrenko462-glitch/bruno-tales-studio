@@ -160,15 +160,37 @@ Each line must describe a new action or discovery, not repeat earlier informatio
             completed = subprocess.run(command, check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=args.timeout)
             if completed.returncode != 0:
                 raise RuntimeError((completed.stderr or "llama.cpp failed")[-3000:])
-            lines = [line.strip() for line in completed.stdout.splitlines() if re.match(r"^\s*\d{1,2}[|.)]", line)]
+            lines = [line.strip() for line in completed.stdout.splitlines() if line.strip()]
             parsed = []
             for line in lines:
-                match = re.match(r"^\s*(\d{1,2})[|.)]\s*(.*?)\s*[|:]\s*(.+?)\s*$", line)
+                # Accept the requested pipe format plus common numbered-list variants
+                # emitted by small instruction-tuned models (e.g. "Scene 1: ...").
+                cleaned = re.sub(r"^[-*•]+\\s*", "", line)
+                match = re.match(
+                    r"^\\s*(?:scene\\s*)?(\\d{1,2})\\s*[|.)\]:-]\\s*(.*?)\\s*(?:[|:]|—|–)\\s*(.+?)\\s*$",
+                    cleaned,
+                    flags=re.IGNORECASE,
+                )
                 if not match:
-                    continue
-                number, title, narration = int(match.group(1)), match.group(2).strip(), match.group(3).strip()
-                if 1 <= number <= 20:
+                    match = re.match(
+                        r"^\\s*(?:scene\\s*)?(\\d{1,2})\\s*[|.)\]:-]\\s*(.+?)\\s*$",
+                        cleaned,
+                        flags=re.IGNORECASE,
+                    )
+                    if match:
+                        number = int(match.group(1))
+                        remainder = match.group(2).strip()
+                        parts = re.split(r"\\s+[—–]\\s+|\\s*\\|\\s*", remainder, maxsplit=1)
+                        title, narration = (parts[0], parts[1]) if len(parts) == 2 else ("", remainder)
+                    else:
+                        continue
+                else:
+                    number, title, narration = int(match.group(1)), match.group(2).strip(), match.group(3).strip()
+                if 1 <= number <= 20 and narration:
                     parsed.append((number, title, narration))
+            if not parsed:
+                preview = completed.stdout.strip().replace("\\n", " | ")[:1200]
+                print(f"Model output did not match numbered format. Preview: {preview}", file=sys.stderr)
             by_number = {number: (title, narration) for number, title, narration in parsed}
             if len(by_number) != 20:
                 raise ValueError(f"Expected 20 numbered story lines; received {len(by_number)}")
