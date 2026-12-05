@@ -1,0 +1,157 @@
+{
+  "episode_id": "season_001_episode_008",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 8,
+  "title": "The Rainy-Day Rescue",
+  "title_uk": "Порятунок у дощ",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ollie_rabbit",
+    "ella_fox"
+  ],
+  "guest": "Daisy the field mouse",
+  "continuity_note": "Pip does not appear. Daisy is a tiny field mouse with soft brown fur, round ears, a cream muzzle, and a small flower-shaped hair clip. Rain is gentle and never dangerous; water stays shallow.",
+  "logline": "A sudden shower floods Daisy's little path. Bruno, Ollie, and Ella make a safe dry route and share shelter, discovering a hidden symbol on an old stone.",
+  "moral": "Helping others means noticing what they need and making room for everyone.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Clouds Over the Garden",
+      "duration_seconds": 35,
+      "action": "Bruno, Ella, and Ollie visit Daisy's garden to check the little bell they helped repair. Soft gray clouds gather and a gentle rain begins. Daisy worries because the shallow path to her burrow is filling with water.",
+      "camera": "Wide garden establishing shot; tilt up to clouds; raindrops begin on leaves; close-up on Daisy watching the path.",
+      "dialogue": [
+        {
+          "speaker": "Daisy",
+          "text": "Oh! The rain is making my little path disappear."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "It's only a gentle shower, Daisy. We'll find a safe way together."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I'll look for a higher path around the flowers."
+        }
+      ],
+      "animation": "Rain falls softly; Daisy gathers a tiny basket; Bruno and friends move under a broad leaf before planning.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "A Path Under the Leaves",
+      "duration_seconds": 40,
+      "action": "Ella finds a route around the flower bed, but a small puddle blocks the narrowest part. Ollie notices broad fallen leaves and flat stones nearby. He suggests making stepping places without disturbing Daisy's flowers.",
+      "camera": "Tracking shot along the shallow puddle; close-up on Ollie's ears turning as he studies the garden; overhead layout of route.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "There's a way around, but this puddle is in the middle."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "We can make a little stepping path with these flat stones and leaves."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Good idea. Let's place them carefully."
+        }
+      ],
+      "animation": "Ollie points out safe stones; Ella tests the ground with a twig; Bruno picks up a flat stone with both paws.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "A Helping Path",
+      "duration_seconds": 40,
+      "action": "The friends place flat stones on firm ground and broad leaves over the dampest spots. Ella checks each step, Ollie arranges the leaves so they do not slide, and Bruno carries Daisy's small basket across first.",
+      "camera": "Active montage of the three friends working; close-up of stone placement; side shot of Bruno carrying the basket.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "One stone here. And another just there."
+        },
+        {
+          "speaker": "Ella",
+          "text": "This one is steady. Try it, Daisy."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Take your time. We'll walk beside you."
+        },
+        {
+          "speaker": "Daisy",
+          "text": "I can do it! Thank you for making the path."
+        }
+      ],
+      "animation": "Stones settle firmly; leaves lie flat; Daisy takes small careful steps while friends stay close without carrying her.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "A Shelter for Everyone",
+      "duration_seconds": 40,
+      "action": "The rain grows a little stronger, so the friends guide Daisy beneath a broad old tree. They share the dry space and listen to raindrops tapping the leaves. Ollie notices a pattern of marks on a nearby old stone.",
+      "camera": "Camera follows group beneath tree; gentle rain visible beyond shelter; rack focus from raindrops to carved stone.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "This tree makes a wonderful roof!"
+        },
+        {
+          "speaker": "Daisy",
+          "text": "I feel safe here with all of you."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Look at this stone. There are little marks on it."
+        }
+      ],
+      "animation": "Friends shake raindrops from ears and fur; Daisy settles her basket; Ollie brushes wet leaves from stone.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "The Hidden Symbol",
+      "duration_seconds": 40,
+      "action": "Bruno wipes the old stone clean. A symbol matching the beacon crystal appears, with three curved lines around a small circle. The golden leaf glows in Bruno's paw, then points toward the stream. The rain begins to ease.",
+      "camera": "Close-up on Bruno wiping the stone; macro reveal of carved symbol; golden leaf pulses; camera pans toward the stream.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "This is the same symbol we saw on the crystal."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Maybe it's showing us where the next clue is."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "The rain helped us notice something we might have walked past."
+        },
+        {
+          "speaker": "Daisy",
+          "text": "And you helped me get home safely."
+        }
+      ],
+      "animation": "The carved lines catch soft reflected light; golden leaf glows steadily; friends wave to Daisy and head toward the stream.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
