@@ -1,0 +1,161 @@
+{
+  "episode_id": "season_001_episode_010",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 10,
+  "title": "Ella Learns to Wait",
+  "title_uk": "Елла вчиться чекати",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "pip_hedgehog"
+  ],
+  "guest": "Nora the otter",
+  "continuity_note": "Ollie does not appear. Nora is a friendly young otter with smooth warm-brown fur, cream muzzle, bright eyes, and a teal neckerchief. Ella remains clever and energetic but learns to pause and listen rather than rush ahead.",
+  "logline": "Ella rushes ahead to solve a puzzle and misses an important detail. With Bruno and Pip, she learns that teamwork includes waiting, listening, and letting everyone contribute. The map fragment reveals the path to Moonlit Pond.",
+  "moral": "Being a good teammate means making space for everyone, not always being first.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Puzzle by the Stream",
+      "duration_seconds": 35,
+      "action": "Bruno, Ella, and Pip meet Nora beside a stream. Nora has found a flat stone with a picture puzzle: three small shapes point toward a hidden path. Ella immediately guesses the answer and dashes toward the first trail.",
+      "camera": "Wide stream-side shot; close-up on carved puzzle; quick tracking shot following Ella as she rushes ahead.",
+      "dialogue": [
+        {
+          "speaker": "Nora",
+          "text": "I found this stone, but I can't work out what the symbols mean."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I know! Three shapes, three trees. The path must be over there!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's look at all the symbols first."
+        }
+      ],
+      "animation": "Ella springs forward with eager energy; Bruno studies the stone; Pip leans close to inspect the carvings.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "The Detail She Missed",
+      "duration_seconds": 40,
+      "action": "Ella reaches a fork in the path and finds two trails that look similar. She calls back confidently, then notices she cannot see the third symbol from where she stands. Bruno and Pip catch up and explain that the puzzle may need all three pieces considered together.",
+      "camera": "Tracking shot reaches fork; over-the-shoulder view of two paths; close-up on Ella's puzzled expression.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "Oh. There are two paths. I thought I knew which one."
+        },
+        {
+          "speaker": "Pip",
+          "text": "Maybe the stone has another clue. I like clues that come in sets!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's go back and look together."
+        }
+      ],
+      "animation": "Ella slows down and looks back; Pip points toward the carved stone; Bruno gestures calmly toward the group.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "Taking Turns",
+      "duration_seconds": 40,
+      "action": "Back at the stone, Bruno asks Nora to explain where she found it. Pip notices a tiny swirl beneath one symbol, while Ella sees that the three shapes match trees along the stream. They take turns sharing ideas without interrupting.",
+      "camera": "Overhead close-up of puzzle; individual close-ups as each character notices a detail; group shot around the stone.",
+      "dialogue": [
+        {
+          "speaker": "Nora",
+          "text": "I found it beside the old stepping stones."
+        },
+        {
+          "speaker": "Pip",
+          "text": "There's a tiny swirl here. It points toward the water!"
+        },
+        {
+          "speaker": "Ella",
+          "text": "And these shapes match the three trees by the stream. I should have waited to see the whole picture."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Now we can solve it together."
+        }
+      ],
+      "animation": "Each character points in turn; Ella listens while Pip speaks; Nora traces the shapes gently with one paw.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "The Map Fragment",
+      "duration_seconds": 40,
+      "action": "The friends arrange three small flat stones in the same pattern as the symbols. A hidden compartment in the old marker opens, revealing a map fragment with a picture of a moonlit pond. Ella waits while Pip checks the markings and Bruno compares them with the golden leaf.",
+      "camera": "Close-up as stones align; gentle mechanical reveal of hidden compartment; top-down shot of map fragment.",
+      "dialogue": [
+        {
+          "speaker": "Pip",
+          "text": "The swirl lines up! Something moved!"
+        },
+        {
+          "speaker": "Ella",
+          "text": "I'll wait. What do you see, Pip?"
+        },
+        {
+          "speaker": "Pip",
+          "text": "A map! And this picture looks like a pond under the moon."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Moonlit Pond. That's our next destination."
+        }
+      ],
+      "animation": "Stones slide gently into place; compartment opens; Pip lifts the map; Ella deliberately lets him finish speaking.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "A Better Way Forward",
+      "duration_seconds": 40,
+      "action": "Nora thanks the friends. Ella apologizes for rushing and says she learned that a good clue needs everyone's eyes. Bruno invites her to lead the walk only after the group agrees on the direction. The golden leaf glows toward the distant pond trail.",
+      "camera": "Warm group shot beside stream; close-up on Ella and Nora; tracking shot as friends set off together.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "I'm sorry I rushed ahead. I didn't give everyone a chance to help."
+        },
+        {
+          "speaker": "Nora",
+          "text": "You listened this time, and we found the map together."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "You can still lead, Ella. We'll just make the plan together."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Deal. Next time, I'll look, listen, and then leap!"
+        }
+      ],
+      "animation": "Ella and Bruno share a friendly nod; Pip folds the map carefully; group walks in step toward the pond trail.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
