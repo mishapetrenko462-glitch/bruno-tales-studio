@@ -1,0 +1,192 @@
+{
+  "episode_id": "season_001_episode_006",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 6,
+  "title": "Milo's Missing Glow",
+  "title_uk": "Зникле світло Майло",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "ollie_rabbit",
+    "pip_hedgehog",
+    "milo_firefly"
+  ],
+  "continuity_note": "Milo was introduced in episode 1. This episode brings him back as a returning friend. Keep Bruno, Ella, Ollie and Pip exactly consistent with their character bibles. Milo is a tiny friendly firefly with a soft golden-green glow, warm brown body, translucent wings, large kind eyes, and a small blue neckerchief. His glow can brighten and dim with his feelings.",
+  "logline": "Milo worries that his glow is too dim to help the forest. His friends show him that his own light is special, especially when shared.",
+  "moral": "Everyone has something special to offer, even when they do not see it themselves.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Dim Little Glow",
+      "duration_seconds": 35,
+      "action": "The four friends follow the golden leaf from the Old Willow toward a fern clearing. They hear a familiar flutter and find Milo sitting on a low mushroom. His glow is much dimmer than before, and he looks embarrassed.",
+      "camera": "Tracking shot following the glowing leaf; reveal Milo on the mushroom; close-up on his flickering light and worried expression.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "Milo! It's lovely to see you again."
+        },
+        {
+          "speaker": "Milo",
+          "text": "Hello, friends. I'm trying to shine, but my light keeps fading."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Maybe you just need a little rest."
+        }
+      ],
+      "animation": "Milo's wings flutter slowly; his glow pulses weakly. Friends approach gently and kneel to his height."
+    },
+    {
+      "id": "s02",
+      "title": "Trying to Shine Alone",
+      "duration_seconds": 40,
+      "action": "Milo tries several times to brighten his glow. He flaps his wings faster, takes a deep breath, and tries again, but the light remains small. Pip brings out a shiny tin reflector, while Ella suggests flying to the hilltop. Milo becomes more discouraged.",
+      "camera": "Alternating close-ups of Milo trying to glow and friends offering ideas; medium shot showing his shoulders droop.",
+      "dialogue": [
+        {
+          "speaker": "Pip",
+          "text": "Maybe my shiny reflector can help! Look, it can bounce light!"
+        },
+        {
+          "speaker": "Ella",
+          "text": "We could fly up to the sunny hill. Maybe that will help."
+        },
+        {
+          "speaker": "Milo",
+          "text": "I don't think you understand. I used to shine much brighter."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "It's okay to feel sad when something is difficult."
+        }
+      ],
+      "animation": "Milo tries to glow three times, each attempt gently fading; Pip tilts the reflector; Ollie speaks softly and listens without interrupting."
+    },
+    {
+      "id": "s03",
+      "title": "A Little Light for a Friend",
+      "duration_seconds": 40,
+      "action": "Bruno asks Milo when his light feels strongest. Milo remembers guiding a lost moth home in the dark. He says he felt brave because someone needed help. Ollie suggests that perhaps Milo's light grows when he feels connected, not when he tries to force it.",
+      "camera": "Quiet two-shot of Bruno and Milo; soft memory-like cutaway showing Milo guiding a tiny moth along a moonlit path; return to group.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "When did your light feel brightest, Milo?"
+        },
+        {
+          "speaker": "Milo",
+          "text": "When I helped a little moth find its family. I wasn't thinking about my glow then."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "You were thinking about your friend."
+        },
+        {
+          "speaker": "Milo",
+          "text": "I suppose I was."
+        }
+      ],
+      "animation": "Bruno sits beside Milo; Milo's expression softens during the memory; Ollie's ears lift as he shares the idea."
+    },
+    {
+      "id": "s04",
+      "title": "Friends Make a Circle",
+      "duration_seconds": 40,
+      "action": "The friends gather in a gentle circle around Milo. Each shares one thing Milo has done that helped them or another forest neighbor. Milo listens, surprised and touched. His glow begins to grow warmer.",
+      "camera": "Slow circular camera move around the group; close-ups on each speaker; final close-up on Milo's changing glow.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "You helped me feel welcome when I was new to the beacon mystery."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And you lit up my bridge test when the sun went behind a cloud!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "You helped Daisy feel safe when the garden was dark."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Your light helps others find their way. But your kindness shines even brighter."
+        },
+        {
+          "speaker": "Milo",
+          "text": "I didn't know you remembered all that."
+        }
+      ],
+      "animation": "Each friend turns toward Milo while speaking; Milo looks from face to face; his glow brightens gradually, softly illuminating their cheeks."
+    },
+    {
+      "id": "s05",
+      "title": "The Light We Share",
+      "duration_seconds": 40,
+      "action": "Milo's glow becomes steady and warm. He rises into the air and makes a small circle of light above the friends. The golden leaf in Bruno's paw responds with a brighter pulse, pointing toward a distant bramble arch.",
+      "camera": "Low angle following Milo's gentle flight; overhead shot of the light circle; close-up of golden leaf responding; pan to distant bramble arch.",
+      "dialogue": [
+        {
+          "speaker": "Milo",
+          "text": "I think my light was never gone. I was just worried and trying too hard."
+        },
+        {
+          "speaker": "Pip",
+          "text": "That is a very bright discovery!"
+        },
+        {
+          "speaker": "Ella",
+          "text": "Look! The golden leaf is glowing!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Your light helped us find our next path, Milo."
+        }
+      ],
+      "animation": "Milo rises with smooth wing motion; warm light travels across nearby leaves; the golden leaf pulses in response; friends look toward the next clue."
+    },
+    {
+      "id": "s06",
+      "title": "A New Glow for the Journey",
+      "duration_seconds": 40,
+      "action": "Milo offers to guide the friends along the shadowed path to the bramble arch. They walk together, with Milo flying ahead and returning now and then to check that everyone is keeping up. The friends thank him for helping them, and Milo smiles with confidence.",
+      "camera": "Side tracking shot through fern-lined path; alternating wide shot of Milo guiding and close-ups of friends; end on the glowing bramble arch.",
+      "dialogue": [
+        {
+          "speaker": "Milo",
+          "text": "I know this part of the forest. I can guide you!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "And we'll stay together."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "That's what a team does."
+        },
+        {
+          "speaker": "Milo",
+          "text": "Then let's follow the light!"
+        }
+      ],
+      "animation": "Milo flies in gentle arcs, pauses and looks back; friends walk with natural gait; leaves sway as they pass; end with the group approaching the arch."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "wing_motion": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
