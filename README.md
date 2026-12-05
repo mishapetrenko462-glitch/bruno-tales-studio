@@ -27,6 +27,16 @@ A free-first, cloud-based production pipeline for English-language children's ca
 
 **The canonical Bruno Tales format is a 20-episode animated story arc.** The 20 story beats are 20 separate episodes, not 20 still-image scenes in one compilation. Each episode must have its own beginning, development, emotional moment, and satisfying ending, while advancing the shared season storyline.
 
+### Supporting cast and character interactions
+Bruno is the lead, but he must not appear alone throughout the series. The world includes a small recurring group of friends plus new guest characters when the story needs them.
+
+- Every supporting character gets a distinct name, species/type, silhouette, colors, clothing or identifying accessories, personality, way of speaking, and (where dialogue is used) a distinct voice.
+- Recurring friends keep the same approved design, personality, and voice from episode to episode. Their appearance must not drift or merge with Bruno's.
+- Characters must visibly interact: look at one another, take turns speaking, react with facial expressions, gesture, move objects together, help each other, and respond to what happens.
+- Friends have their own goals and feelings; they are not just decorations in the background. Bruno also listens, asks questions, cooperates, and sometimes receives help.
+- Each episode can introduce a guest character, but recurring friends should return across the 20-episode season so children recognize and grow attached to them.
+- Build a character bible and reference images for every recurring character before producing the full season. Do not invent inconsistent character designs separately in each shot.
+
 ### What counts as a finished episode
 - Real character animation: Bruno walks, runs, turns, gestures, blinks, speaks, and changes facial expression; other characters also move and react.
 - Multiple animated shots and locations, with purposeful camera movement and continuity between actions.
