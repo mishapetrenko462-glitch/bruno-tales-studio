@@ -1,0 +1,165 @@
+{
+  "episode_id": "season_001_episode_009",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 9,
+  "title": "The Song of Three Notes",
+  "title_uk": "Пісня з трьох нот",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ollie_rabbit",
+    "pip_hedgehog"
+  ],
+  "guest": "A small songbird",
+  "continuity_note": "Ella does not appear. The guest songbird is a tiny sky-blue bird with a pale yellow chest, round dark eyes, and a soft coral beak. The bird's voice is gentle and child-friendly.",
+  "logline": "The friends help a songbird remember a tune by listening to forest sounds and playing together. They recreate the beacon's first musical note.",
+  "moral": "Listening to one another helps us make something beautiful together.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Song That Stops Halfway",
+      "duration_seconds": 35,
+      "action": "Bruno, Ollie, and Pip hear a bird singing from a low branch. The songbird begins a melody but stops after two notes. It looks frustrated and explains that it has forgotten the final note for the forest's evening song.",
+      "camera": "Wide forest clearing; camera tilts up to the branch; close-up on the songbird's beak as the tune stops.",
+      "dialogue": [
+        {
+          "speaker": "Songbird",
+          "text": "La… la… oh dear. I can't remember the last note!"
+        },
+        {
+          "speaker": "Pip",
+          "text": "Maybe it fell out of your nest!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Songs don't fall out, Pip. But we can help you remember."
+        }
+      ],
+      "animation": "Bird hops along branch and flutters wings; Pip looks up with comic curiosity; Ollie smiles gently.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "Listening to the Forest",
+      "duration_seconds": 40,
+      "action": "Ollie suggests they listen to the sounds around them. They hear a stream making a soft plip-plip, leaves whispering, and Pip tapping two wooden sticks together. The songbird recognizes a rhythm but not yet the final note.",
+      "camera": "Sound-led montage: close-up of stream ripples, moving leaves, Pip's tapping sticks, listening faces.",
+      "dialogue": [
+        {
+          "speaker": "Ollie",
+          "text": "Let's listen to the forest. Maybe the tune is hiding in its sounds."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "The stream goes plip, plip."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And my sticks go tap-tap! That's a very good sound."
+        },
+        {
+          "speaker": "Songbird",
+          "text": "Those sounds feel familiar, but I still can't find my note."
+        }
+      ],
+      "animation": "Characters pause and listen; Ollie's ears turn; Pip taps softly in a steady rhythm; bird tries humming.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "Three Friends, Three Sounds",
+      "duration_seconds": 40,
+      "action": "The friends create a gentle pattern: Bruno taps a smooth stone, Ollie shakes a seed pod softly, and Pip taps his wooden sticks. The songbird listens and tries different notes above the rhythm.",
+      "camera": "Medium group shot arranged in a semicircle; close-ups on each simple instrument; camera follows the bird's expression.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "I'll make a slow beat."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "I'll add a soft rustle."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And I'll keep the tap-tap rhythm!"
+        },
+        {
+          "speaker": "Songbird",
+          "text": "I think I remember the beginning!"
+        }
+      ],
+      "animation": "Each character performs a distinct rhythm; bird bobs and tests notes; no loud or startling sounds.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "The Missing Note",
+      "duration_seconds": 40,
+      "action": "A breeze moves through the leaves in a clear three-part rhythm. The songbird hears the last note in the rising whistle of the wind. It sings the complete little tune, and the friends join with their gentle sounds.",
+      "camera": "Camera moves through leaves with the breeze; close-up on songbird taking a breath; wide shot of musical group.",
+      "dialogue": [
+        {
+          "speaker": "Songbird",
+          "text": "I remember! The last note goes up, like the wind!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's hear it!"
+        },
+        {
+          "speaker": "Songbird",
+          "text": "La… la… LAA!"
+        },
+        {
+          "speaker": "Pip",
+          "text": "We found the note!"
+        }
+      ],
+      "animation": "Leaves sway in rhythm; bird sings with visible beak movement; friends join softly and smile.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "The Beacon's First Note",
+      "duration_seconds": 40,
+      "action": "As the song finishes, the golden leaf in Bruno's paw glows and a faint matching tone rings from the crystal shard. The songbird explains that the melody sounds like the old beacon's opening note. The friends thank the bird and continue their search.",
+      "camera": "Close-up on golden leaf glowing; crystal vibrates with a soft musical pulse; wide shot of friends and bird.",
+      "dialogue": [
+        {
+          "speaker": "Ollie",
+          "text": "The crystal is humming the same note."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "We found the beacon's first musical note."
+        },
+        {
+          "speaker": "Songbird",
+          "text": "Thank you for helping me remember my song."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And thank you for giving our ears a lovely adventure!"
+        }
+      ],
+      "animation": "Crystal glows in time with the note; bird flutters above the friends; they wave goodbye and walk onward.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
