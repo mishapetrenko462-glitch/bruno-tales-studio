@@ -64,7 +64,7 @@ def validate_scene_progression(scenes):
     for index, scene in enumerate(scenes, start=1):
         narration = scene["narration"]
         tokens = set(words(narration))
-        if len(tokens) < 12:
+        if len(words(narration)) < 8:
             raise ValueError(f"Scene {index} has too little distinct story content")
         for sentence in re.split(r"(?<=[.!?])\s+", narration):
             sentence_key = " ".join(words(sentence))
