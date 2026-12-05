@@ -1,0 +1,212 @@
+{
+  "episode_id": "episode_012_long",
+  "series": "Bruno Tales",
+  "title": "Bruno's Missing Music Note",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "listening",
+    "nature",
+    "melody",
+    "community"
+  ],
+  "moral": "A kind heart can help others find their place in the world, even when they're lost.",
+  "source_short_episode": "episode_012",
+  "formats": {
+    "short": {
+      "enabled": false,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": true,
+      "target_seconds": 420,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Bruno's Discovery",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno heard a strange sound. A songbird was missing the tune for the forest concert.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno heard a strange sound. A songbird was missing the tune for the forest concert.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "The Songbird's Problem",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The sleepy bee needed a new melody to complete the forest concert.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The sleepy bee needed a new melody to complete the forest concert.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "Discover why the bee cannot settle comfortably",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The bee was too restless, unable to find a place in the garden.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The bee was too restless, unable to find a place in the garden.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "Try a first gentle solution that does not work",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno tried placing the bee in quiet spots but it kept moving.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno tried placing the bee in quiet spots but it kept moving.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "Notice a useful clue in the garden",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: A rustling leaf revealed a hidden pattern in the wind's rhythm.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "A rustling leaf revealed a hidden pattern in the wind's rhythm.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_06",
+      "title": "Make a simple plan with the bee",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno decided to use the leaf's pattern to help the bee find its place.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno decided to use the leaf's pattern to help the bee find its place.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_07",
+      "title": "Gather safe natural materials for the plan",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno collected leaves, stones, and a soft moss for the bee's resting spot.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno collected leaves, stones, and a soft moss for the bee's resting spot.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_08",
+      "title": "Prepare the resting place together",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They placed the bee on a cushion of moss and surrounded it with leaves.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They placed the bee on a cushion of moss and surrounded it with leaves.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_09",
+      "title": "A small harmless complication interrupts the work",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: A sparrow knocked over a stone, shifting the bee's position.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "A sparrow knocked over a stone, shifting the bee's position.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_10",
+      "title": "Bruno listens and comforts the worried bee",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno gently moved the stone and offered a soft word of reassurance.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno gently moved the stone and offered a soft word of reassurance.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_11",
+      "title": "Use the earlier clue to think of a new idea",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno noticed the leaf's pattern matched the wind's rhythm.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno noticed the leaf's pattern matched the wind's rhythm.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_12",
+      "title": "Test the new idea carefully",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They adjusted the placement of the leaves to match the wind's flow.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They adjusted the placement of the leaves to match the wind's flow.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_13",
+      "title": "Show progress from a different garden spot",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The bee settled comfortably in a new, quieter corner of the garden.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The bee settled comfortably in a new, quieter corner of the garden.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_14",
+      "title": "Help another small garden friend along the way",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno helped a butterfly find its resting place beside the bee.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno helped a butterfly find its resting place beside the bee.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_15",
+      "title": "Realize one important piece is still missing",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The bee still seemed unsure of its place in the garden.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The bee still seemed unsure of its place in the garden.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_16",
+      "title": "Search together and find the missing piece",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: They searched and found a small, soft stone to place beside the bee.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "They searched and found a small, soft stone to place beside the bee.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_17",
+      "title": "Finish the solution through patient teamwork",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno and the bee worked together to complete their new home.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno and the bee worked together to complete their new home.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_18",
+      "title": "Help the bee settle into the peaceful place",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: The bee rested comfortably in its new, safe spot.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "The bee rested comfortably in its new, safe spot.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_19",
+      "title": "Celebrate the bee's comfort and their friendship",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: Bruno cheered as the bee settled into its peaceful place.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "Bruno cheered as the bee settled into its peaceful place.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_20",
+      "title": "End at sunset with a gentle lesson about kindness and rest",
+      "duration_seconds": 20,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. Show this distinct story moment: As the sun set, Bruno smiled, knowing kindness helped the bee find its place.. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.",
+      "narration": "As the sun set, Bruno smiled, knowing kindness helped the bee find its place.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png",
+    "scene_06": "scene_06.png",
+    "scene_07": "scene_07.png",
+    "scene_08": "scene_08.png",
+    "scene_09": "scene_09.png",
+    "scene_10": "scene_10.png",
+    "scene_11": "scene_11.png",
+    "scene_12": "scene_12.png",
+    "scene_13": "scene_13.png",
+    "scene_14": "scene_14.png",
+    "scene_15": "scene_15.png",
+    "scene_16": "scene_16.png",
+    "scene_17": "scene_17.png",
+    "scene_18": "scene_18.png",
+    "scene_19": "scene_19.png",
+    "scene_20": "scene_20.png"
+  }
+}
