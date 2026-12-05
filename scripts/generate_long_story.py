@@ -160,10 +160,10 @@ Each line must describe a new action or discovery, not repeat earlier informatio
             completed = subprocess.run(command, check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=args.timeout)
             if completed.returncode != 0:
                 raise RuntimeError((completed.stderr or "llama.cpp failed")[-3000:])
-            lines = [line.strip() for line in completed.stdout.splitlines() if re.match(r"^\\s*\\d{1,2}[|.)]", line)]
+            lines = [line.strip() for line in completed.stdout.splitlines() if re.match(r"^\s*\d{1,2}[|.)]", line)]
             parsed = []
             for line in lines:
-                match = re.match(r"^\\s*(\\d{1,2})[|.)]\\s*(.*?)\\s*[|:]\\s*(.+?)\\s*$", line)
+                match = re.match(r"^\s*(\d{1,2})[|.)]\s*(.*?)\s*[|:]\s*(.+?)\s*$", line)
                 if not match:
                     continue
                 number, title, narration = int(match.group(1)), match.group(2).strip(), match.group(3).strip()
