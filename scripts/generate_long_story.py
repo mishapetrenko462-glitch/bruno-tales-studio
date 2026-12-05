@@ -126,9 +126,9 @@ BRUNO'S CANONICAL DESIGN:
 {BRUNO_ANCHOR}
 VOICE AND TONE: Natural simple American English, warm male narrator, gentle humor, clear emotions, short sentences, hopeful ending. No violence, frightening danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
 OUTPUT: Return ONLY valid JSON with keys title, themes, moral, scenes. The title must be exactly "{short.get('title', '')}". Create exactly 20 sequential scenes ids scene_01 through scene_20. Follow these 20 distinct beats in order: 1 establish place and Bruno's goal; 2 introduce friend and need; 3 discover problem; 4 failed first solution; 5 notice environmental clue; 6 make plan; 7 gather material; 8 prepare together; 9 small complication; 10 listen to feelings; 11 new idea from clue; 12 test idea; 13 show result from new location/angle; 14 help another forest friend; 15 discover missing piece; 16 find piece together; 17 complete solution through teamwork; 18 help friend reach goal; 19 distinct celebration and emotional payoff; 20 close with new action and gentle lesson.
-Each scene must contain id, title, duration_seconds, visual_prompt, narration, dialogue. Set duration_seconds to 20. Each narration is a complete natural paragraph of about 18–30 spoken words. Dialogue is an array of objects speaker and text, at most one brief line per scene. Combined narration and dialogue MUST contain 350–650 spoken words total; aim for 450–550. Do not repeat sentences, openings, actions, settings, or emotional beats. Every scene adds new story information. Give each scene a specific descriptive title. Each visual_prompt describes a different action, prop, location, or camera composition; no repetitive poses. Every visual_prompt explicitly says Bruno matches the exact canonical design above. No text, titles, captions, logos, or watermarks inside images.
+Return compact JSON only. Each scene must contain ONLY id, title, narration, dialogue. Do not include visual_prompt, duration_seconds, explanations, or markdown. Use ids scene_01 through scene_20. Each narration is one short natural paragraph of about 15–22 spoken words. Dialogue is an array with zero or one short object containing speaker and text. Combined narration and dialogue MUST contain 300–500 spoken words total; aim for 360–420. Do not repeat sentences or story beats. Every scene adds new story information. Keep titles short (2–5 words).
 """
-    command = [args.llama, "cli", "-hf", args.model, "--single-turn", "--no-display-prompt", "--jinja", "--temp", "0.68", "--top-p", "0.86", "--top-k", "32", "--presence-penalty", "1.4", "-c", "12288", "-n", "3600", "-t", "4", "-p", prompt]
+    command = [args.llama, "cli", "-hf", args.model, "--single-turn", "--no-display-prompt", "--jinja", "--temp", "0.68", "--top-p", "0.86", "--top-k", "32", "--presence-penalty", "1.1", "-c", "12288", "-n", "4800", "-t", "4", "-p", prompt]
 
     last_error = None
     episode = None
@@ -136,8 +136,8 @@ Each scene must contain id, title, duration_seconds, visual_prompt, narration, d
         print(f"Generating long-form episode, attempt {attempt}/4: {short.get('title', '')}", flush=True)
         try:
             attempt_prompt = prompt if attempt == 1 else (
-                prompt + "\nRETRY REQUIREMENT: The previous response was rejected because "
-                + str(last_error) + ". Return all 20 scenes, 300–700 spoken words total, "
+                prompt + "\nRETRY REQUIREMENT: Output compact JSON with only title, themes, moral, scenes; each scene contains only id, title, narration, dialogue. No visual_prompt or extra fields. The previous response was rejected because "
+                + str(last_error) + ". Return all 20 scenes, 300–500 spoken words total, "
                 + "distinct actions and no substantial repeated sentences. Do not use the old 750-word target."
             )
             attempt_command = command[:-1] + [attempt_prompt]
