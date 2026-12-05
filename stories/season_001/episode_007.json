@@ -1,0 +1,161 @@
+{
+  "episode_id": "season_001_episode_007",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 7,
+  "title": "A Tail in the Brambles",
+  "title_uk": "Хвіст у колючках",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "pip_hedgehog"
+  ],
+  "guest": "Tilly the squirrel",
+  "continuity_note": "Ollie does not appear. Tilly is a small friendly red squirrel with a fluffy tail, warm brown eyes, and a little green acorn-shaped pouch. Bramble thorns are soft and harmless; the scene must remain gentle and safe.",
+  "logline": "Tilly's fluffy tail gets gently caught in soft brambles. Bruno, Ella, and Pip work carefully and never pull or panic. They find a second crystal beneath the bramble arch.",
+  "moral": "When someone is stuck, patience and gentle teamwork are better than rushing.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Rustle in the Brambles",
+      "duration_seconds": 35,
+      "action": "Bruno, Ella, and Pip follow the golden leaf along a sunny path. They hear a worried rustle near a soft bramble arch and find Tilly the squirrel with the tip of her fluffy tail lightly caught between flexible vines. Tilly is safe but cannot move comfortably.",
+      "camera": "Wide tracking shot along path; camera pushes through leaves to reveal Tilly; close-up on her worried face and gently caught tail.",
+      "dialogue": [
+        {
+          "speaker": "Tilly",
+          "text": "Oh dear! My tail is caught. I tried to turn around, but the vines hold on."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Don't worry, Tilly. We'll help you slowly."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I'll look for the safest way to loosen the vines."
+        }
+      ],
+      "animation": "Tilly shifts carefully without pulling; Bruno kneels nearby; Ella studies the vines; Pip approaches slowly with open hands.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "No Pulling, No Pushing",
+      "duration_seconds": 40,
+      "action": "Pip suggests pulling the vine, but Bruno gently reminds him that pulling might hurt Tilly. Ella notices the bramble stems bend when the breeze moves them. The friends decide to hold the flexible stems apart one at a time.",
+      "camera": "Close-up on Pip's idea, then Bruno's reassuring expression; macro shot of flexible stems moving in the breeze; medium group shot.",
+      "dialogue": [
+        {
+          "speaker": "Pip",
+          "text": "I could tug it free in one big pull!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's not pull. We don't want to hurt Tilly."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Look how the stems bend with the breeze. We can move them gently."
+        },
+        {
+          "speaker": "Tilly",
+          "text": "Thank you for being careful."
+        }
+      ],
+      "animation": "Pip stops himself and lowers his hands; Ella demonstrates a gentle movement; Bruno reassures Tilly with a calm nod.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "A Careful Little Plan",
+      "duration_seconds": 40,
+      "action": "Ella explains where to hold the stems. Bruno keeps one flexible branch steady, Pip uses a smooth wooden stick to lift a vine away from the fluffy tail, and Tilly follows their instructions by staying still and breathing slowly.",
+      "camera": "Overhead view of the bramble arch showing positions; close-up of each careful movement; reaction shot of Tilly.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "Bruno, hold this stem here. Pip, lift that one just a little."
+        },
+        {
+          "speaker": "Pip",
+          "text": "Just a little. I can do little!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "You're doing great, Tilly. Almost there."
+        },
+        {
+          "speaker": "Tilly",
+          "text": "I can feel it loosening!"
+        }
+      ],
+      "animation": "Each character moves slowly and deliberately; the wooden stick lifts a vine without touching Tilly; no sharp or frightening imagery.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "Free at Last",
+      "duration_seconds": 40,
+      "action": "The last vine slips away and Tilly's tail is free. She gently shakes out her fluffy tail and thanks her friends. While celebrating, Pip notices a warm golden glimmer beneath the roots of the bramble arch.",
+      "camera": "Close-up as the final vine releases; medium shot of Tilly stepping free; quick pan to Pip noticing the glimmer.",
+      "dialogue": [
+        {
+          "speaker": "Tilly",
+          "text": "I'm free! My tail is all fluffy again!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "We're glad you're okay."
+        },
+        {
+          "speaker": "Pip",
+          "text": "Wait! There's something glowing under the arch!"
+        }
+      ],
+      "animation": "Tilly carefully steps away and brushes her tail; friends smile; Pip points toward a soft glow beneath the roots.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "The Second Crystal",
+      "duration_seconds": 40,
+      "action": "Bruno and Pip gently move a loose patch of moss while Ella holds the vines aside. They uncover a second crystal fragment nestled beneath the arch. It glows warmly beside the first shard in Bruno's pouch. Tilly recognizes the beacon symbol etched into it.",
+      "camera": "Low camera move beneath arch; close-up on crystal and carved symbol; wide group shot as the crystal glows.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "Another crystal piece!"
+        },
+        {
+          "speaker": "Tilly",
+          "text": "That little mark is the same symbol as the old beacon."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "We're getting closer. Thank you for trusting us, Tilly."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And thank you, bramble arch, for hiding treasure instead of more trouble!"
+        }
+      ],
+      "animation": "Moss is moved aside naturally; crystal emits a warm pulse; Tilly laughs and waves goodbye as friends continue.",
+      "sound": "Forest ambience, character movement sounds, warm storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
