@@ -1,0 +1,147 @@
+{
+  "episode_id": "season_001_episode_002",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 2,
+  "title": "Ella's Clever Clue",
+  "title_uk": "Розумна підказка Елли",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox"
+  ],
+  "guest": "Tilly the squirrel",
+  "continuity_note": "Ella's first appearance. Ollie and Pip do not appear. Ella is a russet-orange fox with cream muzzle and chest, amber eyes, white tail tip, plum-purple scarf, and leaf-shaped brass charm.",
+  "logline": "Bruno follows a trail of sparkling dust and meets Ella, a clever fox who spots clues others might miss.",
+  "moral": "A good idea becomes better when we slow down and check it carefully.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Trail of Sparkles",
+      "duration_seconds": 35,
+      "action": "Bruno returns to the place where he found the first crystal shard. A faint trail of golden dust glimmers along the path. He kneels to inspect it, then hears quick footsteps in the bushes.",
+      "camera": "Wide forest path shot; low tracking move along the sparkling dust; medium close-up on Bruno looking up.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "These sparkles weren't here yesterday. I wonder where they lead."
+        },
+        {
+          "speaker": "Ella",
+          "text": "They lead somewhere interesting. If you follow them the right way!"
+        }
+      ],
+      "animation": "Dust glints in the breeze. Bruno turns toward the voice. A russet tail briefly flicks behind a bush.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "Meet Ella",
+      "duration_seconds": 40,
+      "action": "Ella steps out from behind a fern, confident but friendly. She introduces herself and explains that she has been tracking the sparkles too.",
+      "camera": "Reveal Ella with a gentle pan from her white-tipped tail to her face; alternating over-the-shoulder dialogue shots.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "I'm Ella. I noticed the sparkles before sunrise."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I'm Bruno. I'm looking for pieces of the old beacon crystal."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Aha! Then we're looking for the same thing."
+        }
+      ],
+      "animation": "Ella steps forward, ears perk and tail sways. Bruno smiles and waves. Lip-sync each speaking turn.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "A Clue That Looks Like a Pawprint",
+      "duration_seconds": 40,
+      "action": "Ella finds a sparkling mark beside a tree root and starts off quickly. Bruno notices the marks repeat in a circle. They pause and inspect the pattern together.",
+      "camera": "Close-up on marks; overhead view reveals circular pattern; medium two-shot as they compare observations.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "Look! The trail goes this way. Come on!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Wait, Ella. These marks make a circle."
+        },
+        {
+          "speaker": "Ella",
+          "text": "You're right. I was so excited that I didn't look closely."
+        }
+      ],
+      "animation": "Ella trots two steps, stops, turns back, crouches, and studies the marks. Bruno points gently.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "Tilly's Nest",
+      "duration_seconds": 40,
+      "action": "The sparkling circle leads to a low branch where Tilly the squirrel is trying to retrieve a small woven pouch that slipped from her nest. The friends help her safely reach it. Tilly explains that a shiny fragment rolled toward the Whispering Willow.",
+      "camera": "Tilt up from circular trail to branch; safe side view as Ella steadies a low branch and Bruno retrieves the pouch.",
+      "dialogue": [
+        {
+          "speaker": "Tilly",
+          "text": "Oh! My little pouch slipped from my nest."
+        },
+        {
+          "speaker": "Ella",
+          "text": "We'll help you. Bruno, can you reach it from below?"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Got it! Here you are, Tilly."
+        },
+        {
+          "speaker": "Tilly",
+          "text": "Thank you! I saw something shiny roll toward the Whispering Willow."
+        }
+      ],
+      "animation": "Tilly moves along branch; Ella steadies a branch; Bruno picks up pouch and hands it over; Tilly smiles.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "A New Friend and a New Direction",
+      "duration_seconds": 40,
+      "action": "Tilly waves goodbye. Ella admits Bruno's careful observation helped solve the clue. Bruno invites Ella to continue the search together. They follow the path toward the Whispering Willow.",
+      "camera": "Warm three-character group shot, then tracking shot following Bruno and Ella down the forest path.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "You noticed the circle when I only saw a trail. That's clever, Bruno."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "And you spotted the sparkles. We make a good team."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Then let's solve the next clue together!"
+        }
+      ],
+      "animation": "Tilly waves from branch; Ella and Bruno exchange a friendly nod and walk side by side. Willow leaves move in the distance.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true
+  }
+}
