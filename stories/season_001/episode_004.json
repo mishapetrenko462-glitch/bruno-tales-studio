@@ -1,0 +1,157 @@
+{
+  "episode_id": "season_001_episode_004",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 4,
+  "title": "Pip's Wobbly Bridge",
+  "title_uk": "Хиткий місток Піпа",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "ollie_rabbit",
+    "pip_hedgehog"
+  ],
+  "guest": "Nora the otter",
+  "continuity_note": "Pip's first appearance and the completion of the core team. Pip is a tiny cinnamon-brown hedgehog with cream face and belly, short rounded cocoa spines with lighter tips, hazel eyes, and turquoise cross-body pouch with wooden button.",
+  "logline": "The friends meet an inventive hedgehog whose homemade bridge wobbles over a stream. Together they make it safe and discover a crystal clue.",
+  "moral": "A good invention becomes better when friends test it together.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Splash by the Stream",
+      "duration_seconds": 35,
+      "action": "Bruno, Ella, and Ollie follow the glowing willow-leaf clue to a stream. They hear a splash and see a tiny hedgehog trying to steady a little wooden bridge. This is Pip, holding a simple tool.",
+      "camera": "Wide stream shot; low tracking shot along bridge planks; reveal Pip from behind a stack of sticks.",
+      "dialogue": [
+        {
+          "speaker": "Pip",
+          "text": "Whoa! Stay there, little bridge! Please don't wobble!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Hello! Do you need a hand?"
+        },
+        {
+          "speaker": "Pip",
+          "text": "I'm Pip. I built this bridge, but it has a very wiggly problem."
+        }
+      ],
+      "animation": "Bridge rocks slightly but remains safe; Pip hops back, steadies a plank, and his pouch bounces.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "The Inventor's Plan",
+      "duration_seconds": 40,
+      "action": "Pip explains he wants to help Nora the otter cross the stream with a basket of river flowers. Ella examines the supports, Ollie watches how the bridge moves, and Bruno asks Pip to show how it works.",
+      "camera": "Medium group shot, close-ups of bridge joints and supports, low angle showing gentle wobble.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "The planks look fine. I think the supports are the problem."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "It moves more on this side. Let's watch carefully."
+        },
+        {
+          "speaker": "Pip",
+          "text": "I had a plan. It just needs… a better plan!"
+        }
+      ],
+      "animation": "Pip demonstrates with a small pebble; bridge wobbles; friends crouch and inspect without stepping onto it.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "Building Together",
+      "duration_seconds": 40,
+      "action": "The friends improve the bridge safely from the bank. Bruno holds a support beam, Ella positions a crosspiece, Ollie checks that both sides are even, and Pip fastens the joints with wooden pegs.",
+      "camera": "Active montage of four distinct tasks; overhead view of bridge alignment; close-up as final peg is tapped into place.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "I'll hold this beam steady."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Crosspiece in place!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Both sides look even now."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And one last peg. Tap, tap… done!"
+        }
+      ],
+      "animation": "All four perform separate coordinated tasks; wood flexes naturally; peg is tapped in with a tiny mallet.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "A Safe Crossing",
+      "duration_seconds": 40,
+      "action": "Nora the otter arrives with her flower basket. The friends test the bridge first with a small bundle of sticks, then Nora carefully crosses while the others cheer from the bank.",
+      "camera": "Side tracking shot following the test bundle, then Nora crossing; reaction shots of friends.",
+      "dialogue": [
+        {
+          "speaker": "Nora",
+          "text": "You fixed it! Thank you, everyone."
+        },
+        {
+          "speaker": "Pip",
+          "text": "We fixed it together. My bridge is much less wiggly now!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "And we tested it before anyone crossed."
+        }
+      ],
+      "animation": "Test bundle moves over bridge; Nora walks carefully; bridge remains stable; friends wave.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "The Crystal by the Water",
+      "duration_seconds": 40,
+      "action": "As Nora sets down her basket, a glint appears between two smooth stones beneath the bridge. Pip spots it. Bruno retrieves a small crystal fragment while Ella and Ollie hold back the reeds. The four friends celebrate their first shared discovery as a team.",
+      "camera": "Close-up of reflected glint in water; low camera move under bridge; crystal reveal; wide group shot.",
+      "dialogue": [
+        {
+          "speaker": "Pip",
+          "text": "Wait! Something shiny is hiding down there!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Another piece of the beacon crystal!"
+        },
+        {
+          "speaker": "Ella",
+          "text": "Our clues are bringing us together."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "And our teamwork is helping the whole forest."
+        }
+      ],
+      "animation": "Water ripples around stones; Bruno reaches carefully and lifts crystal; crystal glows softly; all four react.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true
+  }
+}
