@@ -165,7 +165,7 @@ Each line must describe a new action or discovery, not repeat earlier informatio
             for line in lines:
                 # Accept the requested pipe format plus common numbered-list variants
                 # emitted by small instruction-tuned models (e.g. "Scene 1: ...").
-                cleaned = re.sub(r"^[-*•]+\\s*", "", line)
+                cleaned = re.sub(r"^[-*•]+\s*", "", line)
                 match = re.match(
                     r"^\\s*(?:scene\\s*)?(\\d{1,2})\\s*[|.)\]:-]\\s*(.*?)\\s*(?:[|:]|—|–)\\s*(.+?)\\s*$",
                     cleaned,
@@ -180,7 +180,7 @@ Each line must describe a new action or discovery, not repeat earlier informatio
                     if match:
                         number = int(match.group(1))
                         remainder = match.group(2).strip()
-                        parts = re.split(r"\\s+[—–]\\s+|\\s*\\|\\s*", remainder, maxsplit=1)
+                        parts = re.split(r"\s+[—–]\s+|\s*\|\s*", remainder, maxsplit=1)
                         title, narration = (parts[0], parts[1]) if len(parts) == 2 else ("", remainder)
                     else:
                         continue
