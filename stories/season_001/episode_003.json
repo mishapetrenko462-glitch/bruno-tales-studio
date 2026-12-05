@@ -1,0 +1,152 @@
+{
+  "episode_id": "season_001_episode_003",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 3,
+  "title": "Ollie's Quiet Garden",
+  "title_uk": "Тихий сад Оллі",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "ollie_rabbit"
+  ],
+  "guest": "Daisy the field mouse",
+  "continuity_note": "Ollie's first appearance. Pip does not appear. Ollie is a light-gray rabbit with long upright ears with pale-pink inner ears, blue-gray eyes, sunny-yellow knitted vest, and sky-blue satchel.",
+  "logline": "Bruno and Ella meet a gentle rabbit named Ollie while helping Daisy hear the tiny bell in her garden.",
+  "moral": "Listening patiently can help us notice what others need.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "A Bell We Cannot Hear",
+      "duration_seconds": 35,
+      "action": "Bruno and Ella follow the clue toward a tiny garden. Daisy the field mouse waves beside a flower bed and explains that her garden bell has become too quiet to hear.",
+      "camera": "Tracking shot along willow path into a colorful garden; medium shot of Daisy waving.",
+      "dialogue": [
+        {
+          "speaker": "Daisy",
+          "text": "Hello! Could you help me? My little garden bell has gone quiet."
+        },
+        {
+          "speaker": "Ella",
+          "text": "We'll figure it out. I can look for what's wrong."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's listen first."
+        }
+      ],
+      "animation": "Daisy waves; flowers sway; Bruno and Ella approach and kneel to Daisy's height.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s02",
+      "title": "The Rabbit by the Flowers",
+      "duration_seconds": 40,
+      "action": "A soft rustle comes from behind the flower bed. Ollie carefully emerges, carrying a small sky-blue satchel. He has been tending the garden and noticed the wind is blowing the bell's sound away from Daisy's home.",
+      "camera": "Focus pull from moving flowers to Ollie's face; reveal his long ears; gentle group shot.",
+      "dialogue": [
+        {
+          "speaker": "Ollie",
+          "text": "Maybe the bell is working. Perhaps its sound is travelling in the wrong direction."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Hello! I'm Bruno. And this is Ella."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "I'm Ollie. I like listening to the little sounds in the garden."
+        }
+      ],
+      "animation": "Ollie steps from behind flowers, ears tilt toward the bell, satchel swings gently. Soft, natural lip-sync.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s03",
+      "title": "Listening Carefully",
+      "duration_seconds": 40,
+      "action": "The friends take turns listening from different places. Ella stands near the bell, Bruno listens beside the path, and Ollie closes his eyes to notice how the breeze carries the sound away.",
+      "camera": "Three listening close-ups, then overhead view of garden layout showing wind direction through leaves.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "I can barely hear it from here."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I hear a tiny ting when the wind changes."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "The breeze is carrying the sound toward the stream, not toward Daisy's burrow."
+        }
+      ],
+      "animation": "Each character moves to a different listening spot; Ollie's ears turn independently; leaves show breeze direction.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s04",
+      "title": "A Little Shelter",
+      "duration_seconds": 40,
+      "action": "Ollie suggests making a small curved shelter from fallen leaves and flexible twigs so the bell's sound travels toward Daisy's home. Ella gathers twigs, Bruno holds the structure steady, and Ollie arranges the leaves.",
+      "camera": "Montage of each friend contributing; close-up on hands and materials; side shot as shelter is completed.",
+      "dialogue": [
+        {
+          "speaker": "Ollie",
+          "text": "We could guide the sound this way with a little leaf shelter."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I'll find the bendy twigs!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "I'll hold it steady."
+        }
+      ],
+      "animation": "Twigs bend gently, leaves are placed one by one, Bruno steadies the frame.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    },
+    {
+      "id": "s05",
+      "title": "A Bell for Everyone",
+      "duration_seconds": 40,
+      "action": "Daisy rings the bell. Its soft clear note now reaches her garden. A small breeze carries a faint echo toward the distant Whispering Willow, where one leaf glows briefly.",
+      "camera": "Close-up on bell swinging; follow sound motif through garden; distant glowing leaf reveal.",
+      "dialogue": [
+        {
+          "speaker": "Daisy",
+          "text": "I can hear it! Thank you, friends!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Sometimes we only need to listen a little more carefully."
+        },
+        {
+          "speaker": "Ella",
+          "text": "And look! That willow leaf just glowed!"
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Another clue. And a new friend."
+        }
+      ],
+      "animation": "Bell swings with visible vibration; Daisy claps; willow leaf gives a subtle pulse; friends look toward it.",
+      "sound": "Forest ambience, character movement sounds, warm orchestral storybook music."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true
+  }
+}
