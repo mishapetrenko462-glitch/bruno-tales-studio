@@ -1,0 +1,217 @@
+{
+  "episode_id": "season_001_episode_005",
+  "series": "Bruno Tales",
+  "season": 1,
+  "episode_number": 5,
+  "title": "The Willow's Whisper",
+  "title_uk": "Шепіт старої верби",
+  "language": "en-US",
+  "target_age": "3–7",
+  "target_runtime_seconds": 300,
+  "aspect_ratio": "16:9",
+  "format": "fully animated 3D storybook cartoon; not a slideshow",
+  "featured_characters": [
+    "bruno",
+    "ella_fox",
+    "ollie_rabbit",
+    "pip_hedgehog"
+  ],
+  "guest": "Old Willow",
+  "continuity_note": "All four friends have now met and appear together. Keep each approved character design unchanged. Old Willow is a wise, friendly ancient willow tree with a softly expressive face formed naturally in its trunk, gentle glowing green eyes, long leafy branches that move like hair, and a warm, calm voice. It is a tree, not a humanoid character.",
+  "logline": "The four friends follow a glowing leaf to an ancient willow, whose gentle whispers reveal that the forest beacon needs three different kinds of light.",
+  "moral": "Patience and listening help us understand what we cannot see at first.",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Glowing Leaf",
+      "duration_seconds": 35,
+      "action": "Bruno, Ella, Ollie, and Pip follow the glowing leaf clue through a quiet part of the forest. The leaf floats ahead of them, pauses in the air, and drifts toward a huge old willow beside a small pond.",
+      "camera": "Wide tracking shot following the friends along the winding path; close-up of the floating leaf; reveal the willow in a slow upward camera tilt.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "The leaf is leading us somewhere. I wonder what we'll find."
+        },
+        {
+          "speaker": "Pip",
+          "text": "Maybe a secret workshop! Or a tree that tells jokes!"
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Let's be quiet when we get there. This place feels peaceful."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Whatever we find, we'll listen carefully."
+        }
+      ],
+      "animation": "All four walk at different natural rhythms; Ella's tail sways, Ollie's ears respond to sounds, Pip's pouch bounces, Bruno checks the glowing leaf. Leaves and pond water move naturally."
+    },
+    {
+      "id": "s02",
+      "title": "A Voice in the Leaves",
+      "duration_seconds": 40,
+      "action": "A soft rustling moves through the willow's hanging branches. The friends look around, then notice a kind face-like pattern in the old trunk. The willow speaks gently and introduces itself.",
+      "camera": "Camera glides between hanging branches; close-up of the naturally formed face in the trunk; reaction shots of the friends.",
+      "dialogue": [
+        {
+          "speaker": "Old Willow",
+          "text": "Welcome, little travelers. I have heard your footsteps coming."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Did… did the tree just speak?"
+        },
+        {
+          "speaker": "Pip",
+          "text": "I knew trees were interesting, but this is extraordinary!"
+        },
+        {
+          "speaker": "Old Willow",
+          "text": "I am the Old Willow. You may ask what your hearts wish to know."
+        }
+      ],
+      "animation": "Branches sway in time with the willow's speech; leaf clusters move gently like hair; friends blink, look up, and exchange amazed expressions."
+    },
+    {
+      "id": "s03",
+      "title": "The Friends Ask for Help",
+      "duration_seconds": 40,
+      "action": "Bruno explains that the forest beacon has gone dark and that they have found two small crystal pieces. The willow listens, then asks each friend what they noticed on their journey.",
+      "camera": "Medium group shot under the willow canopy; slow circular move as each friend speaks; close-up on willow leaves rustling.",
+      "dialogue": [
+        {
+          "speaker": "Bruno",
+          "text": "The beacon is dark. We found two little crystal pieces, but we don't know what comes next."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I followed sparkling clues, but sometimes I hurried too much."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "I listened to the garden bell and noticed how the wind carried its sound."
+        },
+        {
+          "speaker": "Pip",
+          "text": "And I made a bridge! It wobbled first, but we fixed it together."
+        }
+      ],
+      "animation": "Each friend steps slightly forward while speaking; the others look toward the speaker and react; willow branches lean closer as if listening."
+    },
+    {
+      "id": "s04",
+      "title": "Three Kinds of Light",
+      "duration_seconds": 40,
+      "action": "The willow explains that the beacon cannot shine with crystal alone. It needs three kinds of light: the light of courage, the light of kindness, and the light of friendship. As each is named, a different leaf glows softly above the friends.",
+      "camera": "Close-up on willow leaves lighting one by one; gentle push-in to each friend's thoughtful expression; wide shot showing three glowing leaves.",
+      "dialogue": [
+        {
+          "speaker": "Old Willow",
+          "text": "The beacon needs more than a crystal. It needs three lights."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "What are the three lights?"
+        },
+        {
+          "speaker": "Old Willow",
+          "text": "Courage to take a kind step. Kindness to help another. And friendship to make the light shine brighter."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "Those are lights we can carry inside us."
+        }
+      ],
+      "animation": "Three distinct leaves glow one after another; warm reflections move across the friends' faces; Ollie's ears lift with understanding."
+    },
+    {
+      "id": "s05",
+      "title": "A Lesson in Listening",
+      "duration_seconds": 40,
+      "action": "Ella excitedly guesses that the next crystal must be hidden in the tallest tree. The willow's branches rustle softly, and Ollie notices the sound follows a gentle rhythm. The friends stop talking and listen. The rhythm points toward a distant stream.",
+      "camera": "Ella's quick close-up, then a calm wide shot as everyone becomes still; close-up of leaves moving in a repeating pattern; pan toward the stream.",
+      "dialogue": [
+        {
+          "speaker": "Ella",
+          "text": "I think I know! The tallest tree must be hiding the next piece!"
+        },
+        {
+          "speaker": "Old Willow",
+          "text": "Sometimes the answer is not found by looking harder."
+        },
+        {
+          "speaker": "Ollie",
+          "text": "We should listen. The leaves are making a pattern."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Let's follow the sound together."
+        }
+      ],
+      "animation": "Ella gestures enthusiastically, then pauses; leaves sway in a repeated rhythm; Ollie tilts his ears and points toward the stream; the group turns together."
+    },
+    {
+      "id": "s06",
+      "title": "A Gift for the Journey",
+      "duration_seconds": 40,
+      "action": "Before the friends leave, the willow lets one small golden leaf drift down into Bruno's paw. It glows faintly whenever the friends are moving in the right direction. The willow reminds them that the three lights grow through their actions, not by collecting objects.",
+      "camera": "Slow close-up of leaf floating down; insert shot of leaf glowing in Bruno's paw; warm group shot beneath the canopy.",
+      "dialogue": [
+        {
+          "speaker": "Old Willow",
+          "text": "Take this leaf. It will glow when you follow a path guided by the three lights."
+        },
+        {
+          "speaker": "Pip",
+          "text": "A magical leaf! I shall not put it in my snack pouch."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I'll try to remember to slow down and listen."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "Thank you, Old Willow. We'll help the forest together."
+        }
+      ],
+      "animation": "Leaf spirals gently into Bruno's open paw; Pip leans toward it then playfully steps back; friends wave goodbye as branches sway."
+    },
+    {
+      "id": "s07",
+      "title": "The Path Ahead",
+      "duration_seconds": 35,
+      "action": "The friends walk toward the stream. The golden leaf glows brighter as they help one another across a patch of slippery roots. They realize the willow's three lights are already part of their adventure.",
+      "camera": "Low tracking shot beside their feet crossing roots; close-up on the leaf glowing; wide shot as the friends continue down the path.",
+      "dialogue": [
+        {
+          "speaker": "Ollie",
+          "text": "The leaf is glowing brighter."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Because we helped each other across!"
+        },
+        {
+          "speaker": "Pip",
+          "text": "So friendship is a kind of light. I like that."
+        },
+        {
+          "speaker": "Bruno",
+          "text": "And our next clue is waiting by the stream."
+        }
+      ],
+      "animation": "Bruno offers a paw to Pip; Ella steadies a branch for Ollie; the leaf brightens gradually; the four continue together."
+    }
+  ],
+  "production_requirements": {
+    "animate_character_walks": true,
+    "facial_expressions": true,
+    "ear_tail_body_motion": true,
+    "object_interaction": true,
+    "dialogue_lip_sync": true,
+    "multiple_camera_shots": true,
+    "no_static_slideshow": true,
+    "distinct_character_voices": true
+  }
+}
