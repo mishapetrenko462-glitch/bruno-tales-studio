@@ -1,0 +1,35 @@
+{
+  "character_id": "pip_hedgehog",
+  "name": "Pip",
+  "species": "hedgehog",
+  "role": "recurring friend",
+  "visual_identity": {
+    "description": "A tiny round cinnamon-brown hedgehog with a soft cream face and belly, warm hazel eyes, a small dark nose, and short rounded cocoa-brown spines with lighter tips. He wears a little turquoise cross-body pouch with a wooden button.",
+    "palette": [
+      "cinnamon brown",
+      "cream",
+      "cocoa brown",
+      "turquoise",
+      "hazel"
+    ],
+    "identifying_features": [
+      "short rounded spines with lighter tips",
+      "cream face and belly",
+      "turquoise cross-body pouch",
+      "wooden button"
+    ],
+    "style": "polished cinematic 3D storybook animation, soft detailed quills, child-friendly proportions"
+  },
+  "personality": [
+    "enthusiastic",
+    "funny",
+    "inventive",
+    "kind",
+    "occasionally clumsy"
+  ],
+  "interaction_style": "Brings playful ideas and funny moments, builds simple helpful things, and learns that asking friends for help is a strength.",
+  "continuity_rules": [
+    "Keep cinnamon-brown body, cream face and belly, short rounded cocoa spines with lighter tips, and turquoise pouch with wooden button consistent.",
+    "Do not change his species, colors, accessories, or proportions."
+  ]
+}
