@@ -1,0 +1,35 @@
+{
+  "character_id": "ollie_rabbit",
+  "name": "Ollie",
+  "species": "rabbit",
+  "role": "recurring friend",
+  "visual_identity": {
+    "description": "A small soft light-gray rabbit with a rounded face, long upright ears with pale pink inner ears, large gentle blue-gray eyes, a tiny pink nose, and a fluffy white tail. He wears a sunny-yellow knitted vest and carries a small sky-blue satchel.",
+    "palette": [
+      "soft light gray",
+      "pale pink",
+      "sunny yellow",
+      "sky blue",
+      "white"
+    ],
+    "identifying_features": [
+      "long upright ears",
+      "pink inner ears",
+      "yellow knitted vest",
+      "sky-blue satchel"
+    ],
+    "style": "polished cinematic 3D storybook animation, soft plush fur, child-friendly proportions"
+  },
+  "personality": [
+    "gentle",
+    "thoughtful",
+    "patient",
+    "observant",
+    "shy at first"
+  ],
+  "interaction_style": "Notices how others feel, asks careful questions, and often finds peaceful solutions.",
+  "continuity_rules": [
+    "Keep light-gray fur, pink inner ears, blue-gray eyes, yellow knitted vest, and sky-blue satchel consistent in every shot.",
+    "Do not change his species, colors, accessories, or proportions."
+  ]
+}
