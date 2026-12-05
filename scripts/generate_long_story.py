@@ -190,7 +190,7 @@ Each line must describe a new action or discovery, not repeat earlier informatio
             if len(set(titles)) != len(titles):
                 raise ValueError("Every scene must have a unique descriptive title")
 
-            episode = {"episode_id": short["episode_id"] + "_long", "series": "Bruno Tales", "title": short["title"], "language": "en-US", "target_age": "3–7", "themes": raw["themes"], "moral": str(raw["moral"]), "source_short_episode": short["episode_id"], "formats": {"short": {"enabled": False, "target_seconds": 55, "aspect_ratio": "9:16"}, "long": {"enabled": True, "target_seconds": 420, "aspect_ratio": "16:9"}}, "scenes": processed, "assets": {scene["id"]: scene["id"] + ".png" for scene in processed}}
+            episode = {"episode_id": short["episode_id"] + "_long", "series": "Bruno Tales", "title": short["title"], "language": "en-US", "target_age": "3–7", "themes": short.get("themes", []), "moral": str(short.get("moral", "")), "source_short_episode": short["episode_id"], "formats": {"short": {"enabled": False, "target_seconds": 55, "aspect_ratio": "9:16"}, "long": {"enabled": True, "target_seconds": 420, "aspect_ratio": "16:9"}}, "scenes": processed, "assets": {scene["id"]: scene["id"] + ".png" for scene in processed}}
             break
         except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError, RuntimeError, json.JSONDecodeError) as exc:
             last_error = str(exc)
