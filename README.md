@@ -27,6 +27,14 @@ A free-first, cloud-based production pipeline for English-language children's ca
 
 **The canonical Bruno Tales format is a 20-episode animated story arc.** The 20 story beats are 20 separate episodes, not 20 still-image scenes in one compilation. Each episode must have its own beginning, development, emotional moment, and satisfying ending, while advancing the shared season storyline.
 
+### First recurring friend group
+The initial recurring cast is defined in `characters/`:
+- **Ella the fox** (`ella_fox.json`): clever, confident, playful, and quick to spot clues; learns to slow down and listen.
+- **Ollie the rabbit** (`ollie_rabbit.json`): gentle, patient, observant, and thoughtful; notices feelings and finds peaceful solutions.
+- **Pip the hedgehog** (`pip_hedgehog.json`): enthusiastic, funny, inventive, and kind; brings playful ideas and learns to ask friends for help.
+
+These are the first three recurring friends, not the complete cast for every story. Their designs are provisional character-bible definitions until reference images and animation tests are approved. Give each a distinct voice and acting style during production; do not reuse Bruno's voice for every character.
+
 ### Supporting cast and character interactions
 Bruno is the lead, but he must not appear alone throughout the series. The world includes a small recurring group of friends plus new guest characters when the story needs them.
 
