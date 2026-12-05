@@ -1,4 +1,4 @@
-name: Bruno Tales Weekly Long Production
+name: Bruno Tales Manual Storyboard Test
 
 on:
   push:
@@ -8,9 +8,6 @@ on:
       - "scripts/generate_long_story.py"
       - "scripts/create_scene_art.py"
   workflow_dispatch:
-  schedule:
-    # 08:00 UTC every Sunday
-    - cron: "0 8 * * 0"
 
 permissions:
   contents: write
@@ -117,7 +114,5 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-# Weekly adaptation creates one 5–7 minute landscape episode from the latest Short.
-# Scene narration length is validated at episode level to allow natural variation.
-# Narration targets are tuned to the lightweight Qwen3 1.7B model's observed output.
-# It does not publish to YouTube automatically; the MP4 is delivered as an artifact.
+# Manual-only legacy storyboard test. This workflow is not the animated-cartoon pipeline.
+# It creates a narrated still-image/zoom preview and must not be treated as a finished episode.
