@@ -18,13 +18,10 @@
       "n": 1,
       "title": "The Beacon That Went Dark",
       "featured": [
-        "Bruno",
-        "Ella",
-        "Ollie",
-        "Pip"
+        "Bruno"
       ],
       "guest": "Milo the firefly",
-      "story": "The friends notice the forest beacon no longer glows. They help a worried firefly find his way home and discover a tiny glowing crystal nearby.",
+      "story": "Bruno notices the forest beacon no longer glows. He helps a worried firefly named Milo find a safe place to rest, and they discover a tiny glowing crystal nearby.",
       "arc": "Introduce the dark beacon and the first missing crystal."
     },
     {
@@ -32,11 +29,10 @@
       "title": "Ella's Clever Clue",
       "featured": [
         "Bruno",
-        "Ella",
-        "Ollie"
+        "Ella"
       ],
       "guest": "Tilly the squirrel",
-      "story": "Ella spots a trail of sparkling dust. The friends follow it with Tilly, but learn to check clues carefully before rushing.",
+      "story": "Bruno meets Ella, a clever fox who spots a trail of sparkling dust. They follow it with Tilly the squirrel and learn to check clues carefully before rushing.",
       "arc": "Find a map fragment pointing toward the Whispering Willow."
     },
     {
@@ -44,11 +40,11 @@
       "title": "Ollie's Quiet Garden",
       "featured": [
         "Bruno",
-        "Ollie",
-        "Pip"
+        "Ella",
+        "Ollie"
       ],
       "guest": "Daisy the field mouse",
-      "story": "A field mouse cannot hear her tiny garden bell over the wind. Ollie helps the team listen closely and make a sheltered place.",
+      "story": "Bruno and Ella meet Ollie, a thoughtful rabbit. Together they help a field mouse hear her tiny garden bell and discover a clue in its melody.",
       "arc": "The bell's tone matches the beacon's lost melody."
     },
     {
@@ -56,11 +52,12 @@
       "title": "Pip's Wobbly Bridge",
       "featured": [
         "Bruno",
-        "Pip",
-        "Ella"
+        "Ella",
+        "Ollie",
+        "Pip"
       ],
       "guest": "Nora the otter",
-      "story": "Pip builds a bridge across a narrow stream, but it wobbles. Friends test, improve, and safely cross together.",
+      "story": "The full team meets Pip, an inventive hedgehog, during a wobbly-bridge challenge. They test, improve, and safely cross together.",
       "arc": "Recover a crystal caught on the far bank."
     },
     {
@@ -257,6 +254,28 @@
       "guest": "All returning forest friends",
       "story": "The friends restore the beacon together. Its warm glow guides the forest neighbors home, and the team celebrates their different strengths.",
       "arc": "Resolve the season mystery and open the door to the next adventure."
+    }
+  ],
+  "cast_introduction_order": [
+    {
+      "episode": 1,
+      "character": "Bruno",
+      "note": "Introduce the main hero and his forest home; Milo appears as the first guest character."
+    },
+    {
+      "episode": 2,
+      "character": "Ella the fox",
+      "note": "Ella meets Bruno while following the first sparkling clue and becomes his first recurring friend."
+    },
+    {
+      "episode": 3,
+      "character": "Ollie the rabbit",
+      "note": "Ollie joins when Bruno and Ella need someone patient and observant to solve a garden-bell problem."
+    },
+    {
+      "episode": 4,
+      "character": "Pip the hedgehog",
+      "note": "Pip joins during the wobbly-bridge adventure; the core team is now complete."
     }
   ]
 }
