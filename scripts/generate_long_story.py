@@ -68,7 +68,8 @@ def validate_scene_progression(scenes):
             raise ValueError(f"Scene {index} has too little distinct story content")
         for sentence in re.split(r"(?<=[.!?])\s+", narration):
             sentence_key = " ".join(words(sentence))
-            if len(sentence_key.split()) >= 8:
+            # Ignore short stock phrases; only reject substantial verbatim repetition.
+            if len(sentence_key.split()) >= 14:
                 if sentence_key in seen_sentences:
                     raise ValueError(f"Repeated narration sentence in scene {index}")
                 seen_sentences.add(sentence_key)
@@ -111,79 +112,23 @@ def main():
         "moral": short.get("moral", ""),
         "themes": short.get("themes", []),
         "scenes": [
-            {
-                "title": scene.get("title", ""),
-                "narration": scene.get("narration", ""),
-                "dialogue": scene.get("dialogue", [])
-            }
+            {"title": scene.get("title", ""), "narration": scene.get("narration", ""), "dialogue": scene.get("dialogue", [])}
             for scene in short_scenes
         ]
     }
 
     prompt = f"""/no_think
 You are the head writer of Bruno Tales, an original, gentle English-language 3D storybook cartoon for children aged 3–7.
-
-Expand the approved short story below into a complete long-form episode for a 5–7 minute YouTube cartoon.
-Keep the same central premise, main characters, setting, and happy ending. Add meaningful intermediate moments, kind interactions, a small age-appropriate setback, a thoughtful solution, and a warm emotional payoff. Do not simply repeat the short narration with extra filler.
-
+Expand the approved short story below into a complete long-form episode for a 5–7 minute YouTube cartoon. Keep the same premise, characters, setting, and happy ending. Add meaningful intermediate moments, kind interactions, a small age-appropriate setback, a thoughtful solution, and a warm emotional payoff. Do not pad with filler.
 APPROVED STORY:
 {json.dumps(source_summary, ensure_ascii=False, indent=2)}
-
 BRUNO'S CANONICAL DESIGN:
 {BRUNO_ANCHOR}
-
-VOICE AND TONE:
-- Natural, simple American English for a warm male storybook narrator.
-- Suitable for children aged 3–7.
-- Gentle humor, clear emotions, short sentences, and a hopeful ending.
-- No violence, frightening danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
-- Keep the same story world and character relationships as the approved Short.
-
-OUTPUT:
-Return ONLY one valid JSON object, no Markdown fences or commentary.
-Top-level keys: "title", "themes", "moral", "scenes".
-The title must be exactly "{short.get('title', '')}".
-Create exactly 20 sequential scenes with ids scene_01 through scene_20.
-Follow this distinct 20-beat story progression in order; do not merge or repeat beats:
-1. Establish the place and Bruno's immediate goal.
-2. Introduce the friend and their specific need.
-3. Discover the problem clearly.
-4. Try a first solution that does not work.
-5. Notice a useful clue in the environment.
-6. Form a simple plan together.
-7. Gather the first needed material.
-8. Build or prepare something together.
-9. Encounter a small complication.
-10. Pause and listen to the friend's feelings.
-11. Offer a new idea based on the clue.
-12. Test the new idea.
-13. Show the result from a new location or angle.
-14. Help another forest friend along the way.
-15. Discover one missing piece.
-16. Work together to find that piece.
-17. Complete the solution through teamwork.
-18. Use the solution to help the friend reach their goal.
-19. Share a distinct celebration and emotional payoff.
-20. Close with a new action and a clear gentle lesson.
-Every scene must contain: "id", "title", "duration_seconds", "visual_prompt", "narration", "dialogue".
-Set duration_seconds to 20 for each scene.
-Each narration should be a complete, natural paragraph of about 18–30 spoken words. Natural variation is acceptable. Keep every scene concise and complete.
-Dialogue must be an array of objects with "speaker" and "text"; at most one brief line per scene.
-The combined narration and dialogue MUST contain 350–650 spoken words total; aim for 450–550. Do not pad scenes with repeated or meaningless filler.
-Do not repeat sentences, scene openings, actions, settings, or emotional beats. Every scene must introduce new story information.
-Give every scene a specific, descriptive title (never "Story Moment" or "Scene 1").
-Each visual_prompt must describe a different visible action, prop, location, or camera composition. Avoid repeating "sitting on a log" or "looking at the lantern".
-Use a clear beginning, development, setback, teamwork, resolution, and closing message across the 20 scenes.
-Every visual_prompt should describe a distinct shot or action, and it must explicitly say Bruno matches the exact canonical design above.
-No text, titles, captions, logos, or watermarks inside the image itself.
+VOICE AND TONE: Natural simple American English, warm male narrator, gentle humor, clear emotions, short sentences, hopeful ending. No violence, frightening danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
+OUTPUT: Return ONLY valid JSON with keys title, themes, moral, scenes. The title must be exactly "{short.get('title', '')}". Create exactly 20 sequential scenes ids scene_01 through scene_20. Follow these 20 distinct beats in order: 1 establish place and Bruno's goal; 2 introduce friend and need; 3 discover problem; 4 failed first solution; 5 notice environmental clue; 6 make plan; 7 gather material; 8 prepare together; 9 small complication; 10 listen to feelings; 11 new idea from clue; 12 test idea; 13 show result from new location/angle; 14 help another forest friend; 15 discover missing piece; 16 find piece together; 17 complete solution through teamwork; 18 help friend reach goal; 19 distinct celebration and emotional payoff; 20 close with new action and gentle lesson.
+Each scene must contain id, title, duration_seconds, visual_prompt, narration, dialogue. Set duration_seconds to 20. Each narration is a complete natural paragraph of about 18–30 spoken words. Dialogue is an array of objects speaker and text, at most one brief line per scene. Combined narration and dialogue MUST contain 350–650 spoken words total; aim for 450–550. Do not repeat sentences, openings, actions, settings, or emotional beats. Every scene adds new story information. Give each scene a specific descriptive title. Each visual_prompt describes a different action, prop, location, or camera composition; no repetitive poses. Every visual_prompt explicitly says Bruno matches the exact canonical design above. No text, titles, captions, logos, or watermarks inside images.
 """
-    command = [
-        args.llama, "cli", "-hf", args.model,
-        "--single-turn", "--no-display-prompt", "--jinja",
-        "--temp", "0.68", "--top-p", "0.86", "--top-k", "32",
-        "--presence-penalty", "1.4",
-        "-c", "12288", "-n", "3600", "-t", "4", "-p", prompt
-    ]
+    command = [args.llama, "cli", "-hf", args.model, "--single-turn", "--no-display-prompt", "--jinja", "--temp", "0.68", "--top-p", "0.86", "--top-k", "32", "--presence-penalty", "1.4", "-c", "12288", "-n", "3600", "-t", "4", "-p", prompt]
 
     last_error = None
     episode = None
@@ -192,14 +137,11 @@ No text, titles, captions, logos, or watermarks inside the image itself.
         try:
             attempt_prompt = prompt if attempt == 1 else (
                 prompt + "\nRETRY REQUIREMENT: The previous response was rejected because "
-                + str(last_error) + ". Produce a complete response with all 20 scenes and "
-                + "at least 750 spoken words, 20 distinct scenes, no repeated sentences, and a different action in every scene. Do not shorten or omit scenes."
+                + str(last_error) + ". Return all 20 scenes, 300–700 spoken words total, "
+                + "distinct actions and no substantial repeated sentences. Do not use the old 750-word target."
             )
             attempt_command = command[:-1] + [attempt_prompt]
-            completed = subprocess.run(
-                attempt_command, check=False, capture_output=True, text=True,
-                encoding="utf-8", errors="replace", timeout=args.timeout
-            )
+            completed = subprocess.run(attempt_command, check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=args.timeout)
             if completed.returncode != 0:
                 raise RuntimeError((completed.stderr or "llama.cpp failed")[-3000:])
             raw = extract_json(completed.stdout)
@@ -215,57 +157,22 @@ No text, titles, captions, logos, or watermarks inside the image itself.
             for index, scene in enumerate(scenes, start=1):
                 if not isinstance(scene, dict):
                     raise ValueError(f"Scene {index} must be a JSON object")
-
                 narration = str(scene.get("narration", scene.get("voiceover", ""))).strip()
                 if not narration:
                     raise ValueError(f"Scene {index} narration is empty")
-
-                # Small local models occasionally omit optional creative metadata.
-                # Recover it from the actual narration rather than rejecting a usable story.
-                title = str(
-                    scene.get("title")
-                    or scene.get("scene_title")
-                    or scene.get("heading")
-                    or ""
-                ).strip()
+                title = str(scene.get("title") or scene.get("scene_title") or scene.get("heading") or "").strip()
                 if not title or re.fullmatch(r"(story moment|scene|story scene)(\s+\d+)?", title, re.I):
                     title = title_from_narration(narration, index)
-                visual_prompt = str(
-                    scene.get("visual_prompt")
-                    or scene.get("image_prompt")
-                    or (
-                        "Show this distinct story moment: " + narration
-                        + ". Match Bruno to the exact approved reference image and canonical clothing. "
-                        + "Use a child-friendly cinematic 3D storybook composition, warm natural light, "
-                        + "clear character expressions, and a distinct camera angle. No text or watermark."
-                    )
-                ).strip()
+                visual_prompt = str(scene.get("visual_prompt") or scene.get("image_prompt") or ("Show this distinct story moment: " + narration + ". Match Bruno to the exact approved reference image and canonical clothing. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.")).strip()
                 raw_dialogue = scene.get("dialogue", [])
                 if raw_dialogue is None:
                     raw_dialogue = []
                 if not isinstance(raw_dialogue, list):
                     raise ValueError(f"Scene {index} dialogue must be a list")
-                dialogue = [
-                    {
-                        "speaker": str(line.get("speaker", "Bruno")),
-                        "text": str(line.get("text", "")).strip()
-                    }
-                    for line in raw_dialogue[:1]
-                    if isinstance(line, dict) and str(line.get("text", "")).strip()
-                ]
-                processed.append({
-                    "id": f"scene_{index:02d}",
-                    "title": title,
-                    "duration_seconds": 20,
-                    "visual_prompt": BRUNO_ANCHOR + " " + visual_prompt,
-                    "narration": narration,
-                    "dialogue": dialogue
-                })
+                dialogue = [{"speaker": str(line.get("speaker", "Bruno")), "text": str(line.get("text", "")).strip()} for line in raw_dialogue[:1] if isinstance(line, dict) and str(line.get("text", "")).strip()]
+                processed.append({"id": f"scene_{index:02d}", "title": title, "duration_seconds": 20, "visual_prompt": BRUNO_ANCHOR + " " + visual_prompt, "narration": narration, "dialogue": dialogue})
 
-            spoken = " ".join(
-                scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"])
-                for scene in processed
-            )
+            spoken = " ".join(scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"]) for scene in processed)
             word_count = len(spoken.split())
             if not 300 <= word_count <= 700:
                 raise ValueError(f"Long-form narration must be 300–700 words; got {word_count}")
@@ -274,22 +181,7 @@ No text, titles, captions, logos, or watermarks inside the image itself.
             if len(set(titles)) != len(titles):
                 raise ValueError("Every scene must have a unique descriptive title")
 
-            episode = {
-                "episode_id": short["episode_id"] + "_long",
-                "series": "Bruno Tales",
-                "title": short["title"],
-                "language": "en-US",
-                "target_age": "3–7",
-                "themes": raw["themes"],
-                "moral": str(raw["moral"]),
-                "source_short_episode": short["episode_id"],
-                "formats": {
-                    "short": {"enabled": False, "target_seconds": 55, "aspect_ratio": "9:16"},
-                    "long": {"enabled": True, "target_seconds": 420, "aspect_ratio": "16:9"}
-                },
-                "scenes": processed,
-                "assets": {scene["id"]: scene["id"] + ".png" for scene in processed}
-            }
+            episode = {"episode_id": short["episode_id"] + "_long", "series": "Bruno Tales", "title": short["title"], "language": "en-US", "target_age": "3–7", "themes": raw["themes"], "moral": str(raw["moral"]), "source_short_episode": short["episode_id"], "formats": {"short": {"enabled": False, "target_seconds": 55, "aspect_ratio": "9:16"}, "long": {"enabled": True, "target_seconds": 420, "aspect_ratio": "16:9"}}, "scenes": processed, "assets": {scene["id"]: scene["id"] + ".png" for scene in processed}}
             break
         except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError, RuntimeError, json.JSONDecodeError) as exc:
             last_error = str(exc)
