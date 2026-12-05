@@ -1,0 +1,262 @@
+{
+  "series": "Bruno Tales",
+  "season_id": "season_001",
+  "working_title": "The Forest of Little Wonders",
+  "format": "20 standalone animated episodes connected by one gentle season-long mystery",
+  "target_age": "3–7",
+  "core_arc": "The friends discover that the old forest beacon, which helps guide animals home at dusk, has gone dark. Across the season they find its missing glowing pieces by helping forest neighbors. In the finale they restore it together and learn that every friend contributes something important.",
+  "continuity_rules": [
+    "Each numbered episode is a complete story with a clear beginning, problem, teamwork, resolution, and a small emotional payoff.",
+    "The season mystery advances a little in every episode but never overwhelms the standalone story.",
+    "Bruno, Ella, Ollie, and Pip retain their approved character designs and distinct personalities.",
+    "Supporting characters speak and act with one another; they must not be static background decorations.",
+    "A new guest character may appear when the story needs one, but recurring friends return regularly.",
+    "These are 20 separate episodes, not 20 still-image scenes in one compilation."
+  ],
+  "episodes": [
+    {
+      "n": 1,
+      "title": "The Beacon That Went Dark",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "Milo the firefly",
+      "story": "The friends notice the forest beacon no longer glows. They help a worried firefly find his way home and discover a tiny glowing crystal nearby.",
+      "arc": "Introduce the dark beacon and the first missing crystal."
+    },
+    {
+      "n": 2,
+      "title": "Ella's Clever Clue",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie"
+      ],
+      "guest": "Tilly the squirrel",
+      "story": "Ella spots a trail of sparkling dust. The friends follow it with Tilly, but learn to check clues carefully before rushing.",
+      "arc": "Find a map fragment pointing toward the Whispering Willow."
+    },
+    {
+      "n": 3,
+      "title": "Ollie's Quiet Garden",
+      "featured": [
+        "Bruno",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "Daisy the field mouse",
+      "story": "A field mouse cannot hear her tiny garden bell over the wind. Ollie helps the team listen closely and make a sheltered place.",
+      "arc": "The bell's tone matches the beacon's lost melody."
+    },
+    {
+      "n": 4,
+      "title": "Pip's Wobbly Bridge",
+      "featured": [
+        "Bruno",
+        "Pip",
+        "Ella"
+      ],
+      "guest": "Nora the otter",
+      "story": "Pip builds a bridge across a narrow stream, but it wobbles. Friends test, improve, and safely cross together.",
+      "arc": "Recover a crystal caught on the far bank."
+    },
+    {
+      "n": 5,
+      "title": "The Willow's Whisper",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie"
+      ],
+      "guest": "Old Willow",
+      "story": "The old willow speaks in rustling clues. The friends learn that patience reveals what hurried ears miss.",
+      "arc": "Learn the beacon needs three kinds of light."
+    },
+    {
+      "n": 6,
+      "title": "Milo's Missing Glow",
+      "featured": [
+        "Bruno",
+        "Pip",
+        "Ollie"
+      ],
+      "guest": "Milo the firefly",
+      "story": "Milo feels embarrassed because his light is dim. The friends help him discover that he shines brightest with others.",
+      "arc": "The first light returns to the beacon."
+    },
+    {
+      "n": 7,
+      "title": "A Tail in the Brambles",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Pip"
+      ],
+      "guest": "Tilly the squirrel",
+      "story": "Tilly gets her fluffy tail gently caught in soft brambles. The friends work carefully and never pull or panic.",
+      "arc": "Find a second crystal tucked beneath the bramble arch."
+    },
+    {
+      "n": 8,
+      "title": "The Rainy-Day Rescue",
+      "featured": [
+        "Bruno",
+        "Ollie",
+        "Ella"
+      ],
+      "guest": "Daisy the field mouse",
+      "story": "A sudden shower floods Daisy's little path. The friends make a safe dry route and share shelter.",
+      "arc": "Discover a hidden symbol on an old stone."
+    },
+    {
+      "n": 9,
+      "title": "The Song of Three Notes",
+      "featured": [
+        "Bruno",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "Milo the firefly",
+      "story": "The friends help a songbird remember a tune by listening to the forest sounds and playing together.",
+      "arc": "Recreate the beacon's first musical note."
+    },
+    {
+      "n": 10,
+      "title": "Ella Learns to Wait",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Pip"
+      ],
+      "guest": "Nora the otter",
+      "story": "Ella rushes ahead to solve a puzzle and misses an important detail. She learns that teamwork includes waiting and listening.",
+      "arc": "The map fragment reveals the path to Moonlit Pond."
+    },
+    {
+      "n": 11,
+      "title": "The Lantern on the Pond",
+      "featured": [
+        "Bruno",
+        "Ollie",
+        "Ella"
+      ],
+      "guest": "Nora the otter",
+      "story": "A floating lantern drifts away from the pond. The friends guide it back without frightening the pond animals.",
+      "arc": "Recover the second kind of light."
+    },
+    {
+      "n": 12,
+      "title": "Pip's Big Little Idea",
+      "featured": [
+        "Bruno",
+        "Pip",
+        "Ollie"
+      ],
+      "guest": "Tilly the squirrel",
+      "story": "Pip's invention does not work at first. With suggestions from friends, he turns it into a useful crystal carrier.",
+      "arc": "Prepare a safe way to carry the remaining pieces."
+    },
+    {
+      "n": 13,
+      "title": "The Cave of Echoes",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie"
+      ],
+      "guest": "A shy bat named Bea",
+      "story": "A shy bat is afraid her echoes sound strange. The friends use gentle calls to help her feel welcome.",
+      "arc": "Bea reveals the beacon's hidden chamber."
+    },
+    {
+      "n": 14,
+      "title": "Bruno's Brave Step",
+      "featured": [
+        "Bruno",
+        "Pip",
+        "Ella"
+      ],
+      "guest": "Bea the bat",
+      "story": "Bruno feels nervous entering a new place. His friends support him as he takes one small brave step at a time.",
+      "arc": "Find the final crystal chamber."
+    },
+    {
+      "n": 15,
+      "title": "The Friends' Mix-Up",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "Milo the firefly",
+      "story": "Everyone tries to lead at once and the plan becomes confused. They learn to take turns and combine ideas.",
+      "arc": "Understand how the three lights must work together."
+    },
+    {
+      "n": 16,
+      "title": "A Home for the Lost Seeds",
+      "featured": [
+        "Bruno",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "Daisy the field mouse",
+      "story": "The friends help Daisy plant seeds scattered by the wind, making a new garden for forest neighbors.",
+      "arc": "The garden flowers reflect the third kind of light."
+    },
+    {
+      "n": 17,
+      "title": "The Night the Stars Hid",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie"
+      ],
+      "guest": "Bea the bat",
+      "story": "Clouds cover the stars and the forest feels unfamiliar. The friends guide one another using sounds, landmarks, and kindness.",
+      "arc": "The beacon's purpose becomes clear: helping everyone feel at home."
+    },
+    {
+      "n": 18,
+      "title": "The Last Crystal",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Pip"
+      ],
+      "guest": "Tilly the squirrel",
+      "story": "The final crystal is stuck high in a tree. The friends combine Ella's planning, Pip's invention, and Bruno's steady help.",
+      "arc": "All three lights are gathered."
+    },
+    {
+      "n": 19,
+      "title": "One Light for Everyone",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "All returning forest friends",
+      "story": "The friends prepare the beacon, but it will not shine until everyone contributes a sound, a helping hand, or a kind idea.",
+      "arc": "The beacon is ready for its final lighting."
+    },
+    {
+      "n": 20,
+      "title": "The Forest Shines Again",
+      "featured": [
+        "Bruno",
+        "Ella",
+        "Ollie",
+        "Pip"
+      ],
+      "guest": "All returning forest friends",
+      "story": "The friends restore the beacon together. Its warm glow guides the forest neighbors home, and the team celebrates their different strengths.",
+      "arc": "Resolve the season mystery and open the door to the next adventure."
+    }
+  ]
+}
