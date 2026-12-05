@@ -1,0 +1,34 @@
+{
+  "character_id": "ella_fox",
+  "name": "Ella",
+  "species": "fox",
+  "role": "recurring friend",
+  "visual_identity": {
+    "description": "A small friendly young fox with soft russet-orange fur, a warm cream muzzle and chest, large amber-brown eyes, a neat white tail tip, and oversized expressive ears with darker russet outer fur. She wears a plum-purple scarf tied neatly at the side of her neck and a tiny leaf-shaped brass charm.",
+    "palette": [
+      "russet orange",
+      "warm cream",
+      "plum purple",
+      "amber brown"
+    ],
+    "identifying_features": [
+      "cream muzzle and chest",
+      "white tail tip",
+      "plum-purple scarf",
+      "leaf-shaped brass charm"
+    ],
+    "style": "polished cinematic 3D storybook animation, soft detailed fur, child-friendly proportions"
+  },
+  "personality": [
+    "confident",
+    "clever",
+    "playful",
+    "loyal",
+    "sometimes impatient"
+  ],
+  "interaction_style": "Often notices clues first, suggests creative plans, and learns to slow down and listen to her friends.",
+  "continuity_rules": [
+    "Keep russet-orange fur, cream muzzle and chest, white tail tip, plum-purple scarf, and leaf-shaped charm consistent in every shot.",
+    "Do not change her species, colors, accessories, or proportions."
+  ]
+}
