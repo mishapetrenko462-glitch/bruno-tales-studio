@@ -23,16 +23,28 @@ A free-first, cloud-based production pipeline for English-language children's ca
 7. Pillow creates five vertical scene cards with the same full reference image, scene titles and English narration captions; FFmpeg adds gentle camera zoom motion and Bryce narration.
 8. GitHub Actions uploads the story, WAV, SRT and MP4 artifact for seven days.
 
-## Weekly long-form pipeline
-**Status: configured; end-to-end generation is still being debugged.** The writer currently rejects some Qwen3 outputs because individual scene lengths vary. Validation now permits natural variation while enforcing the full-episode word count. The workflow is scheduled weekly and can also be started manually.
-1. Selects the newest Short that does not yet have a long-form adaptation.
-2. Uses Qwen3 to expand that Short into a 20-scene, 750–1000-word English story.
-3. Requires 20 distinct story beats, 750–1000 spoken words, descriptive scene titles, unique narration sentences, and rejects highly similar scenes; missing titles are derived from narration.
-4. Uses the approved Bruno reference unchanged with varied framing, story-specific illustrated vignettes (lantern, stream, leaves, treehouse, night sky, and other scene cues), generates Bryce narration and subtitles, and renders a horizontal MP4.
-5. Commits the long story to `stories/long/` and uploads the video package as a seven-day artifact.
+## Animated series format — new creative direction
 
-## Visual limitation
-The exact approved Bruno artwork is preserved by reusing the supplied reference image unchanged. The horizontal pipeline now varies framing and adds scene-specific illustrated vignettes, but it still does not generate new Bruno poses, facial expressions, or full 3D animation. Camera motion is applied during rendering. The output is an illustrated narrated storyboard, not a fully animated 3D cartoon. True scene-by-scene AI illustrations require an image-generation service/model, which is not currently connected to this free-first workflow.
+**The canonical Bruno Tales format is a 20-episode animated story arc.** The 20 story beats are 20 separate episodes, not 20 still-image scenes in one compilation. Each episode must have its own beginning, development, emotional moment, and satisfying ending, while advancing the shared season storyline.
+
+### What counts as a finished episode
+- Real character animation: Bruno walks, runs, turns, gestures, blinks, speaks, and changes facial expression; other characters also move and react.
+- Multiple animated shots and locations, with purposeful camera movement and continuity between actions.
+- Consistent Bruno character identity and outfit, using the approved reference as the character anchor.
+- Bryce narration, character dialogue where appropriate, music and sound effects, and synchronized subtitles.
+- A complete episode with a coherent story, not repeated stills, a slideshow, or a zoom effect applied to a static image.
+
+### Production status and transition
+The previous weekly workflow generated illustrated storyboard videos by reusing the same Bruno reference image. Those are technical previews only and **must not be treated as finished cartoons or published as the target product**. The old 20-scene long-form adaptation is superseded by the 20-episode season structure.
+
+The current free-first GitHub Actions runner does not provide a suitable video-generation model or GPU environment for consistent character animation. Qwen3 can help draft scripts, and Piper can produce narration, but neither creates animated footage. A real production pipeline needs an animation/video-generation stage that can preserve Bruno's reference design across shots, then assemble the clips with voice, dialogue, sound, and subtitles. This may require a dedicated video-generation service or a separately provisioned GPU worker; cost and availability must be checked before choosing one.
+
+Until that animation stage is connected and tested, the project should focus on:
+1. Breaking the season into 20 standalone episode scripts with continuity across the arc.
+2. Creating a shot list and action descriptions for each episode (not merely image captions).
+3. Defining reusable character and location references so Bruno remains consistent.
+4. Testing a short animated proof-of-concept before scaling to all 20 episodes.
+5. Rendering and quality-checking motion, character consistency, story continuity, audio, and subtitles before calling an episode complete.
 
 ## Publishing and cost notes
 - YouTube automatic publishing is not yet configured. The generated MP4s are delivered as GitHub Actions artifacts and must be reviewed and uploaded manually.
