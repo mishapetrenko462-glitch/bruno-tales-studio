@@ -117,65 +117,74 @@ def main():
         ]
     }
 
-    prompt = f"""/no_think
-You are the head writer of Bruno Tales, an original, gentle English-language 3D storybook cartoon for children aged 3–7.
-Expand the approved short story below into a complete long-form episode for a 5–7 minute YouTube cartoon. Keep the same premise, characters, setting, and happy ending. Add meaningful intermediate moments, kind interactions, a small age-appropriate setback, a thoughtful solution, and a warm emotional payoff. Do not pad with filler.
-APPROVED STORY:
-{json.dumps(source_summary, ensure_ascii=False, indent=2)}
-BRUNO'S CANONICAL DESIGN:
-{BRUNO_ANCHOR}
-VOICE AND TONE: Natural simple American English, warm male narrator, gentle humor, clear emotions, short sentences, hopeful ending. No violence, frightening danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
-OUTPUT: Return ONLY valid JSON with keys title, themes, moral, scenes. The title must be exactly "{short.get('title', '')}". Create exactly 20 sequential scenes ids scene_01 through scene_20. Follow these 20 distinct beats in order: 1 establish place and Bruno's goal; 2 introduce friend and need; 3 discover problem; 4 failed first solution; 5 notice environmental clue; 6 make plan; 7 gather material; 8 prepare together; 9 small complication; 10 listen to feelings; 11 new idea from clue; 12 test idea; 13 show result from new location/angle; 14 help another forest friend; 15 discover missing piece; 16 find piece together; 17 complete solution through teamwork; 18 help friend reach goal; 19 distinct celebration and emotional payoff; 20 close with new action and gentle lesson.
-Return compact JSON only. Each scene must contain ONLY id, title, narration, dialogue. Do not include visual_prompt, duration_seconds, explanations, or markdown. Use ids scene_01 through scene_20. Each narration is exactly one short sentence of 14–17 spoken words. Dialogue is an array with zero or one short object containing speaker and text. Combined narration and dialogue MUST contain 300–360 spoken words total. Do not add dialogue unless essential. Do not repeat sentences or story beats. Every scene adds new story information. Keep titles short (2–5 words).
+    beats = [
+        "Set the garden setting and Bruno's personal goal",
+        "Introduce the sleepy bee and what it needs",
+        "Discover why the bee cannot settle comfortably",
+        "Try a first gentle solution that does not work",
+        "Notice a useful clue in the garden",
+        "Make a simple plan with the bee",
+        "Gather safe natural materials for the plan",
+        "Prepare the resting place together",
+        "A small harmless complication interrupts the work",
+        "Bruno listens and comforts the worried bee",
+        "Use the earlier clue to think of a new idea",
+        "Test the new idea carefully",
+        "Show progress from a different garden spot",
+        "Help another small garden friend along the way",
+        "Realize one important piece is still missing",
+        "Search together and find the missing piece",
+        "Finish the solution through patient teamwork",
+        "Help the bee settle into the peaceful place",
+        "Celebrate the bee's comfort and their friendship",
+        "End at sunset with a gentle lesson about kindness and rest",
+    ]
+    prompt = f""" /no_think
+Write a gentle, original Bruno Tales story for children aged 3–7.
+Approved title: {short.get("title", "")}
+Approved story facts: {json.dumps(source_summary, ensure_ascii=False)}
+Keep the same premise, characters, garden setting, and happy ending. Natural simple American English. No danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
+Write exactly 20 lines, one for each beat below, in order:
+{chr(10).join(f"{i+1:02d}. {beat}" for i, beat in enumerate(beats))}
+FORMAT EACH LINE EXACTLY: NN|Short scene title|One complete narration sentence of 14–17 words.
+Output ONLY those 20 lines. No JSON, no markdown fences, no introduction, no dialogue, no extra lines.
+Each line must describe a new action or discovery, not repeat earlier information. Keep the plot coherent and emotionally warm. Preserve the approved story's specific details.
 """
-    command = [args.llama, "cli", "-hf", args.model, "--single-turn", "--no-display-prompt", "--jinja", "--temp", "0.68", "--top-p", "0.86", "--top-k", "32", "--presence-penalty", "1.1", "-c", "12288", "-n", "2600", "-t", "4", "-p", prompt]
+    command = [args.llama, "cli", "-hf", args.model, "--single-turn", "--no-display-prompt", "--jinja", "--temp", "0.55", "--top-p", "0.82", "--top-k", "32", "--presence-penalty", "1.1", "-c", "8192", "-n", "1400", "-t", "4", "-p", prompt]
 
     last_error = None
     episode = None
     for attempt in range(1, 5):
         print(f"Generating long-form episode, attempt {attempt}/4: {short.get('title', '')}", flush=True)
         try:
-            attempt_prompt = prompt if attempt == 1 else (
-                prompt + "\nRETRY REQUIREMENT: Output compact JSON with only title, themes, moral, scenes; each scene contains only id, title, narration, dialogue. No visual_prompt or extra fields. The previous response was rejected because "
-                + str(last_error) + ". Return all 20 scenes, 300–360 spoken words total, "
-                + "distinct actions and no substantial repeated sentences. Do not use the old 750-word target."
-            )
-            attempt_command = command[:-1] + [attempt_prompt]
-            completed = subprocess.run(attempt_command, check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=args.timeout)
+            completed = subprocess.run(command, check=False, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=args.timeout)
             if completed.returncode != 0:
                 raise RuntimeError((completed.stderr or "llama.cpp failed")[-3000:])
-            raw = extract_json(completed.stdout)
-            if str(raw.get("title", "")).strip() != str(short.get("title", "")).strip():
-                raise ValueError("Long-form title must match the approved Short")
-            if not isinstance(raw.get("themes"), list) or not raw.get("moral"):
-                raise ValueError("Long-form story must include themes and a moral")
-            scenes = raw.get("scenes")
-            if not isinstance(scenes, list) or len(scenes) != 20:
-                raise ValueError("Long-form story must contain exactly 20 scenes")
-
+            lines = [line.strip() for line in completed.stdout.splitlines() if re.match(r"^\\s*\\d{1,2}[|.)]", line)]
+            parsed = []
+            for line in lines:
+                match = re.match(r"^\\s*(\\d{1,2})[|.)]\\s*(.*?)\\s*[|:]\\s*(.+?)\\s*$", line)
+                if not match:
+                    continue
+                number, title, narration = int(match.group(1)), match.group(2).strip(), match.group(3).strip()
+                if 1 <= number <= 20:
+                    parsed.append((number, title, narration))
+            by_number = {number: (title, narration) for number, title, narration in parsed}
+            if len(by_number) != 20:
+                raise ValueError(f"Expected 20 numbered story lines; received {len(by_number)}")
             processed = []
-            for index, scene in enumerate(scenes, start=1):
-                if not isinstance(scene, dict):
-                    raise ValueError(f"Scene {index} must be a JSON object")
-                narration = str(scene.get("narration", scene.get("voiceover", ""))).strip()
+            for index in range(1, 21):
+                title, narration = by_number[index]
                 if not narration:
                     raise ValueError(f"Scene {index} narration is empty")
-                title = str(scene.get("title") or scene.get("scene_title") or scene.get("heading") or "").strip()
-                if not title or re.fullmatch(r"(story moment|scene|story scene)(\s+\d+)?", title, re.I):
+                if not title:
                     title = title_from_narration(narration, index)
-                visual_prompt = str(scene.get("visual_prompt") or scene.get("image_prompt") or ("Show this distinct story moment: " + narration + ". Match Bruno to the exact approved reference image and canonical clothing. Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.")).strip()
-                raw_dialogue = scene.get("dialogue", [])
-                if raw_dialogue is None:
-                    raw_dialogue = []
-                if not isinstance(raw_dialogue, list):
-                    raise ValueError(f"Scene {index} dialogue must be a list")
-                dialogue = [{"speaker": str(line.get("speaker", "Bruno")), "text": str(line.get("text", "")).strip()} for line in raw_dialogue[:1] if isinstance(line, dict) and str(line.get("text", "")).strip()]
-                processed.append({"id": f"scene_{index:02d}", "title": title, "duration_seconds": 20, "visual_prompt": BRUNO_ANCHOR + " " + visual_prompt, "narration": narration, "dialogue": dialogue})
+                processed.append({"id": f"scene_{index:02d}", "title": title, "duration_seconds": 20, "visual_prompt": BRUNO_ANCHOR + " Show this distinct story moment: " + narration + ". Use a child-friendly cinematic 3D storybook composition, warm natural light, clear character expressions, and a distinct camera angle. No text or watermark.", "narration": narration, "dialogue": []})
 
             spoken = " ".join(scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"]) for scene in processed)
             word_count = len(spoken.split())
-            if not 300 <= word_count <= 700:
-                raise ValueError(f"Long-form narration must be 300–700 words; got {word_count}")
+            if not 250 <= word_count <= 420:
+                raise ValueError(f"Long-form narration must be 250–420 words; got {word_count}")
             validate_scene_progression(processed)
             titles = [scene["title"].strip().lower() for scene in processed]
             if len(set(titles)) != len(titles):
