@@ -167,13 +167,13 @@ Each line must describe a new action or discovery, not repeat earlier informatio
                 # emitted by small instruction-tuned models (e.g. "Scene 1: ...").
                 cleaned = re.sub(r"^[-*•]+\s*", "", line)
                 match = re.match(
-                    r"^\\s*(?:scene\\s*)?(\\d{1,2})\\s*[|.)\]:-]\\s*(.*?)\\s*(?:[|:]|—|–)\\s*(.+?)\\s*$",
+                    r"^\s*(?:scene\s*)?(\d{1,2})\s*[|.)\]:-]\s*(.*?)\s*(?:[|:]|—|–)\s*(.+?)\s*$",
                     cleaned,
                     flags=re.IGNORECASE,
                 )
                 if not match:
                     match = re.match(
-                        r"^\\s*(?:scene\\s*)?(\\d{1,2})\\s*[|.)\]:-]\\s*(.+?)\\s*$",
+                        r"^\s*(?:scene\s*)?(\d{1,2})\s*[|.)\]:-]\s*(.+?)\s*$",
                         cleaned,
                         flags=re.IGNORECASE,
                     )
@@ -189,7 +189,7 @@ Each line must describe a new action or discovery, not repeat earlier informatio
                 if 1 <= number <= 20 and narration:
                     parsed.append((number, title, narration))
             if not parsed:
-                preview = completed.stdout.strip().replace("\\n", " | ")[:1200]
+                preview = completed.stdout.strip().replace("\n", " | ")[:1200]
                 print(f"Model output did not match numbered format. Preview: {preview}", file=sys.stderr)
             by_number = {number: (title, narration) for number, title, narration in parsed}
             if len(by_number) != 20:
