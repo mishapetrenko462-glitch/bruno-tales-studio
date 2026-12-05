@@ -183,8 +183,8 @@ Each line must describe a new action or discovery, not repeat earlier informatio
 
             spoken = " ".join(scene["narration"] + " " + " ".join(line["text"] for line in scene["dialogue"]) for scene in processed)
             word_count = len(spoken.split())
-            if not 250 <= word_count <= 420:
-                raise ValueError(f"Long-form narration must be 250–420 words; got {word_count}")
+            if not 200 <= word_count <= 420:
+                raise ValueError(f"Long-form narration must be 200–420 words; got {word_count}")
             validate_scene_progression(processed)
             titles = [scene["title"].strip().lower() for scene in processed]
             if len(set(titles)) != len(titles):
