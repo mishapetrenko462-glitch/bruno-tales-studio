@@ -14,9 +14,6 @@
   "moral": "Even a small act of kindness can help an entire community.",
   "featured_characters": [
     "bruno",
-    "ella_fox",
-    "ollie_rabbit",
-    "pip_hedgehog",
     "milo_firefly"
   ],
   "continuity": {
@@ -45,55 +42,39 @@
       "id": "s01",
       "duration_seconds": 32,
       "title": "A Morning Without the Beacon",
-      "action": "Establish the forest waking up. Bruno steps out of his treehouse, checks his compass pendant, and waves. Ella arrives at a quick trot, Ollie follows with his satchel, and Pip bounces in carrying a little wooden gadget. They notice the beacon on the distant hill is dark even though it should be glowing softly.",
+      "action": "Establish the forest waking up. Bruno steps out of his treehouse, checks his compass pendant, and waves to the birds. He notices the beacon on the distant hill is dark even though it should be glowing softly.",
       "camera": "Wide aerial glide over the forest into a medium group shot; gentle push-in to the dark beacon in the distance; return to Bruno's curious expression.",
       "dialogue": [
         {
           "speaker": "Bruno",
-          "text": "Good morning, friends! The forest feels extra quiet today."
+          "text": "Good morning, forest! Something feels different today."
         },
         {
-          "speaker": "Ella",
-          "text": "Maybe everyone is still waking up. Come on—let's take a look!"
-        },
-        {
-          "speaker": "Ollie",
-          "text": "Wait. The old beacon should be shining by now."
-        },
-        {
-          "speaker": "Pip",
-          "text": "No glow? That's not part of my morning plan!"
+          "speaker": "Bruno",
+          "text": "The old beacon should be shining. I wonder what happened."
         }
       ],
       "sound": "Birdsong, soft breeze, cheerful opening music that gently changes to a curious motif.",
-      "animation": "Visible walking cycles, ear and tail movement, Pip's gadget wobbling, natural blinking and facial reactions. No frozen character poses."
+      "animation": "Bruno walks out, stretches, blinks, looks toward the hill, and reacts with curious facial expressions. Birds and leaves move naturally. No frozen character poses."
     },
     {
       "id": "s02",
       "duration_seconds": 34,
       "title": "The Beacon Has Gone Dark",
-      "action": "The friends climb the gentle hill together. The beacon's lantern is dark. Bruno looks through its little glass window; Ella checks the path around it; Ollie listens; Pip carefully taps the wooden frame and hears a faint hollow chime. There is an empty round slot where a glowing crystal once rested.",
+      "action": "Bruno climbs the gentle hill alone. The beacon's lantern is dark. He looks through its little glass window and carefully examines the wooden frame. He discovers an empty round slot where a glowing crystal once rested.",
       "camera": "Tracking side shot as the friends walk uphill; low-angle reveal of beacon; close-up of empty crystal socket; reaction shots for each friend.",
       "dialogue": [
         {
           "speaker": "Bruno",
-          "text": "The light crystal is missing."
+          "text": "The light crystal is missing. But where could it have gone?"
         },
         {
-          "speaker": "Ella",
-          "text": "Then we find it. Look for footprints, sparkles, anything unusual."
-        },
-        {
-          "speaker": "Ollie",
-          "text": "Let's be gentle. This beacon is very old."
-        },
-        {
-          "speaker": "Pip",
-          "text": "I'll inspect it! Carefully. Very, very carefully."
+          "speaker": "Bruno",
+          "text": "I'll look around carefully. Maybe I can find a clue."
         }
       ],
       "sound": "Footsteps in grass, soft wooden tap, faint hollow chime, music with a gentle mystery tone.",
-      "animation": "Ella crouches and scans the ground; Ollie's ears turn toward the chime; Pip leans in and steadies his gadget; Bruno points to the empty socket."
+      "animation": "Bruno walks uphill, crouches to inspect the beacon, gently brushes away a leaf, and points to the empty socket."
     },
     {
       "id": "s03",
@@ -108,11 +89,11 @@
         },
         {
           "speaker": "Bruno",
-          "text": "Hello! I'm Bruno. You're safe with us."
+          "text": "Hello! I'm Bruno. You're safe with me."
         },
         {
-          "speaker": "Ollie",
-          "text": "You look worried. Would you like to tell us what happened?"
+          "speaker": "Bruno",
+          "text": "You look worried. Would you like to tell me what happened?"
         },
         {
           "speaker": "Milo",
@@ -126,24 +107,12 @@
       "id": "s04",
       "duration_seconds": 36,
       "title": "A Friend Who Needs Help",
-      "action": "Milo explains that he flew toward the beacon when it went dark, then became lost in the unfamiliar shadows. Ella wants to search immediately, but Ollie notices Milo is trembling. The group decides to help him feel safe first and find a sheltered place where his glow can recover.",
+      "action": "Milo explains that he flew toward the beacon when it went dark, then became lost in the unfamiliar shadows. Bruno notices Milo is trembling. Instead of rushing off to search, Bruno decides to help him feel safe first and finds a sheltered place where his glow can recover.",
       "camera": "Medium circular group composition; close-up on Milo's dim light; gentle pan to a sheltered nook among the ferns.",
       "dialogue": [
         {
-          "speaker": "Ella",
-          "text": "We should search the whole hill right away!"
-        },
-        {
-          "speaker": "Ollie",
-          "text": "We will. But Milo is frightened and tired. Let's help him first."
-        },
-        {
           "speaker": "Bruno",
-          "text": "Ollie's right. Friends come before clues."
-        },
-        {
-          "speaker": "Pip",
-          "text": "I can make a tiny reflector from my shiny leaf tin. It might help Milo feel less alone."
+          "text": "We can look for the crystal later. First, let's help you feel safe."
         },
         {
           "speaker": "Milo",
@@ -151,30 +120,22 @@
         },
         {
           "speaker": "Bruno",
-          "text": "Of course. That's what friends are for."
+          "text": "Of course. Nobody should have to feel lost alone."
         }
       ],
       "sound": "Soft reassuring strings, gentle leaf rustle, a small metallic tink as Pip opens his tin.",
-      "animation": "Ella pauses and softens; Ollie offers a leaf as a seat; Pip opens his pouch and carefully props up the reflector; Milo's glow steadies slightly."
+      "animation": "Bruno softens his expression and kneels to Milo's height; Milo peeks out, then slowly emerges. Bruno offers an open paw without grabbing him."
     },
     {
       "id": "s05",
       "duration_seconds": 38,
       "title": "The Little Light Shines Brighter",
-      "action": "The friends work together to make a safe resting nook. Pip angles his reflector, Ella gathers soft moss, and Ollie finds a flower whose pale petals reflect the daylight. Bruno stays beside Milo and talks with him. As Milo relaxes, his glow grows warmer and brighter.",
+      "action": "Bruno makes a safe resting nook for Milo. He gathers soft moss and finds a broad leaf to reflect the daylight toward Milo. As Milo relaxes, his glow grows warmer and brighter.",
       "camera": "Montage of active teamwork with distinct close-ups; slow orbit around the nook as Milo's light brightens; close-up on Bruno smiling.",
       "dialogue": [
         {
-          "speaker": "Pip",
-          "text": "Reflector ready! It is only a little bit shiny, but it is very proud."
-        },
-        {
-          "speaker": "Ella",
-          "text": "And here's the softest moss in the whole glen."
-        },
-        {
-          "speaker": "Ollie",
-          "text": "There. A cozy place to rest."
+          "speaker": "Bruno",
+          "text": "Here is some soft moss. You can rest right here."
         },
         {
           "speaker": "Milo",
@@ -186,38 +147,30 @@
         }
       ],
       "sound": "Light playful teamwork music, moss brushing, tin click, warm magical chime as Milo brightens.",
-      "animation": "Each friend performs a different purposeful task; Milo's glow visibly strengthens in stages; the others react with genuine delight."
+      "animation": "Bruno gathers moss, places a broad leaf as a reflector, and sits nearby. Milo's glow visibly strengthens in stages; Bruno reacts with a gentle smile."
     },
     {
       "id": "s06",
       "duration_seconds": 34,
       "title": "A Sparkling Clue",
-      "action": "When Milo's glow brightens, a tiny golden reflection appears beneath a mossy stone near the stream. Ella spots it. Bruno and Pip carefully lift the stone together while Ollie holds back the fern leaves. Beneath it lies a small glowing crystal shard, warm but dim.",
+      "action": "When Milo's glow brightens, a tiny golden reflection appears beneath a mossy stone near the stream. Bruno spots it, finds a sturdy fallen branch, and carefully levers the stone aside. Beneath it lies a small glowing crystal shard, warm but dim.",
       "camera": "Milo's glow casts a moving highlight across the ground; rack focus to the sparkling reflection; close-up of friends lifting the stone together; crystal reveal.",
       "dialogue": [
         {
-          "speaker": "Ella",
-          "text": "There! Something is sparkling under that stone!"
-        },
-        {
-          "speaker": "Pip",
-          "text": "Bruno, ready? On three! One, two, three!"
+          "speaker": "Bruno",
+          "text": "Look, Milo! Something is sparkling under that stone!"
         },
         {
           "speaker": "Bruno",
-          "text": "We found something!"
-        },
-        {
-          "speaker": "Ollie",
-          "text": "It looks like a piece of the beacon's crystal."
+          "text": "A little help from this branch… there!"
         },
         {
           "speaker": "Milo",
-          "text": "I remember that warm light. It belongs up on the hill!"
+          "text": "It looks like a piece of the beacon's crystal. I remember that warm light!"
         }
       ],
       "sound": "Small stone scrape, soft magical shimmer, music rises with discovery.",
-      "animation": "The stone moves with believable weight; Bruno and Pip coordinate their effort; Ollie holds leaves aside; crystal emits a gentle pulse."
+      "animation": "Bruno notices the reflection, picks up a branch, positions it carefully, and lifts the stone with believable effort. The crystal emits a gentle pulse."
     },
     {
       "id": "s07",
@@ -231,20 +184,16 @@
           "text": "That's one piece! But the beacon still needs more."
         },
         {
-          "speaker": "Ella",
-          "text": "Then we'll find the others. I love a good mystery."
+          "speaker": "Bruno",
+          "text": "Then I'll keep looking. We can bring the forest light back."
         },
         {
-          "speaker": "Ollie",
-          "text": "And we'll make sure no one gets left behind."
-        },
-        {
-          "speaker": "Pip",
-          "text": "Team forest beacon! I shall invent a very helpful carrying basket."
+          "speaker": "Milo",
+          "text": "I can help you. I know some of the forest paths."
         },
         {
           "speaker": "Bruno",
-          "text": "Together, we'll bring the forest light back."
+          "text": "I'd be glad to have you along, Milo."
         }
       ],
       "sound": "Crystal hum, brief beacon chime, warm orchestral swell, distant firefly twinkles.",
@@ -254,7 +203,7 @@
       "id": "s08",
       "duration_seconds": 35,
       "title": "The First Step of a Big Adventure",
-      "action": "The friends stand together on the hill as the sun lowers toward evening. The beacon is still dark, but the first crystal shard glows in Bruno's safe carrying pouch. Milo flies beside them, now confident. The group looks toward a winding trail leading deeper into the forest.",
+      "action": "Bruno and Milo stand together on the hill as the sun lowers toward evening. The beacon is still dark, but the first crystal shard glows in Bruno's safe carrying pouch. Milo flies beside him, now confident. Bruno looks toward a winding trail leading deeper into the forest.",
       "camera": "Medium group shot, gentle crane upward to reveal the winding forest trail; end on the glowing shard and then the friends setting off together.",
       "dialogue": [
         {
@@ -266,20 +215,12 @@
           "text": "And this time, I won't have to search alone."
         },
         {
-          "speaker": "Ella",
-          "text": "Adventure, here we come!"
-        },
-        {
-          "speaker": "Ollie",
-          "text": "Together, at our own pace."
-        },
-        {
-          "speaker": "Pip",
-          "text": "And with snacks. Adventures need snacks!"
+          "speaker": "Bruno",
+          "text": "Tomorrow, our adventure continues!"
         }
       ],
       "sound": "Hopeful closing theme, soft evening birds, tiny firefly chimes, gentle comedic note at Pip's final line.",
-      "animation": "The group turns and walks down the trail together; tails, ears, straps and satchel move naturally; camera follows briefly, then fades out."
+      "animation": "Bruno turns and begins walking down the trail; Milo flies alongside him. Bruno's backpack straps and clothes move naturally; camera follows briefly, then fades out."
     }
   ],
   "production_requirements": {
@@ -295,5 +236,6 @@
       "Dialogue speaker matches visible speaking character",
       "Story runs approximately five minutes"
     ]
-  }
+  },
+  "cast_introduction_note": "This is the opening episode. Only Bruno is introduced as a recurring main character here; Milo is a guest. Ella joins in episode 2, Ollie in episode 3, and Pip in episode 4. Do not show the other recurring friends in this episode."
 }
