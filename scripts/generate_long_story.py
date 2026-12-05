@@ -118,35 +118,35 @@ def main():
     }
 
     beats = [
-        "Set the garden setting and Bruno's personal goal",
-        "Introduce the sleepy bee and what it needs",
-        "Discover why the bee cannot settle comfortably",
-        "Try a first gentle solution that does not work",
-        "Notice a useful clue in the garden",
-        "Make a simple plan with the bee",
-        "Gather safe natural materials for the plan",
-        "Prepare the resting place together",
-        "A small harmless complication interrupts the work",
-        "Bruno listens and comforts the worried bee",
-        "Use the earlier clue to think of a new idea",
-        "Test the new idea carefully",
-        "Show progress from a different garden spot",
-        "Help another small garden friend along the way",
-        "Realize one important piece is still missing",
-        "Search together and find the missing piece",
-        "Finish the solution through patient teamwork",
-        "Help the bee settle into the peaceful place",
-        "Celebrate the bee's comfort and their friendship",
-        "End at sunset with a gentle lesson about kindness and rest",
+        "Establish the exact setting, main characters, and central problem from the approved Short",
+        "Show Bruno noticing the problem and deciding how he can help",
+        "Let the other character explain or demonstrate what is wrong",
+        "Explore the setting and discover the first useful clue",
+        "Try a simple solution that does not work as expected",
+        "Show how the first attempt changes the situation",
+        "Meet or involve a supporting character who belongs in this story",
+        "Gather or prepare something appropriate to the approved story",
+        "Work together on a second, more thoughtful plan",
+        "Introduce a small harmless complication connected to the main problem",
+        "Let Bruno listen carefully and understand a new detail",
+        "Use that detail to improve the plan",
+        "Show the characters making progress through a clear action",
+        "Pause for a warm moment that develops their friendship",
+        "Reveal the final obstacle or missing detail",
+        "Search, ask, or investigate in a way that fits this story",
+        "Solve the main problem through kindness and teamwork",
+        "Show the result clearly and how each character feels",
+        "Celebrate the outcome with a fitting story-specific moment",
+        "End naturally in the approved setting with the Short's original lesson",
     ]
     prompt = f""" /no_think
 Write a gentle, original Bruno Tales story for children aged 3–7.
 Approved title: {short.get("title", "")}
 Approved story facts: {json.dumps(source_summary, ensure_ascii=False)}
-Keep the same premise, characters, garden setting, and happy ending. Natural simple American English. No danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
+Keep the exact premise, characters, setting, problem, and resolution established by the approved Short. Do not invent a different animal, problem, location, or plot. Every scene must logically continue the approved story; use the approved title as the true subject of the story. Natural simple American English. No danger, cruelty, bullying, unsafe instructions, brands, or copyrighted characters.
 Write exactly 20 lines, one for each beat below, in order:
 {chr(10).join(f"{i+1:02d}. {beat}" for i, beat in enumerate(beats))}
-FORMAT EACH LINE EXACTLY: NN|Short scene title|One complete narration sentence of 14–17 words.
+FORMAT EACH LINE EXACTLY: NN|Short scene title|One complete narration sentence of 16–20 words.
 Output ONLY those 20 lines. No JSON, no markdown fences, no introduction, no dialogue, no extra lines.
 Each line must describe a new action or discovery, not repeat earlier information. Keep the plot coherent and emotionally warm. Preserve the approved story's specific details.
 """
