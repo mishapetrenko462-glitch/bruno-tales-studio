@@ -1,0 +1,75 @@
+{
+  "episode_id": "episode_016",
+  "series": "Bruno Tales",
+  "title": "Bruno's Acorn Delivery",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "helping others",
+    "mapmaking",
+    "patience"
+  ],
+  "moral": "A kind heart can help someone remember where to go, even in the simplest of tasks.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Bruno and the Acorn Delivery",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno the bear sits on a mossy rock, holding a small wooden map. The sun rises over a forest with trees and acorns scattered around. A group of acorns are arranged in a simple pattern.",
+      "narration": "Bruno the bear is helping a squirrel deliver acorns to several tree hollows before sunset.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "Bruno Makes a Simple Map",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno carefully draws a simple map on a piece of paper, marking the locations of each tree hollow with acorns. The squirrel looks over the map with wide eyes.",
+      "narration": "Bruno helps the squirrel make a simple map to remember where to deliver the acorns.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The Squirrel's Journey",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The squirrel walks through the forest, following the map. Acorns are placed in each tree hollow as it goes. Bruno watches from a distance, smiling.",
+      "narration": "The squirrel follows the map and delivers acorns to each tree hollow before sunset.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "Bruno's Kindness",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits by a stream, holding a small wooden map. The squirrel looks at the map with gratitude, and Bruno smiles warmly.",
+      "narration": "Bruno's kindness helps the squirrel remember where to deliver acorns, making the journey easier and more joyful.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "A Beautiful Delivery",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The squirrel delivers acorns to each tree hollow. The forest is peaceful, and Bruno looks at the map with pride. The sun sets behind the trees.",
+      "narration": "With a simple map, Bruno helps the squirrel deliver acorns to each tree hollow before sunset, showing.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
