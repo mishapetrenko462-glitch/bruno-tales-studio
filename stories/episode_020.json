@@ -1,0 +1,76 @@
+{
+  "episode_id": "episode_020",
+  "series": "Bruno Tales",
+  "title": "Bruno's Starry Picnic",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "observation",
+    "community",
+    "patience",
+    "wonder"
+  ],
+  "moral": "A kind heart can help others see the wonders of the world, even when the sky is clouded.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Bruno's Dreamy Sky",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits on a mossy rock, watching the sky. The clouds are thick and dark, covering the stars. Bruno's eyes are wide with wonder as he looks up.",
+      "narration": "Bruno looks up at the sky, where the stars are hidden behind thick clouds.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "The Star Map Begins",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and his friends sit on a log, drawing a star map from memory. They use sticks and leaves to mark the stars in the sky.",
+      "narration": "Bruno and his friends gather around, using their memories to create a star map that will help.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The Clouds Part",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The clouds slowly drift away, revealing the stars in the sky. Bruno and his friends look up with wide eyes, amazed by the night sky.",
+      "narration": "The clouds part, and the stars shine brightly in the sky.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "Bruno's Starry Picnic",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and his friends gather under the stars, eating a picnic. They share stories and enjoy the night sky together.",
+      "narration": "Bruno and his friends enjoy their starry picnic, sharing the wonder of the night sky.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "A Kind Heart Finds the Stars",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno looks up at the stars, smiling. The friends are happy and content, knowing they found a way to see the stars together.",
+      "narration": "With kind hearts and shared wonder, Bruno and his friends find a way to see the stars.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
