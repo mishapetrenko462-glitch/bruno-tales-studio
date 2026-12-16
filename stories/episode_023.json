@@ -1,0 +1,75 @@
+{
+  "episode_id": "episode_023",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Museum of Little Things",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "kindness",
+    "creativity",
+    "observant",
+    "community"
+  ],
+  "moral": "A kind heart can create something beautiful and meaningful, even in the simplest of tasks.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "The Museum Begins",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits on a mossy rock, surrounded by a small collection of natural objects: a shimmering feather, a smooth stone, and a curled leaf. The forest is quiet, with the soft rustle of leaves in the breeze. Bruno's eyes are wide with curiosity as he looks at each item.",
+      "narration": "Bruno notices a shimmering feather, a smooth stone, and a curled leaf. He thinks, 'What if these.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "The Museum is Built",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and his friends gather around, each contributing an object: the feather is placed in a small box, the stone is set in a glass case, and the leaf is tucked into a display case. The museum is now complete, with soft lighting and a gentle background hum from the forest.",
+      "narration": "Bruno and his friends work together to create a tiny museum of ordinary treasures. They place the.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The Museum is Open",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. A small group of forest friends, including a rabbit, a squirrel, and a bird, walk through the museum. They look at the feather, the stone, and the leaf with wonder. The museum is glowing softly in the dim light.",
+      "narration": "The museum opens to the forest friends. They explore the tiny exhibits, each one a small piece.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "The Museum is Celebrated",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and his friends gather around the museum, sharing stories and laughter. The feather is admired, the stone is touched, and the leaf is gently placed back in its home. The forest feels peaceful and full of wonder.",
+      "narration": "The museum is celebrated as a place of beauty and learning. Bruno knows that even the smallest.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "The Museum is Forever",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. The museum stands as a quiet, hidden place in the forest. Bruno looks at it with pride, knowing that his kind heart has created something meaningful. The forest is full of life and wonder, and the museum is a part of it.",
+      "narration": "Bruno knows that the museum is more than just a collection of objects—it's a symbol of kindness.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
