@@ -1,0 +1,75 @@
+{
+  "episode_id": "episode_027",
+  "series": "Bruno Tales",
+  "title": "Bruno and the Echoing Hill",
+  "language": "en-US",
+  "target_age": "3–7",
+  "themes": [
+    "echo",
+    "hill",
+    "lamb",
+    "voice"
+  ],
+  "moral": "A gentle call-and-response game can help others understand how echoes work.",
+  "formats": {
+    "short": {
+      "enabled": true,
+      "target_seconds": 55,
+      "aspect_ratio": "9:16"
+    },
+    "long": {
+      "enabled": false,
+      "target_seconds": 300,
+      "aspect_ratio": "16:9"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "The Whispering Hill",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno sits on a soft hillside, watching the morning sun light up the forest. A distant sound echoes from the hill, and Bruno's ears twitch as he listens closely.",
+      "narration": "Bruno hears his own voice echo from the hill.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_02",
+      "title": "The Lamb's Curious Question",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. A curious lamb stands at the base of the hill, looking up at Bruno with wide eyes. Bruno gently calls out, and the lamb responds with a soft 'Echo! Echo!'",
+      "narration": "Bruno calls out, and the lamb echoes his voice back, showing how echoes work.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_03",
+      "title": "The Call-and-Response Game",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and the lamb play a gentle call-and-response game, with Bruno calling out words and the lamb echoing them back. The hillside is filled with soft laughter and gentle sounds.",
+      "narration": "Bruno and the lamb play a gentle call-and-response game, showing how echoes work through their friendly interaction.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_04",
+      "title": "The Echoing Hill's Secret",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and the lamb sit on the hillside, watching the sun set. The hill is quiet, but the echoes of their game still linger in the air.",
+      "narration": "The echoes of their game remind them that even in the quietest moments, sounds can travel far.",
+      "dialogue": []
+    },
+    {
+      "id": "scene_05",
+      "title": "A New Understanding",
+      "duration_seconds": 10,
+      "visual_prompt": "Bruno must match the user-approved reference image exactly: a small fluffy caramel-brown teddy bear cub, large round head, rounded ears with soft pink inner ears, large glossy dark-brown eyes, cream muzzle and cheeks, small dark brown nose and a gentle smile. He wears a teal-green collared short-sleeved shirt, a khaki-beige safari vest with front pockets and visible stitching, brown backpack shoulder straps with small buckles, and a small brass compass pendant at the center of his chest. Keep this design unchanged in every scene. No blue T-shirt, green scarf, yellow backpack, blue eyes, hat, or shoes. A cute, small, fluffy teddy-bear cub with warm caramel-brown fur, a large round head, rounded ears with soft pink inner ears, big dark-brown glossy eyes, a light cream muzzle and cheeks, a small dark-brown nose, and a gentle friendly smile. Bruno wears a teal/forest-green short-sleeved collared shirt under a khaki-beige safari utility vest with visible front pockets and stitching. Brown padded backpack shoulder straps with small buckles sit over both shoulders. A small simple brass-colored compass pendant hangs at the center of his chest. Soft plush fur, child-friendly proportions, polished cinematic 3D storybook animation. Bruno and the lamb sit together on the hillside, looking at the horizon. The hill is now a place of wonder, where echoes teach them about sound and friendship.",
+      "narration": "With each echo, they learn that even small sounds can carry messages, and that kindness can help.",
+      "dialogue": []
+    }
+  ],
+  "assets": {
+    "scene_01": "scene_01.png",
+    "scene_02": "scene_02.png",
+    "scene_03": "scene_03.png",
+    "scene_04": "scene_04.png",
+    "scene_05": "scene_05.png"
+  }
+}
